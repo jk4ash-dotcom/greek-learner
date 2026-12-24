@@ -113,7 +113,7 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/1macc.json` | `6b4d67630f61c3abb072b4168f27be34bfe124b38158a36eaa9168a2bc65ab47` | 1 Maccabees 1–16 English companion (924 verses; 100% Greek↔English parity) |
 | `vendor/grcbrent/2macc.json` | `96b41aee98049391cf64ef83ffc883e979adcdf700d0f6886f3471ea75758d0e` | 2 Maccabees 1–15 Greek text (555 verses, 11,979 tokens; 0 lettered sub-verses) |
 | `vendor/englxxup/2macc.json` | `dd2ca97db6f76c9dc49b8481809be74fc5b295277d93a3740d324cb9ef81a1b6` | 2 Maccabees 1–15 English companion (555 verses; 100% Greek↔English parity) |
-| `vendor/lexicon/lexicon.json` | `4fba59d2bc379cddb44a92b4ea64079c4104012b954034cba547bc501cb0b088` | Curated 50-book Catholic OT + 4 Gospels lexicon (50,517 OT token analyses, 493 OT verse overrides, 13,589 shipped glosses) |
+| `vendor/lexicon/lexicon.json` | `60e08acc8b46f8a640471b310806237b9db00203760d7dbc03b74ce867a8f2f0` | Curated 58-book Catholic OT + NT Batches 1–2 lexicon (50,517 OT token analyses, 493 OT verse overrides, 14,279 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |
 
 ## New Testament Batch 1 — Four Gospels (`0.1.16-poc`, 50/73 Books)
@@ -139,3 +139,33 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/drbo/luke.json` | `41f9c6a1aaffb1935865693ae7ce9c019e5dce3f0ffa979cd993364590baef96` | Luke 1–24 Douay-Rheims Challoner English companion (1,149 verses) |
 | `vendor/sblgnt_macula/john.json` | `0dd56c4359269dccb01f821f5fc41e0b1eeeae5017e1d24dba39a961addb71e3` | John 1–21 SBLGNT + stripped Macula morphology (878 verses, 15,625 tokens; incl. John 7:53–8:11) |
 | `vendor/drbo/john.json` | `1324a74a74240b4b9e96ebf151233d1ba6c67d468d840effeb0442939bcbbc0a` | John 1–21 Douay-Rheims Challoner English companion (878 verses) |
+
+## New Testament Batch 2 — Acts & Pauline Epistles Rom–Col (`0.1.17-poc`, 58/73 Books)
+- **Greek text:** `Faithlife/SBLGNT` (CC BY 4.0)
+- **Morphology & lemmas:** stripped `Clear-Bible/macula-greek` (CC BY 4.0; `@ln`/`@domain`/MARBLE columns and Macula English glosses strictly stripped; upstream `tokens.tsv` SHA-256 `ecac8ae9512a952c91a23426edf48d4021bd76c58fb296d460c7b2d891e79a94`)
+- **English companion:** Douay-Rheims Challoner NT (`drbo.org`, Public Domain), aligned 1-to-1 to SBLGNT verse keys:
+  - `Acts 7:55–8:1`: DR `7:55` split into SBLGNT `7:55–56`; DR `7:56–58` → `7:57–59`; DR `7:59` split into SBLGNT `7:60` + opening clause ("And Saul was consenting to his death.") prepended to DR `8:1` under SBLGNT `8:1`.
+  - `Acts 14:6–28`: DR `14:6` split into SBLGNT `14:6` + `14:7` ("and were there preaching the gospel."); DR `14:7–27` → `14:8–28`.
+  - `2Cor 1:23–24`: DR `1:23` split into SBLGNT `1:23–24`.
+  - `2Cor 13:12–13`: already 1-to-1 aligned between SBLGNT and `drbo.org` (both end at `13:13`).
+  - `Rom 16:24`: present in SBLGNT and aligned 1-to-1 with DR `16:24`.
+  - 7 DR/Vulgate verses absent from SBLGNT (`Acts 8:37`, `15:34`, `24:7`, `28:29`; `Rom 16:25`, `16:26`, `16:27`) omitted.
+
+| Vendored File | SHA-256 | Notes |
+| --- | --- | --- |
+| `vendor/sblgnt_macula/acts.json` | `0d04b913956091d4ef74a3babcac1bd35b5f8fff529c5eb9d1223b88d9110846` | Acts 1–28 SBLGNT + stripped Macula morphology (1,002 verses, 18,412 tokens) |
+| `vendor/drbo/acts.json` | `dcd0597b6d43508c29695aff8961a7b165e94f328a458c81f798bdb0ea5cbdfe` | Acts 1–28 Douay-Rheims Challoner English companion (1,002 verses) |
+| `vendor/sblgnt_macula/rom.json` | `a608fdfe6185fe23052ffd78cd016743b4a0ad06f6c2dc2fe4e7be92371fd468` | Romans 1–16 SBLGNT + stripped Macula morphology (430 verses, 7,055 tokens) |
+| `vendor/drbo/rom.json` | `69d887a0af08b04cf22c93e3d39bd147e4321aa9b4576a5ddc548f45bd1169ef` | Romans 1–16 Douay-Rheims Challoner English companion (430 verses) |
+| `vendor/sblgnt_macula/1cor.json` | `7ba3f0b566eca36f2308dccebd1432fbb5bd790c7d8aa2192bfd881f871a008e` | 1 Corinthians 1–16 SBLGNT + stripped Macula morphology (437 verses, 6,812 tokens) |
+| `vendor/drbo/1cor.json` | `0574bcaeb98fe7e1c80fbaeaf5f41c0e92ac9bbdfe6b6d149e4b09d9cfd329e7` | 1 Corinthians 1–16 Douay-Rheims Challoner English companion (437 verses) |
+| `vendor/sblgnt_macula/2cor.json` | `896c2a8d9c9011a4546d14ebac9bb881c39c9b155725e344cc69355c538aae8d` | 2 Corinthians 1–13 SBLGNT + stripped Macula morphology (256 verses, 4,473 tokens) |
+| `vendor/drbo/2cor.json` | `54d991dab35ed5a6d091beae81f351d6359776264b708b194f2b97b03dcfde9f` | 2 Corinthians 1–13 Douay-Rheims Challoner English companion (256 verses) |
+| `vendor/sblgnt_macula/gal.json` | `0b84a40dbdc9c2bbbe1f9de666bd5ac36841f64b872c231df6c2044e2f88dfc6` | Galatians 1–6 SBLGNT + stripped Macula morphology (149 verses, 2,226 tokens) |
+| `vendor/drbo/gal.json` | `1c2ed38001a66688e3604ccbb765d8efea3614b20fa0e3afcd9769ae5a697f1b` | Galatians 1–6 Douay-Rheims Challoner English companion (149 verses) |
+| `vendor/sblgnt_macula/eph.json` | `e0c32d51db78fa1d4df0dc3b1c4f22de1f60473020a237e1e2bc80ac0f8dae94` | Ephesians 1–6 SBLGNT + stripped Macula morphology (155 verses, 2,416 tokens) |
+| `vendor/drbo/eph.json` | `1726176ff66548d4f5b460276519bffedd41f093125042095db81055e9c61f0b` | Ephesians 1–6 Douay-Rheims Challoner English companion (155 verses) |
+| `vendor/sblgnt_macula/phil.json` | `dfec985d71700f867513523047ab029859ed5c76c31cb7f919f761b9a717e033` | Philippians 1–4 SBLGNT + stripped Macula morphology (104 verses, 1,626 tokens) |
+| `vendor/drbo/phil.json` | `c64cc4bba6d925600a7140ddfadaf728ce8c1d3c97943bb91bf23a9d7cb9d15b` | Philippians 1–4 Douay-Rheims Challoner English companion (104 verses) |
+| `vendor/sblgnt_macula/col.json` | `47634a5c1b22a79ab2b49756c2cdd4d9d773fc7de05bb4cb659c2d9e2424cbe9` | Colossians 1–4 SBLGNT + stripped Macula morphology (95 verses, 1,580 tokens) |
+| `vendor/drbo/col.json` | `eb99e1b52dffb3bdffe3c8e5bf62329cfc71281d327001d41db9c4cbede44273` | Colossians 1–4 Douay-Rheims Challoner English companion (95 verses) |

@@ -11,8 +11,8 @@ from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.16-poc"
-PACK_SCOPE = "Full 46-book Catholic Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + New Testament Batch 1: the Four Gospels (Matt, Mark, Luke, John, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 50 of 73 Catholic canon books"
+PACK_VERSION = "0.1.17-poc"
+PACK_SCOPE = "Full 46-book Catholic Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + New Testament Batches 1–2: Gospels, Acts, and Pauline Epistles Rom–Col (Matt–Col, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 58 of 73 Catholic canon books"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 HTML_BLOCK_TAG_RE = re.compile(r"</?(?:br|lb|date|author)\b[^>]*>", re.IGNORECASE)
@@ -88,8 +88,16 @@ BOOKS = [
     ("Mark", "Mark", "Gospels", 48, "mark.json"),
     ("Luke", "Luke", "Gospels", 49, "luke.json"),
     ("John", "John", "Gospels", 50, "john.json"),
+    ("Acts", "Acts", "Acts", 51, "acts.json"),
+    ("Rom", "Romans", "Pauline Epistles", 52, "rom.json"),
+    ("1Cor", "1 Corinthians", "Pauline Epistles", 53, "1cor.json"),
+    ("2Cor", "2 Corinthians", "Pauline Epistles", 54, "2cor.json"),
+    ("Gal", "Galatians", "Pauline Epistles", 55, "gal.json"),
+    ("Eph", "Ephesians", "Pauline Epistles", 56, "eph.json"),
+    ("Phil", "Philippians", "Pauline Epistles", 57, "phil.json"),
+    ("Col", "Colossians", "Pauline Epistles", 58, "col.json"),
 ]
-NT_BOOKS = frozenset({"Matt", "Mark", "Luke", "John"})
+NT_BOOKS = frozenset({"Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col"})
 
 
 def nfc(text: str) -> str:

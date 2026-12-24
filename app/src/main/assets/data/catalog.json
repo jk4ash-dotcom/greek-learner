@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.16-poc",
-  "scope": "Full 46-book Catholic Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + New Testament Batch 1: the Four Gospels (Matt, Mark, Luke, John, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 50 of 73 Catholic canon books",
+  "version": "0.1.17-poc",
+  "scope": "Full 46-book Catholic Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + New Testament Batches 1–2: Gospels, Acts, and Pauline Epistles Rom–Col (Matt–Col, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 58 of 73 Catholic canon books",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -503,15 +503,95 @@
       "verses": 878,
       "asset": "books/John.json",
       "assetGz": "books/John.json.gz"
+    },
+    {
+      "osis": "Acts",
+      "title": "Acts",
+      "division": "Acts",
+      "order": 51,
+      "chapters": 28,
+      "verses": 1002,
+      "asset": "books/Acts.json",
+      "assetGz": "books/Acts.json.gz"
+    },
+    {
+      "osis": "Rom",
+      "title": "Romans",
+      "division": "Pauline Epistles",
+      "order": 52,
+      "chapters": 16,
+      "verses": 430,
+      "asset": "books/Rom.json",
+      "assetGz": "books/Rom.json.gz"
+    },
+    {
+      "osis": "1Cor",
+      "title": "1 Corinthians",
+      "division": "Pauline Epistles",
+      "order": 53,
+      "chapters": 16,
+      "verses": 437,
+      "asset": "books/1Cor.json",
+      "assetGz": "books/1Cor.json.gz"
+    },
+    {
+      "osis": "2Cor",
+      "title": "2 Corinthians",
+      "division": "Pauline Epistles",
+      "order": 54,
+      "chapters": 13,
+      "verses": 256,
+      "asset": "books/2Cor.json",
+      "assetGz": "books/2Cor.json.gz"
+    },
+    {
+      "osis": "Gal",
+      "title": "Galatians",
+      "division": "Pauline Epistles",
+      "order": 55,
+      "chapters": 6,
+      "verses": 149,
+      "asset": "books/Gal.json",
+      "assetGz": "books/Gal.json.gz"
+    },
+    {
+      "osis": "Eph",
+      "title": "Ephesians",
+      "division": "Pauline Epistles",
+      "order": 56,
+      "chapters": 6,
+      "verses": 155,
+      "asset": "books/Eph.json",
+      "assetGz": "books/Eph.json.gz"
+    },
+    {
+      "osis": "Phil",
+      "title": "Philippians",
+      "division": "Pauline Epistles",
+      "order": 57,
+      "chapters": 4,
+      "verses": 104,
+      "asset": "books/Phil.json",
+      "assetGz": "books/Phil.json.gz"
+    },
+    {
+      "osis": "Col",
+      "title": "Colossians",
+      "division": "Pauline Epistles",
+      "order": 58,
+      "chapters": 4,
+      "verses": 95,
+      "asset": "books/Col.json",
+      "assetGz": "books/Col.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 50,
-    "verses": 30894,
-    "tokens": 619783,
-    "glosses": 13589,
+    "books": 58,
+    "verses": 33522,
+    "tokens": 664383,
+    "glosses": 14279,
     "glossStubs": 0
   }
 }

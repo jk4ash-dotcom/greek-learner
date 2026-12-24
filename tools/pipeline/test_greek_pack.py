@@ -79,6 +79,35 @@ ALLOWED_PROPER_VERB_ENDING_LEMMAS = frozenset({"Ἰασόν", "Μαρισά", "�
 ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
     {
         ("νομάς", "adjective"),
+        ("Λυκαονιστί", "adverb"),
+        ("Νέα", "adjective"),
+        ("Τρεῖς", "adjective"),
+        ("γλεῦκος", "noun"),
+        ("δίδωμι", "verb"),
+        ("εἰς", "preposition"),
+        ("εἰσέρχομαι", "verb"),
+        ("εὐθύς", "adjective"),
+        ("θάλασσα", "noun"),
+        ("καλός", "adjective"),
+        ("καλῶς", "adverb"),
+        ("λιμήν", "noun"),
+        ("ναί", "particle"),
+        ("οὔτε", "conjunction"),
+        ("πύλη", "noun"),
+        ("στοά", "noun"),
+        ("χωρίον", "noun"),
+        ("ἀμήν", "noun"),
+        ("ἀναβαίνω", "verb"),
+        ("ἄρχων", "noun"),
+        ("ἐνευλογέω", "verb"),
+        ("ἐνοικέω", "verb"),
+        ("ἐπικατάρατος", "adjective"),
+        ("ἐρυθρός", "adjective"),
+        ("ἐσθίω", "verb"),
+        ("ἕνεκα", "preposition"),
+        ("Ἰουδαϊκῶς", "adverb"),
+        ("ὄντως", "adverb"),
+        ("ὡραῖος", "adjective"),
         ("Αἰγύπτιος", "adjective"),
         ("Βορρᾶς", "noun"),
         ("Ναζίρ", "noun"),
@@ -416,6 +445,14 @@ EXPECTED_BOOKS = [
     ("Mark", "mark.json", 16, 673, 11286),
     ("Luke", "luke.json", 24, 1149, 19446),
     ("John", "john.json", 21, 878, 15625),
+    ("Acts", "acts.json", 28, 1002, 18412),
+    ("Rom", "rom.json", 16, 430, 7055),
+    ("1Cor", "1cor.json", 16, 437, 6812),
+    ("2Cor", "2cor.json", 13, 256, 4473),
+    ("Gal", "gal.json", 6, 149, 2226),
+    ("Eph", "eph.json", 6, 155, 2416),
+    ("Phil", "phil.json", 4, 104, 1626),
+    ("Col", "col.json", 4, 95, 1580),
 ]
 
 
@@ -458,10 +495,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.16-poc")
-        self.assertEqual(catalog["totals"]["books"], 50)
-        self.assertEqual(catalog["totals"]["verses"], 30894)
-        self.assertEqual(catalog["totals"]["tokens"], 619783)
+        self.assertEqual(catalog["version"], "0.1.17-poc")
+        self.assertEqual(catalog["totals"]["books"], 58)
+        self.assertEqual(catalog["totals"]["verses"], 33522)
+        self.assertEqual(catalog["totals"]["tokens"], 664383)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -554,7 +591,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 619783)
+        self.assertEqual(total_tokens, 664383)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -579,7 +616,7 @@ class GreekPackPipelineTest(unittest.TestCase):
             if g["lemma"] in by_lemma:
                 self.assertIn(
                     frozenset({gid, by_lemma[g["lemma"]]["id"]}),
-                    {frozenset({"tbesg:G3376", "tbesg:G3375"}), frozenset({"tbesg:G8402", "lxx:curated:νομαδεσ"})},
+                    {frozenset({"tbesg:G3376", "tbesg:G3375"}), frozenset({"tbesg:G8402", "lxx:curated:νομαδεσ"}), frozenset({"dodson:ευοδια", "tbesg:G2136"})},
                     f"Duplicate lemma {g['lemma']!r}: {by_lemma[g['lemma']]['id']} and {gid}",
                 )
                 self.assertNotEqual(g["pos"], by_lemma[g["lemma"]]["pos"], f"Duplicate lemma {g['lemma']!r} with same POS")
@@ -1542,6 +1579,27 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('Luke', 'Luke.23.26', 7, 'Κυρηναῖον', 'Κυρηναῖος', 'proper noun', 'cyrenian'),
             ('Matt', 'Matt.2.9', 21, 'οὗ', 'οὗ', 'adverb', 'where'),
             ('Luke', 'Luke.4.16', 4, 'οὗ', 'οὗ', 'adverb', 'where'),
+            ('Acts', 'Acts.6.5', 10, 'Στέφανον', 'Στέφανος', 'proper noun', 'stephen'),
+            ('Acts', 'Acts.14.23', 0, 'χειροτονήσαντες', 'χειροτονέω', 'verb', 'to appoint; ordain'),
+            ('Acts', 'Acts.19.28', 11, 'Ἐφεσίων', 'Ἐφέσιος', 'proper noun', 'ephesian'),
+            ('Acts', 'Acts.19.39', 3, 'περαιτέρω', 'περαιτέρω', 'adverb', 'further; beyond'),
+            ('Rom', 'Rom.5.1', 0, 'Δικαιωθέντες', 'δικαιόω', 'verb', 'to justify'),
+            ('Rom', 'Rom.16.9', 8, 'Στάχυν', 'Στάχυς', 'proper noun', 'stachys'),
+            ('1Cor', '1Cor.1.11', 9, 'Χλόης', 'Χλόη', 'proper noun', 'chloe'),
+            ('1Cor', '1Cor.14.16', 17, 'εὐχαριστίᾳ', 'εὐχαριστία', 'noun', 'thankfulness'),
+            ('2Cor', '2Cor.13.13', 13, 'κοινωνία', 'κοινωνία', 'noun', 'participation'),
+            ('Gal', 'Gal.1.14', 18, 'παραδόσεων', 'παράδοσις', 'noun', 'tradition'),
+            ('Eph', 'Eph.5.32', 1, 'μυστήριον', 'μυστήριον', 'noun', 'mystery'),
+            ('Phil', 'Phil.1.1', 17, 'ἐπισκόποις', 'ἐπίσκοπος', 'noun', 'overseer; bishop'),
+            ('Phil', 'Phil.1.1', 19, 'διακόνοις', 'διάκονος', 'noun', 'servant'),
+            ('Phil', 'Phil.4.3', 16, 'Κλήμεντος', 'Κλήμης', 'proper noun', 'clement'),
+            ('Col', 'Col.1.2', 2, 'Κολοσσαῖς', 'Κολοσσαί', 'proper noun', 'colossae'),
+            ('Col', 'Col.2.8', 15, 'παράδοσιν', 'παράδοσις', 'noun', 'tradition'),
+            ('Acts', 'Acts.4.36', 14, 'Κύπριος', 'Κύπριος', 'proper noun', 'cypriot'),
+            ('Acts', 'Acts.21.16', 15, 'Κυπρίῳ', 'Κύπριος', 'proper noun', 'cypriot'),
+            ('Acts', 'Acts.16.9', 8, 'Μακεδών', 'Μακεδών', 'proper noun', 'macedonian'),
+            ('2Cor', '2Cor.9.4', 6, 'Μακεδόνες', 'Μακεδών', 'proper noun', 'macedonian'),
+            ('Acts', 'Acts.12.20', 3, 'Τυρίοις', 'Τύριος', 'proper noun', 'tyrian'),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]
@@ -1555,6 +1613,13 @@ class GreekPackPipelineTest(unittest.TestCase):
             luke_17_37["english"]["text"].startswith("They answering, say to him: Where, Lord? Who said to them:")
         )
         self.assertEqual(luke_17_37["words"][0]["grc"], "καὶ")
+        self.assertTrue(books["Acts"]["Acts.7.56"]["english"]["text"].startswith("And he said: Behold, I see the heavens opened"))
+        self.assertTrue(books["Acts"]["Acts.7.60"]["english"]["text"].startswith("And falling on his knees, he cried with a loud voice"))
+        self.assertTrue(books["Acts"]["Acts.8.1"]["english"]["text"].startswith("And Saul was consenting to his death. And at that time"))
+        self.assertEqual(books["Acts"]["Acts.14.7"]["english"]["text"], "and were there preaching the gospel.")
+        self.assertEqual(books["Acts"]["Acts.14.28"]["english"]["text"], "And they abode no small time with the disciples.")
+        self.assertTrue(books["2Cor"]["2Cor.1.24"]["english"]["text"].startswith("not because we exercise dominion over your faith:"))
+        self.assertTrue(books["2Cor"]["2Cor.13.13"]["english"]["text"].startswith("The grace of our Lord Jesus Christ, and the charity of God"))
 
         by_lemma = {g["lemma"]: g for g in glosses.values()}
         self.assertEqual(by_lemma["ἕνεκεν"]["pos"], "preposition")
