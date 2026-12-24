@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.1-poc",
-  "scope": "Genesis chapters 1-50 (LXX grcbrent + englxxup)",
+  "version": "0.1.3-poc",
+  "scope": "Full Pentateuch: Genesis 1-50 + Exodus 1-40 + Leviticus 1-27 + Numbers 1-36 + Deuteronomy 1-34 (LXX grcbrent + englxxup)",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -13,15 +13,55 @@
       "verses": 1532,
       "asset": "books/Gen.json",
       "assetGz": "books/Gen.json.gz"
+    },
+    {
+      "osis": "Exo",
+      "title": "Exodus",
+      "division": "Pentateuch",
+      "order": 2,
+      "chapters": 40,
+      "verses": 1164,
+      "asset": "books/Exo.json",
+      "assetGz": "books/Exo.json.gz"
+    },
+    {
+      "osis": "Lev",
+      "title": "Leviticus",
+      "division": "Pentateuch",
+      "order": 3,
+      "chapters": 27,
+      "verses": 859,
+      "asset": "books/Lev.json",
+      "assetGz": "books/Lev.json.gz"
+    },
+    {
+      "osis": "Num",
+      "title": "Numbers",
+      "division": "Pentateuch",
+      "order": 4,
+      "chapters": 36,
+      "verses": 1288,
+      "asset": "books/Num.json",
+      "assetGz": "books/Num.json.gz"
+    },
+    {
+      "osis": "Deut",
+      "title": "Deuteronomy",
+      "division": "Pentateuch",
+      "order": 5,
+      "chapters": 34,
+      "verses": 958,
+      "asset": "books/Deut.json",
+      "assetGz": "books/Deut.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 1,
-    "verses": 1532,
-    "tokens": 32789,
-    "glosses": 2170,
+    "books": 5,
+    "verses": 5801,
+    "tokens": 124640,
+    "glosses": 4440,
     "glossStubs": 0
   }
 }

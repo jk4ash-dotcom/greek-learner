@@ -18,9 +18,17 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 
 ## Vendored Files in This Repository
 
-| File | SHA-256 |
-|---|---|
-| `vendor/grcbrent/gen.json` | `9d8e1c5c56b865f547cfe3c25a51d7e2ca8b942e04a22679148d43b3e3d26b7a` |
-| `vendor/englxxup/gen.json` | `a3f412898f7e20f56cea0870b129bb0df1678f6f912f7baaace192ed2cc2f5fe` |
-| `vendor/lexicon/gen_lexicon.json` | `4e8dd50e2bb15c5167bcfca18e8731e3d24c52a1afd64a528aa415d4663780cd` |
-| `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` |
+| File | SHA-256 | Notes |
+|---|---|---|
+| `vendor/grcbrent/gen.json` | `9d8e1c5c56b865f547cfe3c25a51d7e2ca8b942e04a22679148d43b3e3d26b7a` | Genesis 1–50 (1,532 verses) |
+| `vendor/grcbrent/exo.json` | `7b6c98b159a938da6604181d22da7844fb20c7ff1b2719957eb5b41865d2836a` | Exodus 1–40 (1,164 integer verses; Brenton sub-verses `28:29a`→`28:29` and `35:12a`→`35:12` joined verbatim, 0 tokens dropped) |
+| `vendor/grcbrent/lev.json` | `5f80af84ff9f70c9ed497ec67a083cc63d7ec3cf1abb92aab2396c1fd68bacc5` | Leviticus 1–27 (859 verses) |
+| `vendor/grcbrent/num.json` | `05975dc9362d4d2e5f2bfc9d895f6ac547dd7177324bc79110c60e16c89073fa` | Numbers 1–36 (1,288 verses; 0 sub-verses) |
+| `vendor/grcbrent/deut.json` | `9f3ed53e23174387764326bd0745b975d350c539fb8cd62c6bd284998eea6468` | Deuteronomy 1–34 (958 verses; 0 sub-verses) |
+| `vendor/englxxup/gen.json` | `a3f412898f7e20f56cea0870b129bb0df1678f6f912f7baaace192ed2cc2f5fe` | Genesis 1–50 English companion |
+| `vendor/englxxup/exo.json` | `52ce022a19634591e463940e2d75f9f06ccbabfcf73e2639780599b6dc08d08a` | Exodus 1–40 English companion (same sub-verse join) |
+| `vendor/englxxup/lev.json` | `01e9e378cef20273198b5b12f152374e544c973debf25e94df81ba05aaaeaeb2` | Leviticus 1–27 English companion |
+| `vendor/englxxup/num.json` | `ecde67597434ffb192ef24a639c249714491b65b653fc07692b5f45d5e9ac1e3` | Numbers 1–36 English companion |
+| `vendor/englxxup/deut.json` | `58be2ecc113097ea8bf099fdcfa6beca73a6be15eca462718969b61ba0c3fd50` | Deuteronomy 1–34 English companion |
+| `vendor/lexicon/lexicon.json` | `a7c37071cea37711d83d20b941c9a909b5ffde28ff89f7aa1e89f799da2e7430` | Full curated Pentateuch lexicon (13,903 token analyses, 4,440 glosses) |
+| `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |

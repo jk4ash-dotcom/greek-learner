@@ -7,7 +7,7 @@ import unicodedata
 import unittest
 from pathlib import Path
 
-from build_greek_pack import ALLOWED_POS, build_pack
+from build_greek_pack import ALLOWED_POS, BOOKS, build_pack
 
 REPO = Path(__file__).resolve().parents[2]
 ASSETS_DATA = REPO / "app/src/main/assets/data"
@@ -21,6 +21,13 @@ FORBIDDEN_AGENT_LEAKS = re.compile(
     r"\b(?:grammateus|scriba|sofer|mahomes|andy|flagged|review pass|check by|TODO|TBD)\b",
     re.IGNORECASE,
 )
+EXPECTED_BOOKS = [
+    ("Gen", "gen.json", 50, 1532, 32789),
+    ("Exo", "exo.json", 40, 1164, 24823),
+    ("Lev", "lev.json", 27, 859, 19134),
+    ("Num", "num.json", 36, 1288, 25052),
+    ("Deut", "deut.json", 34, 958, 22842),
+]
 
 
 def walk_keys(obj):
@@ -43,86 +50,186 @@ class GreekPackPipelineTest(unittest.TestCase):
                 shas_b = build_pack(REPO, out2)
                 self.assertEqual(shas_a, shas_b)
 
-            for rel in ("books/Gen.json.gz", "glosses.json.gz", "catalog.json"):
+            rels = [f"books/{osis}.json.gz" for osis, *_ in BOOKS] + ["glosses.json.gz", "catalog.json"]
+            for rel in rels:
                 self.assertEqual(
                     (ASSETS_DATA / rel).read_bytes(),
                     (out / rel).read_bytes(),
                     f"Shipped {rel} differs from deterministic rebuild",
                 )
 
-    def test_catalog_and_genesis_full_parity_zero_stubs(self):
+    def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.1-poc")
-        self.assertEqual(catalog["totals"]["books"], 1)
-        self.assertEqual(catalog["books"][0]["chapters"], 50)
-        self.assertEqual(catalog["totals"]["verses"], 1532)
-        self.assertEqual(catalog["totals"]["tokens"], 32789)
+        self.assertEqual(catalog["version"], "0.1.3-poc")
+        self.assertEqual(catalog["totals"]["books"], 5)
+        self.assertEqual(catalog["totals"]["verses"], 5801)
+        self.assertEqual(catalog["totals"]["tokens"], 124640)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
-        gen = json.loads(gzip.decompress((ASSETS_DATA / "books/Gen.json.gz").read_bytes()).decode("utf-8"))
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
-
-        grc_src = json.loads((REPO / "vendor/grcbrent/gen.json").read_text(encoding="utf-8"))
-        en_src = json.loads((REPO / "vendor/englxxup/gen.json").read_text(encoding="utf-8"))
-
-        self.assertEqual(len(gen["verses"]), 1532)
-        self.assertEqual(len(gen["chapters"]), 50)
-        self.assertEqual([c["chapter"] for c in gen["chapters"]], list(range(1, 51)))
-        self.assertEqual(sum(len(c["verseIds"]) for c in gen["chapters"]), 1532)
-
-        token_count = 0
         used_gloss_ids = set()
-        for idx, verse in enumerate(gen["verses"]):
-            exp_ch = int(grc_src[idx]["chapter"])
-            exp_vs = int(grc_src[idx]["verse"])
-            self.assertEqual(verse["id"], f"Gen.{exp_ch}.{exp_vs}")
-            self.assertEqual(verse["greek"], unicodedata.normalize("NFC", grc_src[idx]["text"]))
-            self.assertEqual(verse["english"]["text"], unicodedata.normalize("NFC", en_src[idx]["text"]))
-            self.assertGreater(len(verse["words"]), 0)
-            for tok in verse["words"]:
-                token_count += 1
-                self.assertEqual(tok["grc"], unicodedata.normalize("NFC", tok["grc"]))
-                self.assertEqual(tok["lemma"], unicodedata.normalize("NFC", tok["lemma"]))
-                self.assertIn(tok["pos"], ALLOWED_POS, f"Invalid token POS {tok['pos']!r} in {verse['id']}")
-                gid = tok["glossId"]
-                self.assertFalse(gid.startswith("stub:"), f"Stub gloss in {verse['id']}: {tok}")
-                self.assertIn(gid, glosses)
-                used_gloss_ids.add(gid)
-                g = glosses[gid]
-                self.assertIn(g["pos"], ALLOWED_POS, f"Invalid gloss POS {g['pos']!r} for {gid}")
-                self.assertTrue(g["primary"].strip())
-                self.assertTrue(g["definition"].strip())
-                self.assertTrue(g["source"].strip())
-                self.assertNotEqual(g["source"], "stub")
+        total_tokens = 0
 
-        self.assertEqual(token_count, 32789)
+        for idx_book, (osis, filename, exp_ch, exp_vs, exp_tok) in enumerate(EXPECTED_BOOKS):
+            self.assertEqual(catalog["books"][idx_book]["osis"], osis)
+            self.assertEqual(catalog["books"][idx_book]["chapters"], exp_ch)
+            self.assertEqual(catalog["books"][idx_book]["verses"], exp_vs)
+
+            pack = json.loads(gzip.decompress((ASSETS_DATA / f"books/{osis}.json.gz").read_bytes()).decode("utf-8"))
+            grc_src = json.loads((REPO / "vendor/grcbrent" / filename).read_text(encoding="utf-8"))
+            en_src = json.loads((REPO / "vendor/englxxup" / filename).read_text(encoding="utf-8"))
+
+            self.assertEqual(len(pack["verses"]), exp_vs)
+            self.assertEqual(len(pack["chapters"]), exp_ch)
+            self.assertEqual([c["chapter"] for c in pack["chapters"]], list(range(1, exp_ch + 1)))
+            self.assertEqual(sum(len(c["verseIds"]) for c in pack["chapters"]), exp_vs)
+
+            book_tokens = 0
+            for idx, verse in enumerate(pack["verses"]):
+                ch_num = int(grc_src[idx]["chapter"])
+                vs_num = int(grc_src[idx]["verse"])
+                self.assertEqual(verse["id"], f"{osis}.{ch_num}.{vs_num}")
+                self.assertEqual(verse["greek"], unicodedata.normalize("NFC", grc_src[idx]["text"]))
+                self.assertEqual(verse["english"]["text"], unicodedata.normalize("NFC", en_src[idx]["text"]))
+                self.assertGreater(len(verse["words"]), 0)
+                for tok in verse["words"]:
+                    book_tokens += 1
+                    total_tokens += 1
+                    self.assertEqual(tok["grc"], unicodedata.normalize("NFC", tok["grc"]))
+                    self.assertEqual(tok["lemma"], unicodedata.normalize("NFC", tok["lemma"]))
+                    self.assertIn(tok["pos"], ALLOWED_POS, f"Invalid token POS {tok['pos']!r} in {verse['id']}")
+                    gid = tok["glossId"]
+                    self.assertFalse(gid.startswith("stub:"), f"Stub gloss in {verse['id']}: {tok}")
+                    self.assertIn(gid, glosses)
+                    used_gloss_ids.add(gid)
+                    g = glosses[gid]
+                    self.assertIn(g["pos"], ALLOWED_POS, f"Invalid gloss POS {g['pos']!r} for {gid}")
+                    self.assertTrue(g["primary"].strip())
+                    self.assertTrue(g["definition"].strip())
+                    self.assertTrue(g["source"].strip())
+                    self.assertNotEqual(g["source"], "stub")
+
+            self.assertEqual(book_tokens, exp_tok)
+
+        self.assertEqual(total_tokens, 124640)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
-    def test_genesis_lxx_curated_glosses_and_pronoun_guards(self):
-        gen = json.loads(gzip.decompress((ASSETS_DATA / "books/Gen.json.gz").read_bytes()).decode("utf-8"))
+    def test_lxx_curated_glosses_and_homograph_guards(self):
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
         by_lemma = {g["lemma"]: g for g in glosses.values()}
 
-        self.assertIn("firmament", by_lemma["στερέωμα"]["primary"].lower())
-        self.assertIn("gathering", by_lemma["σύστημα"]["primary"].lower())
-        self.assertIn("tree", by_lemma["ξύλον"]["primary"].lower())
-        self.assertIn("hover", by_lemma["ἐπιφέρω"]["primary"].lower())
-        self.assertIn("gathering", by_lemma["συναγωγή"]["primary"].lower())
-        self.assertIn("herb", by_lemma["βοτάνη"]["primary"].lower())
-        self.assertIn("covenant", by_lemma["διαθήκη"]["primary"].lower())
-        self.assertIn("burnt offering", by_lemma["ὁλοκάρπωσις"]["primary"].lower())
+        expected_substrs = {
+            "στερέωμα": "firmament",
+            "σύστημα": "gathering",
+            "ξύλον": "tree",
+            "ἐπιφέρω": "hover",
+            "συναγωγή": "gathering",
+            "βοτάνη": "herb",
+            "διαθήκη": "covenant",
+            "ὁλοκάρπωσις": "burnt offering",
+            "ὁλοκαύτωμα": "burnt offering",
+            "λέπρα": "mildew",
+            "χαλκοῦς": "bronze",
+            "σημεῖον": "signal-pole",
+            "παραβολή": "oracle",
+            "εὐλογία": "blessing",
+            "εὔχομαι": "vow",
+            "ἁγνισμός": "consecration",
+            "ἐπιφαίνω": "shine",
+            "ἐλεέω": "mercy",
+            "φυγαδευτήριον": "refuge",
+            "ἀγχιστεύω": "avenger",
+            "ἀκουσίως": "unintentionally",
+            "φονευτής": "manslayer",
+            "δικαίωμα": "ordinance",
+            "ἀνάθεμα": "destruction",
+            "ἀναθεματίζω": "destruction",
+            "προσήλυτος": "sojourner",
+            "ἀσάλευτος": "frontlet",
+            "ἀποστάσιον": "divorce",
+            "θραύω": "crush",
+            "ἱλαστήριον": "mercy seat",
+            "σκηνή": "tabernacle",
+            "κιβωτός": "ark",
+            "θυσιαστήριον": "altar",
+            "θυσία": "sacrifice",
+            "ἐξιλάσκομαι": "atonement",
+            "ἐξιλασμός": "atonement",
+            "πάσχα": "passover",
+            "ἄζυμος": "unleavened",
+            "ἅγιος": "holy",
+            "ἁγιάζω": "consecrate",
+            "ἁγίασμα": "sanctuary",
+            "λειτουργία": "ministry",
+            "λειτουργέω": "service",
+            "ἱερεύς": "priest",
+            "ἱερατεία": "priesthood",
+            "ἀρχιερεύς": "high priest",
+            "καθαρός": "clean",
+            "ἀκάθαρτος": "unclean",
+            "ἀποπομπαῖος": "scapegoat",
+            "πρόθεσις": "presence",
+            "λυχνία": "lampstand",
+            "θυμίαμα": "incense",
+            "καταπέτασμα": "veil",
+            "ἐπωμίς": "ephod",
+            "λογεῖον": "breastpiece",
+            "χρίω": "anoint",
+            "χρῖσμα": "anointing",
+            "βδέλυγμα": "abomination",
+            "σάββατον": "sabbath",
+            "ἄφεσις": "jubilee",
+            "εἰμί": "3:14",
+            "ἁφή": "skin",
+            "κρέας": "flesh",
+            "κανοῦν": "basket",
+        }
+        for lemma, substr in expected_substrs.items():
+            self.assertIn(lemma, by_lemma, f"Missing curated lemma {lemma}")
+            self.assertIn(
+                substr,
+                by_lemma[lemma]["primary"].lower(),
+                f"Expected {substr!r} in primary gloss for {lemma}: {by_lemma[lemma]['primary']!r}",
+            )
 
-        for verse in gen["verses"]:
-            for w in verse["words"]:
-                if w["grc"] in ("αὐτούς", "αὐτοὺς"):
-                    self.assertEqual(w["lemma"], "αὐτός", f"Mis-lemmatized {w['grc']} in {verse['id']}")
+        surface_guards = {
+            "αὐτούς": "αὐτός",
+            "αὐτοὺς": "αὐτός",
+            "κρεῶν": "κρέας",
+            "βοὸς": "βοῦς",
+            "βοᾷ": "βοάω",
+            "κανᾶ": "κανοῦν",
+            "λινῆν": "λινοῦς",
+            "ἐπαύλεσιν": "ἔπαυλις",
+            "βλαστούς": "βλαστός",
+            "νέα": "νέος",
+            "εἷς": "εἷς",
+            "εἰς": "εἰς",
+            "Ἐσεβὼν": "Ἐσεβών",
+            "Ἀρνῶν": "Ἀρνών",
+            "δορκάδα": "δορκάς",
+            "χαλκοῦν": "χαλκοῦς",
+            "θραύσει": "θραύω",
+            "ὤσῃ": "ὠθέω",
+            "ἁλῷ": "ἁλίσκομαι",
+            "Ναυῆ": "Ναυή",
+        }
+        for osis, *_ in BOOKS:
+            pack = json.loads(gzip.decompress((ASSETS_DATA / f"books/{osis}.json.gz").read_bytes()).decode("utf-8"))
+            for verse in pack["verses"]:
+                for w in verse["words"]:
+                    if w["grc"] in surface_guards:
+                        self.assertEqual(
+                            w["lemma"],
+                            surface_guards[w["grc"]],
+                            f"Mis-lemmatized {w['grc']} in {verse['id']}: got {w['lemma']}",
+                        )
 
     def test_zero_soft_hyphens_in_assets_and_vendor(self):
-        for rel in ("catalog.json",):
-            raw = (ASSETS_DATA / rel).read_text(encoding="utf-8")
-            self.assertNotIn("\u00ad", raw, f"Soft hyphen U+00AD found in {rel}")
-        for rel in ("books/Gen.json.gz", "glosses.json.gz"):
+        raw_cat = (ASSETS_DATA / "catalog.json").read_text(encoding="utf-8")
+        self.assertNotIn("\u00ad", raw_cat, "Soft hyphen U+00AD found in catalog.json")
+        for rel in [f"books/{osis}.json.gz" for osis, *_ in BOOKS] + ["glosses.json.gz"]:
             raw = gzip.decompress((ASSETS_DATA / rel).read_bytes()).decode("utf-8")
             self.assertNotIn("\u00ad", raw, f"Soft hyphen U+00AD found in {rel}")
         for vendor_json in sorted((REPO / "vendor").rglob("*.json")):
@@ -130,24 +237,27 @@ class GreekPackPipelineTest(unittest.TestCase):
             self.assertNotIn("\u00ad", raw, f"Soft hyphen U+00AD found in {vendor_json.relative_to(REPO)}")
 
     def test_polytonic_greek_nfc_preserved(self):
-        gen = json.loads(gzip.decompress((ASSETS_DATA / "books/Gen.json.gz").read_bytes()).decode("utf-8"))
-        v1 = gen["verses"][0]
-        self.assertIn("ἀρχῇ", v1["greek"])
-        self.assertIn("ἐποίησεν", v1["greek"])
-        self.assertIn("γῆν", v1["greek"])
-        has_polytonic = any(
-            0x1F00 <= ord(ch) <= 0x1FFF
-            for v in gen["verses"]
-            for ch in v["greek"]
-        )
-        self.assertTrue(has_polytonic, "Expected polytonic Greek codepoints (U+1F00..U+1FFF)")
+        for osis, *_ in BOOKS:
+            pack = json.loads(gzip.decompress((ASSETS_DATA / f"books/{osis}.json.gz").read_bytes()).decode("utf-8"))
+            has_polytonic = any(
+                0x1F00 <= ord(ch) <= 0x1FFF
+                for v in pack["verses"]
+                for ch in v["greek"]
+            )
+            self.assertTrue(has_polytonic, f"Expected polytonic Greek codepoints in {osis}")
 
     def test_zero_marble_sa_nc_catss_and_agent_leaks_in_assets_and_vendor(self):
         json_payloads = [
             ("catalog.json", json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))),
-            ("Gen.json.gz", json.loads(gzip.decompress((ASSETS_DATA / "books/Gen.json.gz").read_bytes()).decode("utf-8"))),
             ("glosses.json.gz", json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))),
         ]
+        for osis, *_ in BOOKS:
+            json_payloads.append(
+                (
+                    f"{osis}.json.gz",
+                    json.loads(gzip.decompress((ASSETS_DATA / f"books/{osis}.json.gz").read_bytes()).decode("utf-8")),
+                )
+            )
         for vendor_json in sorted((REPO / "vendor").rglob("*.json")):
             rel = str(vendor_json.relative_to(REPO))
             json_payloads.append((rel, json.loads(vendor_json.read_text(encoding="utf-8"))))
