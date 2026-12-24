@@ -10424,9 +10424,9 @@
       "glossId": "lxx:curated:κυνηγιον"
     },
     "Κυπίυο": {
-      "lemma": "Κυπίυο",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:κυπιυο"
+      "lemma": "κύριος",
+      "pos": "noun",
+      "glossId": "tbesg:G2962"
     },
     "Κυρίου": {
       "lemma": "κύριος",
@@ -20549,9 +20549,9 @@
       "glossId": "tbesg:G4876"
     },
     "Συνήχθημεν": {
-      "lemma": "συνέχω",
+      "lemma": "συνάγω",
       "pos": "verb",
-      "glossId": "tbesg:G4912"
+      "glossId": "tbesg:G4863"
     },
     "Συνήχθησαν": {
       "lemma": "συνάγω",
@@ -33969,9 +33969,9 @@
       "glossId": "tbesg:G1189"
     },
     "δεηθήσῃ": {
-      "lemma": "δέω",
+      "lemma": "δέομαι",
       "pos": "verb",
-      "glossId": "tbesg:G1210"
+      "glossId": "tbesg:G1189"
     },
     "δεηθείς": {
       "lemma": "δέομαι",
@@ -39759,9 +39759,9 @@
       "glossId": "tbesg:G1345"
     },
     "δικαιώσας": {
-      "lemma": "δικαίως",
-      "pos": "adverb",
-      "glossId": "tbesg:G1346"
+      "lemma": "δικαιόω",
+      "pos": "verb",
+      "glossId": "tbesg:G1344"
     },
     "δικαιώσατε": {
       "lemma": "δικαιόω",
@@ -40034,9 +40034,9 @@
       "glossId": "tbesg:G1362"
     },
     "διπλὰς": {
-      "lemma": "διαπλέω",
-      "pos": "verb",
-      "glossId": "tbesg:G1277"
+      "lemma": "διπλοῦς",
+      "pos": "adjective",
+      "glossId": "tbesg:G1362"
     },
     "διπλᾶ": {
       "lemma": "διπλοῦς",
@@ -41289,9 +41289,9 @@
       "glossId": "tbesg:G1404"
     },
     "δράκοντες": {
-      "lemma": "δράκος",
+      "lemma": "δράκων",
       "pos": "noun",
-      "glossId": "tbesg:G20262"
+      "glossId": "tbesg:G1404"
     },
     "δράκοντι": {
       "lemma": "δράκων",
@@ -41349,9 +41349,9 @@
       "glossId": "tbesg:G6967"
     },
     "δρακί": {
-      "lemma": "δράκος",
+      "lemma": "δράξ",
       "pos": "noun",
-      "glossId": "tbesg:G20262"
+      "glossId": "tbesg:G6968"
     },
     "δρακόντων": {
       "lemma": "δράκων",
@@ -82484,9 +82484,9 @@
       "glossId": "tbesg:G3956"
     },
     "πάντε": {
-      "lemma": "πάντῃ",
-      "pos": "adverb",
-      "glossId": "tbesg:G3839"
+      "lemma": "πᾶς",
+      "pos": "adjective",
+      "glossId": "tbesg:G3956"
     },
     "πάντες": {
       "lemma": "πᾶς",
@@ -93544,9 +93544,9 @@
       "glossId": "tbesg:G4127"
     },
     "πληγῆτε": {
-      "lemma": "πληγή",
-      "pos": "noun",
-      "glossId": "tbesg:G4127"
+      "lemma": "πλήσσω",
+      "pos": "verb",
+      "glossId": "tbesg:G4141"
     },
     "πληγῇ": {
       "lemma": "πληγή",
@@ -107344,9 +107344,9 @@
       "glossId": "tbesg:G4731"
     },
     "στερεὰν": {
-      "lemma": "στερέω",
-      "pos": "verb",
-      "glossId": "tbesg:G9166"
+      "lemma": "στερεός",
+      "pos": "adjective",
+      "glossId": "tbesg:G4731"
     },
     "στερεὸν": {
       "lemma": "στερέω",
@@ -132609,9 +132609,9 @@
       "glossId": "tbesg:G0447"
     },
     "ἀνήσω": {
-      "lemma": "ἄνω",
-      "pos": "adverb",
-      "glossId": "tbesg:G0507"
+      "lemma": "ἀνίημι",
+      "pos": "verb",
+      "glossId": "tbesg:G0447"
     },
     "ἀνήφθη": {
       "lemma": "ἀνάπτω",
@@ -135519,9 +135519,9 @@
       "glossId": "tbesg:G0337"
     },
     "ἀνεῖται": {
-      "lemma": "ἄνω",
-      "pos": "adverb",
-      "glossId": "tbesg:G0507"
+      "lemma": "ἀνίημι",
+      "pos": "verb",
+      "glossId": "tbesg:G0447"
     },
     "ἀνεῳγμένην": {
       "lemma": "ἀνοίγω",
@@ -137269,9 +137269,9 @@
       "glossId": "tbesg:G0456"
     },
     "ἀνῶμεν": {
-      "lemma": "ἄνω",
-      "pos": "adverb",
-      "glossId": "tbesg:G0507"
+      "lemma": "ἀνίημι",
+      "pos": "verb",
+      "glossId": "tbesg:G0447"
     },
     "ἀξία": {
       "lemma": "ἄξιος",
@@ -139684,9 +139684,9 @@
       "glossId": "tbesg:G0650"
     },
     "ἀπεστήσαμεν": {
-      "lemma": "ἀποστάζω",
+      "lemma": "ἀφίστημι",
       "pos": "verb",
-      "glossId": "tbesg:G6486"
+      "glossId": "tbesg:G0868"
     },
     "ἀπεσταλμένα": {
       "lemma": "ἀποστέλλω",
@@ -144829,9 +144829,9 @@
       "glossId": "tbesg:G0765"
     },
     "ἀσεβεῖτε": {
-      "lemma": "ἀσέβεια",
-      "pos": "noun",
-      "glossId": "tbesg:G0763"
+      "lemma": "ἀσεβέω",
+      "pos": "verb",
+      "glossId": "tbesg:G0764"
     },
     "ἀσεβοῦς": {
       "lemma": "ἀσεβής",
@@ -145729,9 +145729,9 @@
       "glossId": "lxx:curated:αφεσισ"
     },
     "ἀφέστακα": {
-      "lemma": "ἀποστάζω",
+      "lemma": "ἀφίστημι",
       "pos": "verb",
-      "glossId": "tbesg:G6486"
+      "glossId": "tbesg:G0868"
     },
     "ἀφέστηκας": {
       "lemma": "ἀφίστημι",
@@ -146064,9 +146064,9 @@
       "glossId": "tbesg:G0851"
     },
     "ἀφείλατό": {
-      "lemma": "ἀπειλέω",
+      "lemma": "ἀφαιρέω",
       "pos": "verb",
-      "glossId": "tbesg:G0546"
+      "glossId": "tbesg:G0851"
     },
     "ἀφείλετο": {
       "lemma": "ἀφαιρέω",
@@ -146174,9 +146174,9 @@
       "glossId": "tbesg:G0868"
     },
     "ἀφεστηκότες": {
-      "lemma": "ἀποστάζω",
+      "lemma": "ἀφίστημι",
       "pos": "verb",
-      "glossId": "tbesg:G6486"
+      "glossId": "tbesg:G0868"
     },
     "ἀφεστηκὸς": {
       "lemma": "ἀφίστημι",
@@ -147314,9 +147314,9 @@
       "glossId": "tbesg:G6226"
     },
     "ἁλώσῃ": {
-      "lemma": "ἀλοάω",
+      "lemma": "ἁλίσκομαι",
       "pos": "verb",
-      "glossId": "tbesg:G0248"
+      "glossId": "tbesg:G6226"
     },
     "ἁλὶ": {
       "lemma": "ἅλς",
@@ -147929,9 +147929,9 @@
       "glossId": "lxx:curated:αφη"
     },
     "ἁφθήσεται": {
-      "lemma": "ἀποτίθημι",
+      "lemma": "ἅπτω",
       "pos": "verb",
-      "glossId": "tbesg:G0659"
+      "glossId": "tbesg:G0680"
     },
     "ἁφὴ": {
       "lemma": "ἀφίημι",
@@ -149009,14 +149009,14 @@
       "glossId": "tbesg:G6383"
     },
     "ἄξουσι": {
-      "lemma": "ἄξων",
-      "pos": "noun",
-      "glossId": "tbesg:G6383"
+      "lemma": "ἄγω",
+      "pos": "verb",
+      "glossId": "tbesg:G0071"
     },
     "ἄξουσιν": {
-      "lemma": "ἄξων",
-      "pos": "noun",
-      "glossId": "tbesg:G6383"
+      "lemma": "ἄγω",
+      "pos": "verb",
+      "glossId": "tbesg:G0071"
     },
     "ἄξω": {
       "lemma": "ἄγω",
@@ -149107,11 +149107,6 @@
       "lemma": "ἄρα",
       "pos": "conjunction",
       "glossId": "tbesg:G0686"
-    },
-    "ἄραβα": {
-      "lemma": "ἀραβών",
-      "pos": "noun",
-      "glossId": "as:αραβων"
     },
     "ἄραι": {
       "lemma": "αἴρω",
@@ -150264,9 +150259,9 @@
       "glossId": "tbesg:G0246"
     },
     "ἈΜΜΩΝ": {
-      "lemma": "ἄμμος",
-      "pos": "noun",
-      "glossId": "tbesg:G0285"
+      "lemma": "Ἀμμών",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αμμων"
     },
     "ἈΜΩΣ": {
       "lemma": "Ἀμώς",
@@ -153224,9 +153219,9 @@
       "glossId": "tbesg:G0649"
     },
     "Ἀπέστησαν": {
-      "lemma": "ἀποστάζω",
+      "lemma": "ἀφίστημι",
       "pos": "verb",
-      "glossId": "tbesg:G6486"
+      "glossId": "tbesg:G0868"
     },
     "Ἀπέστησεν": {
       "lemma": "ἀφίστημι",
@@ -153634,9 +153629,9 @@
       "glossId": "tbesg:G0568"
     },
     "Ἀπώσατο": {
-      "lemma": "ἀποφέρω",
+      "lemma": "ἀπωθέω",
       "pos": "verb",
-      "glossId": "tbesg:G0667"
+      "glossId": "lxx:curated:απωθεω"
     },
     "Ἀπώσειεν": {
       "lemma": "ἀπωθέω",
@@ -158229,9 +158224,9 @@
       "glossId": "tbesg:G1210"
     },
     "ἐδεήθημεν": {
-      "lemma": "δέω",
+      "lemma": "δέομαι",
       "pos": "verb",
-      "glossId": "tbesg:G1210"
+      "glossId": "tbesg:G1189"
     },
     "ἐδεήθην": {
       "lemma": "δέω",
@@ -158244,9 +158239,9 @@
       "glossId": "tbesg:G1210"
     },
     "ἐδεήθησαν": {
-      "lemma": "δέω",
+      "lemma": "δέομαι",
       "pos": "verb",
-      "glossId": "tbesg:G1210"
+      "glossId": "tbesg:G1189"
     },
     "ἐδεδοίκειν": {
       "lemma": "δεῖδω",
@@ -173469,9 +173464,9 @@
       "glossId": "tbesg:G7299"
     },
     "ἐξῇρα": {
-      "lemma": "ξηρός",
-      "pos": "adjective",
-      "glossId": "tbesg:G3584"
+      "lemma": "ἐξαίρω",
+      "pos": "verb",
+      "glossId": "tbesg:G1808"
     },
     "ἐξῇραν": {
       "lemma": "ἐξαίρω",
@@ -174479,9 +174474,9 @@
       "glossId": "tbesg:G2007"
     },
     "ἐπίθου": {
-      "lemma": "πίθος",
-      "pos": "noun",
-      "glossId": "tbesg:G8792"
+      "lemma": "ἐπιτίθημι",
+      "pos": "verb",
+      "glossId": "tbesg:G2007"
     },
     "ἐπίκεισθέ": {
       "lemma": "ἐπίκειμαι",
@@ -179924,9 +179919,9 @@
       "glossId": "tbesg:G4105"
     },
     "ἐπλάνησας": {
-      "lemma": "πλάνης",
-      "pos": "noun",
-      "glossId": "as:πλανησ"
+      "lemma": "πλανάω",
+      "pos": "verb",
+      "glossId": "tbesg:G4105"
     },
     "ἐπλάνησε": {
       "lemma": "πλανάω",
@@ -190624,9 +190619,9 @@
       "glossId": "tbesg:G2980"
     },
     "ἘΜΑΛΑΚΙΣΘΗ": {
-      "lemma": "ἘΜΑΛΑΚΙΣΘΗ",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:εμαλακισθη"
+      "lemma": "μαλακίζομαι",
+      "pos": "verb",
+      "glossId": "tbesg:G8242"
     },
     "ἘΝ": {
       "lemma": "ἐν",
@@ -204139,9 +204134,9 @@
       "glossId": "lxx:proper:ισραηλ"
     },
     "Ἰσρὴλ": {
-      "lemma": "Ἰσρήλ",
+      "lemma": "Ἰσραήλ",
       "pos": "proper noun",
-      "glossId": "lxx:proper:ισρηλ"
+      "glossId": "lxx:proper:ισραηλ"
     },
     "Ἰσσάαρ": {
       "lemma": "Ἰσσαάρ",
@@ -219039,18 +219034,6 @@
       "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
       "strong": ""
     },
-    "as:αραβων": {
-      "id": "as:αραβων",
-      "lemma": "ἀραβών",
-      "pos": "noun",
-      "primary": "ἀραβών, v.s. ἀρραβών.",
-      "senses": [
-        "ἀραβών, v.s. ἀρραβών."
-      ],
-      "definition": "ἀραβών, v.s. ἀρραβών.",
-      "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
-      "strong": ""
-    },
     "as:καλλιων": {
       "id": "as:καλλιων",
       "lemma": "καλλίων",
@@ -219120,18 +219103,6 @@
         "πετάομαι, [in LXX: De 4:17*;] false form of ποτάομαι, poët., frequentat. of πέτο"
       ],
       "definition": "πετάομαι, [in LXX: De 4:17*;] false form of ποτάομαι, poët., frequentat. of πέτομαι (Aristoph., al.), Rec. for πέτομαι (q.v., cf. Veitch, s.v.).",
-      "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
-      "strong": ""
-    },
-    "as:πλανησ": {
-      "id": "as:πλανησ",
-      "lemma": "πλάνης",
-      "pos": "noun",
-      "primary": "* πλάνης, -ητος, ὁ, v.s. πλανήτης.",
-      "senses": [
-        "* πλάνης, -ητος, ὁ, v.s. πλανήτης."
-      ],
-      "definition": "* πλάνης, -ητος, ὁ, v.s. πλανήτης.",
       "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
       "strong": ""
     },
@@ -254243,18 +254214,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:proper:εμαλακισθη": {
-      "id": "lxx:proper:εμαλακισθη",
-      "lemma": "ἘΜΑΛΑΚΙΣΘΗ",
-      "pos": "proper noun",
-      "primary": "Emalakisthe",
-      "senses": [
-        "Emalakisthe"
-      ],
-      "definition": "Proper name in the Septuagint (ἘΜΑΛΑΚΙΣΘΗ).",
-      "source": "LXX proper noun (eBible grcbrent)",
-      "strong": ""
-    },
     "lxx:proper:εμασου": {
       "id": "lxx:proper:εμασου",
       "lemma": "Ἐμασού",
@@ -262590,18 +262549,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:proper:ισρηλ": {
-      "id": "lxx:proper:ισρηλ",
-      "lemma": "Ἰσρήλ",
-      "pos": "proper noun",
-      "primary": "Isrel",
-      "senses": [
-        "Isrel"
-      ],
-      "definition": "Proper name in the Septuagint (Ἰσρήλ).",
-      "source": "LXX proper noun (eBible grcbrent)",
-      "strong": ""
-    },
     "lxx:proper:ισσααρ": {
       "id": "lxx:proper:ισσααρ",
       "lemma": "Ἰσσαάρ",
@@ -264857,18 +264804,6 @@
       ],
       "definition": "Proper name Kuamonos (LXX Greek Κυαμῶνος).",
       "source": "Curated LXX Proper Name (Public Domain)",
-      "strong": ""
-    },
-    "lxx:proper:κυπιυο": {
-      "id": "lxx:proper:κυπιυο",
-      "lemma": "Κυπίυο",
-      "pos": "proper noun",
-      "primary": "Kupiuo",
-      "senses": [
-        "Kupiuo"
-      ],
-      "definition": "Proper name in the Septuagint (Κυπίυο).",
-      "source": "LXX proper noun (eBible grcbrent)",
       "strong": ""
     },
     "lxx:proper:κυροιυ": {
@@ -288778,9 +288713,9 @@
       "id": "tbesg:G0763",
       "lemma": "ἀσέβεια",
       "pos": "noun",
-      "primary": "ungodlinessness",
+      "primary": "ungodliness",
       "senses": [
-        "ungodlinessness"
+        "ungodliness"
       ],
       "definition": "ἀσέβεια, -ας, ἡ (ἀσεβής), [in LXX for פֶּשַׁע, רֶשַׁע, etc. ;] ungodliness, impiety: Rom.1:18 11:26, 2Ti.2:16, Tit.2:12; ἔργα ἀσεβείας, ungodly deeds, Ju 15; ἐπιθυηίαι τ. ἀσεβειῶν, desires for ungodly things or deeds, Ju 18 (DB, iv, 532; Cremer, 523; MM, see word).† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -292786,18 +292721,6 @@
       "definition": "δια-περάω, -ῶ  [in LXX: Deu.30:13, Isa.23:2 (עבר), עבר), 1Ma.6:1-63 * ;] to pass over, cross over: Mat.9:1; before ἐπὶ τ. γῆν, Mat.14:34, Mrk.6:53; εἰς, Mrk.5:21, Act.21:2; πρὸς ἡμᾶς, Luk.16:28.† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G1276"
-    },
-    "tbesg:G1277": {
-      "id": "tbesg:G1277",
-      "lemma": "διαπλέω",
-      "pos": "verb",
-      "primary": "to sail across",
-      "senses": [
-        "to sail across"
-      ],
-      "definition": "<b>to sail across </b>, <author>Thuc.; </author> εἰς Αἴγιναν (Aristophanes Comicus): <i>metaphorically</i>, δ. βίον <b>to make </b> life's <b>voyage </b>, (Plato Philosophus) (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G1277"
     },
     "tbesg:G1278": {
       "id": "tbesg:G1278",
@@ -302197,18 +302120,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G21375"
     },
-    "tbesg:G21387": {
-      "id": "tbesg:G21387",
-      "lemma": "βουγάϊος",
-      "pos": "noun",
-      "primary": "bully",
-      "senses": [
-        "bully"
-      ],
-      "definition": "bully",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G21387"
-    },
     "tbesg:G21396": {
       "id": "tbesg:G21396",
       "lemma": "ἐμποδοστάτης",
@@ -303220,18 +303131,6 @@
       "definition": "<b>ἧλος</b>, -ου, ὁ <BR /> [in LXX: <ref='Isa.41.7'>Isa.41:7</ref> מַסְמֵר etc. ;] <BR /><b>a nail</b>: <ref='Jhn.20.25.'>Jhn.20:25.</ref>†<BR /> (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2247"
-    },
-    "tbesg:G2249": {
-      "id": "tbesg:G2249",
-      "lemma": "ἡμεῖς",
-      "pos": "pronoun",
-      "primary": "we",
-      "senses": [
-        "we"
-      ],
-      "definition": "<b>ἡμεῖς</b>, see: ἐγώ.<BR />  <b>ἐγώ</b>, genitive, etc., ἐμοῦ, ἐμοί, ἐμέ (enclitic μου, μοι, με), pl. ἡμεῖς, -ῶν, -ῖν, -ᾶς, <BR /> <i>of person(s) pron.</i> <BR /><b>I</b>. <BR />__(a) The nom. is usually emphatic, when expressed as subjc, as in <ref='Mat.3.11'>Mat.3:11</ref>, <ref='Mrk.1.8'>Mrk.1:8</ref>, <ref='Luk.3.16'>Luk.3:16</ref>, al. But often there is no apparent emphasis, as <ref='Mat.10.16'>Mat.10:16</ref>, <ref='Jhn.10.17'>Jhn.10:17</ref>; ἰδοὺ ἐ. (= Heb. הִנֵּנִי, cf. <ref='1Ki.3.8'>1Ki.3:8</ref>), <ref='Act.9.10'>Act.9:10</ref>; ἐ. (like Heb. אֲנִי), <b>I am</b>, <ref='Jhn.1.23'>Jhn.1:23</ref> (LXX), <ref='Act.7.32'>Act.7:32</ref> (LXX).  <BR /> __(b) The enclitic forms (see supr.) are used with nouns, adjectives, verbs, adverbs, where there is no emphasis: ἐν τ. πατρί μου, <ref='Jhn.14.20'>Jhn.14:20;</ref> μου τ. λόγους, <ref='Mat.7.24'>Mat.7:24;</ref> ὀπίσω μου, <ref='Mat.3.11'>Mat.3:11;</ref> ἰσχυρότερός μου, ib.; λέγει μοι, <ref='Rev.5.5'>Rev.5:5;</ref> also with the prep. πρός, as <ref='Mrk.9.19'>Mrk.9:19</ref>, al. The full forms (ἐμοῦ, etc.) are used with the other prepositions, as δι᾽ ἐμοῦ, ἐν ἐμοί, εἰς ἐμέ, etc., also for emphasis, as <ref='Luk.10.16'>Luk.10:16</ref>, <ref='Jhn.7.23'>Jhn.7:23</ref>, <ref='Mrk.14.7'>Mrk.14:7</ref>, al. <BR /> __(with) The genitive μου and ἡμῶν are often used for the poss. pronouns ἐμός, ἡμέτερος: τ. λαόν μου, <ref='Mat.2.6'>Mat.2:6;</ref> μου τῂ ἀπιστιᾳ, <ref='Mrk.9.24.'>Mrk.9:24.</ref> <BR /> __(d) τί ἐμοὶ καὶ σοί ( = Heb. מַה־לִי וָלָךְ, <ref='Jdg.11.12'>Jdg.11:12</ref>, al.), i.e. <b>what have we in common</b>: <ref='Mat.8.29'>Mat.8:29</ref>, <ref='Mrk.1.24; 5.7'>Mrk.1:24, 5:7</ref>, <ref='Luk.8.28'>Luk.8:28</ref>, <ref='Jhn.2.4'>Jhn.2:4</ref>; τί γάρ μοι, <ref='1Co.5.2.'>1Co.5:2.</ref> <BR /> __(e) The interchange of ἐγώ and ἡμεῖς, common in π., appears in Pauline Epp. (see M, <i>Pr.</i>, 86f., M, <i>Th.</i>, 131f.).<BR /> __(f) κἀγώ (= καὶ ἐγώ), <b>and I, even I, I also</b>: <ref='Mat.2.8'>Mat.2:8</ref>, <ref='Luk.2.48'>Luk.2:48</ref>, <ref='Jhn.6.56'>Jhn.6:56</ref>, <ref='Rom.3.7'>Rom.3:7</ref>, <ref='1Co.7.40'>1Co.7:40</ref>, al.; κἀγώ . . . καί, <b>both . . . and</b>, <ref='Jhn.7.28.'>Jhn.7:28.</ref><BR /> (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G2249"
     },
     "tbesg:G2250": {
       "id": "tbesg:G2250",
@@ -308814,18 +308713,6 @@
       "definition": "<b>κύμινον</b>, -ου, τό<BR /> [in LXX: <ref='Isa.28.25, 27'>Isa.28:25, 27</ref> (כַּמֹּן)* ;] <BR /><b>cumin</b>: <ref='Mat.23.23.'>Mat.23:23.</ref>†<BR /> (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2951"
-    },
-    "tbesg:G2954": {
-      "id": "tbesg:G2954",
-      "lemma": "Κύπρος",
-      "pos": "proper noun",
-      "primary": "Cyprus",
-      "senses": [
-        "Cyprus"
-      ],
-      "definition": "Κύπρος , -ου, ἡ Cyprus : Act.11:19 13:4 15:39 21:3 27:4 .† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G2954"
     },
     "tbesg:G2955": {
       "id": "tbesg:G2955",
@@ -320157,18 +320044,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G4511"
     },
-    "tbesg:G4516": {
-      "id": "tbesg:G4516",
-      "lemma": "Ῥώμη",
-      "pos": "proper noun",
-      "primary": "Rome",
-      "senses": [
-        "Rome"
-      ],
-      "definition": "Ῥώμη , -ης, ἡ Rome : Act.18:2 19:21 23:11 28:14, 16 Rom.1:7, 15 , 2Ti.1:17 .† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G4516"
-    },
     "tbesg:G4519": {
       "id": "tbesg:G4519",
       "lemma": "σαβαώθ",
@@ -323620,18 +323495,6 @@
       "definition": "<b>τάραχος</b>, -ου, ὁ<BR /> (ταράσσω), [in LXX for מְהוּמָה, etc. ;] <BR /><b>later form of ταραχή </b>(Xen., al.; see Thackeray, <i>Gr.</i>, 159): <ref='Act.12.18; 19.23'>Act.12:18 19:23</ref>.† <BR /> (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G5017"
-    },
-    "tbesg:G5019": {
-      "id": "tbesg:G5019",
-      "lemma": "Ταρσός",
-      "pos": "proper noun",
-      "primary": "Tarsus",
-      "senses": [
-        "Tarsus"
-      ],
-      "definition": "Ταρσός , -oῦ Tarsus, a city of Cilicia : Act.9:30 11:25 22:3 .† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G5019"
     },
     "tbesg:G5021": {
       "id": "tbesg:G5021",
@@ -351502,12 +351365,14 @@
       "id": "tbesg:G8569",
       "lemma": "οὔριος",
       "pos": "adjective",
-      "primary": "a rotten egg",
+      "primary": "addled egg, wind-egg",
       "senses": [
-        "a rotten egg"
+        "addled egg",
+        "wind-egg",
+        "rotten egg"
       ],
-      "definition": "1. <b>with a fair wind </b>, Lat. <i>vento secundo</i>, οὔρ. πλοῦς, δρόμος a <b>prosperous </b> voyage, (Sophocles Tragicus) <br>2. <i>metaphorically</i> <b>prosperous, successful </b>, (Aeschulus Tragicus):—;<i>neuter</i> <i>plural</i> οὔρια as <i>adverb</i>, (Euripides) <br>3. <b>prospering, favouring, fair </b>, of winds, (Euripides); comically of the bellows, οὐρίᾳ ῥιπίδι (Aristophanes Comicus) <br>4. οὐρία (i.e. πνοή); = οὖρος, <b>a fair wind </b>, οὐρίᾳ ἐφιέναι (i.e. ἑαυτόν); to run before the wind, (Plato Philosophus); so, ἐξ οὐρίων δραμοῦσα (i.e. δρόμων); after having run <b>a fair course </b>, (Sophocles Tragicus); ἀφήσω ἐμαυτὸν οὔριον (Aristophanes Comicus) <br>5. Ζεὺς οὔριος, as <b>sending fair winds </b>, i. e. <b>conducting things to a happy issue </b>, [<a href=\"javascript:void(0)\" title=\"Aeschulus Tragicus\">6th/5th c.BC</a>, <date><i>variant</i> dates<author>Anthology Palantina</author></date> (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
+      "definition": "οὔριος, -α, -ον (neut. subst. οὔριον, = ὑπηνέμιον ᾠόν): wind-egg, addled or unfertilized/rotten egg (LXX Isa 59:5; distinct from homonymous οὔριος 'with a fair wind').",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": "G8569"
     },
     "tbesg:G8570": {
@@ -355858,18 +355723,6 @@
       "definition": "a perfumer",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9040"
-    },
-    "tbesg:G9044": {
-      "id": "tbesg:G9044",
-      "lemma": "σαβεί",
-      "pos": "noun",
-      "primary": "glory",
-      "senses": [
-        "glory"
-      ],
-      "definition": "glory",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9044"
     },
     "tbesg:G9046": {
       "id": "tbesg:G9046",
@@ -365530,6 +365383,12 @@
       "lemma": "ἐρημόω",
       "pos": "verb",
       "glossId": "tbesg:G2049"
+    },
+    "Jer.52.7:42": {
+      "surface": "ἄραβα",
+      "lemma": "Ἄραβα",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αραβα"
     }
   }
 }

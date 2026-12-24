@@ -81,5 +81,5 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/lam.json` | `e31d4ea2937a471df1e468f24740e8d9667022b927e278e7f04b1f19eae6cc6a` | Lamentations 1–5 English companion (153 verses) |
 | `vendor/grcbrent/bar.json` | `3e96766ecd671abd41b41e0cf1011b0139466ee0d1302d77d0ac156fab9df361` | Baruch 1–6 Greek text (213 verses: ch. 1–5 `BAR` [140 v] + ch. 6 Letter of Jeremiah `LJE` [73 v] merged per Catholic/Vulgate canon) |
 | `vendor/englxxup/bar.json` | `e5cbe3f9eae784caced7a1d90f91105234337fdbc92c60021c3e4b65a1f8d89a` | Baruch 1–6 English companion (213 verses, matching `BAR` + `LJE` ch. 6 merge; 100% Greek↔English parity) |
-| `vendor/lexicon/lexicon.json` | `af13b694166adfdeee5d1bf979a50c363cfd80604e4d4a99b0de8e4e30568211` | Full curated 30-book Gen–Bar lexicon (43,689 token analyses, 399 verse overrides, 11,860 shipped glosses) |
+| `vendor/lexicon/lexicon.json` | `86b01e507f8c541ed73fd69d40d49198315c4aea11cf25e791dd518e36d14d68` | Full curated 30-book Gen–Bar lexicon (43,688 token analyses, 400 verse overrides, 11,854 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |
