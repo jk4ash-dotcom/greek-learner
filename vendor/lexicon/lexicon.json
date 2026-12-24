@@ -10664,9 +10664,9 @@
       "glossId": "tbesg:G2904"
     },
     "Κρέα": {
-      "lemma": "Κρής",
-      "pos": "proper noun",
-      "glossId": "tbesg:G2912"
+      "lemma": "κρέας",
+      "pos": "noun",
+      "glossId": "tbesg:G2907"
     },
     "Κρήτη": {
       "lemma": "Κρήτη",
@@ -90229,14 +90229,14 @@
       "glossId": "tbesg:G8587"
     },
     "παλαιώσει": {
-      "lemma": "παλαίωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G8588"
+      "lemma": "παλαιόω",
+      "pos": "verb",
+      "glossId": "tbesg:G3822"
     },
     "παλαιώσουσιν": {
-      "lemma": "παλαίωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G8588"
+      "lemma": "παλαιόω",
+      "pos": "verb",
+      "glossId": "tbesg:G3822"
     },
     "παλαιὰ": {
       "lemma": "παλαιός",
@@ -110594,9 +110594,9 @@
       "glossId": "tbesg:G3956"
     },
     "πᾶντα": {
-      "lemma": "πάντῃ",
-      "pos": "adverb",
-      "glossId": "tbesg:G3839"
+      "lemma": "πᾶς",
+      "pos": "adjective",
+      "glossId": "tbesg:G3956"
     },
     "πᾶς": {
       "lemma": "πᾶς",
@@ -124824,14 +124824,14 @@
       "glossId": "tbesg:G5030"
     },
     "ταχεῖα": {
-      "lemma": "τάχειον",
-      "pos": "noun",
-      "glossId": "as:ταχειον"
+      "lemma": "ταχύς",
+      "pos": "adjective",
+      "glossId": "tbesg:G5036"
     },
     "ταχεῖς": {
-      "lemma": "τάχειον",
-      "pos": "noun",
-      "glossId": "as:ταχειον"
+      "lemma": "ταχύς",
+      "pos": "adjective",
+      "glossId": "tbesg:G5036"
     },
     "ταχθέν": {
       "lemma": "τάσσω",
@@ -128139,9 +128139,9 @@
       "glossId": "tbesg:G9489"
     },
     "τρισί": {
-      "lemma": "τρίς",
-      "pos": "noun",
-      "glossId": "tbesg:G5151"
+      "lemma": "τρεῖς",
+      "pos": "numeral",
+      "glossId": "tbesg:G5140"
     },
     "τρισίν": {
       "lemma": "τρεῖς",
@@ -129274,9 +129274,9 @@
       "glossId": "lxx:curated:τυραννοσ"
     },
     "τύραννοι": {
-      "lemma": "τυραννίς",
+      "lemma": "τύραννος",
       "pos": "noun",
-      "glossId": "tbesg:G9517"
+      "glossId": "lxx:curated:τυραννοσ"
     },
     "τύραννος": {
       "lemma": "τυραννίς",
@@ -154914,9 +154914,9 @@
       "glossId": "tbesg:G6518"
     },
     "ἀπώσαντο": {
-      "lemma": "ἀποφέρω",
+      "lemma": "ἀπωθέω",
       "pos": "verb",
-      "glossId": "tbesg:G0667"
+      "glossId": "lxx:curated:απωθεω"
     },
     "ἀπώσαντό": {
       "lemma": "ἀποφέρω",
@@ -154934,9 +154934,9 @@
       "glossId": "lxx:curated:απωθεω"
     },
     "ἀπώσεται": {
-      "lemma": "ἀποφέρω",
+      "lemma": "ἀπωθέω",
       "pos": "verb",
-      "glossId": "tbesg:G0667"
+      "glossId": "lxx:curated:απωθεω"
     },
     "ἀπώσθησαν": {
       "lemma": "ἀπωθέω",
@@ -154944,19 +154944,19 @@
       "glossId": "lxx:curated:απωθεω"
     },
     "ἀπώσομαί": {
-      "lemma": "ἀποφέρω",
+      "lemma": "ἀπωθέω",
       "pos": "verb",
-      "glossId": "tbesg:G0667"
+      "glossId": "lxx:curated:απωθεω"
     },
     "ἀπώσομαι": {
-      "lemma": "ἀποφέρω",
+      "lemma": "ἀπωθέω",
       "pos": "verb",
-      "glossId": "tbesg:G0667"
+      "glossId": "lxx:curated:απωθεω"
     },
     "ἀπώσω": {
-      "lemma": "ἀποφέρω",
+      "lemma": "ἀπωθέω",
       "pos": "verb",
-      "glossId": "tbesg:G0667"
+      "glossId": "lxx:curated:απωθεω"
     },
     "ἀπώσῃ": {
       "lemma": "ἀπωθέω",
@@ -156239,9 +156239,9 @@
       "glossId": "tbesg:G0759"
     },
     "ἀρὰ": {
-      "lemma": "ἄρα",
-      "pos": "conjunction",
-      "glossId": "tbesg:G0686"
+      "lemma": "ἀρά",
+      "pos": "noun",
+      "glossId": "tbesg:G0685"
     },
     "ἀρὰν": {
       "lemma": "ἀρά",
@@ -165859,9 +165859,9 @@
       "glossId": "lxx:curated:απωθεω"
     },
     "Ἀπώσεται": {
-      "lemma": "ἀποφέρω",
+      "lemma": "ἀπωθέω",
       "pos": "verb",
-      "glossId": "tbesg:G0667"
+      "glossId": "lxx:curated:απωθεω"
     },
     "Ἀπὸ": {
       "lemma": "ἀπό",
@@ -189659,14 +189659,14 @@
       "glossId": "tbesg:G7359"
     },
     "ἐπαλαίωσαν": {
-      "lemma": "παλαίωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G8588"
+      "lemma": "παλαιόω",
+      "pos": "verb",
+      "glossId": "tbesg:G3822"
     },
     "ἐπαλαίωσε": {
-      "lemma": "παλαίωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G8588"
+      "lemma": "παλαιόω",
+      "pos": "verb",
+      "glossId": "tbesg:G3822"
     },
     "ἐπαλαιώθη": {
       "lemma": "παλαιόω",
@@ -199879,9 +199879,9 @@
       "glossId": "tbesg:G2192"
     },
     "ἐχούσας": {
-      "lemma": "χοῦς",
-      "pos": "noun",
-      "glossId": "tbesg:G9753"
+      "lemma": "ἔχω",
+      "pos": "verb",
+      "glossId": "tbesg:G2192"
     },
     "ἐχούσης": {
       "lemma": "ἔχω",
@@ -202734,9 +202734,9 @@
       "glossId": "tbesg:G5087"
     },
     "ἔθηκά": {
-      "lemma": "θήκη",
-      "pos": "noun",
-      "glossId": "tbesg:G2336"
+      "lemma": "τίθημι",
+      "pos": "verb",
+      "glossId": "tbesg:G5087"
     },
     "ἔθηκέ": {
       "lemma": "τίθημι",
@@ -205114,9 +205114,9 @@
       "glossId": "tbesg:G2476"
     },
     "ἔστησέ": {
-      "lemma": "ἔστω",
+      "lemma": "ἵστημι",
       "pos": "verb",
-      "glossId": "tbesg:G2077"
+      "glossId": "tbesg:G2476"
     },
     "ἔστησα": {
       "lemma": "ἵστημι",
@@ -205129,9 +205129,9 @@
       "glossId": "tbesg:G2476"
     },
     "ἔστησας": {
-      "lemma": "ἔστω",
+      "lemma": "ἵστημι",
       "pos": "verb",
-      "glossId": "tbesg:G2077"
+      "glossId": "tbesg:G2476"
     },
     "ἔστησε": {
       "lemma": "ἵστημι",
@@ -207284,9 +207284,9 @@
       "glossId": "tbesg:G1587"
     },
     "Ἐκλείψει": {
-      "lemma": "ἔκλειψις",
-      "pos": "noun",
-      "glossId": "tbesg:G7111"
+      "lemma": "ἐκλείπω",
+      "pos": "verb",
+      "glossId": "tbesg:G1587"
     },
     "Ἐκλεγῶσι": {
       "lemma": "ἐκλέγω",
@@ -209194,9 +209194,9 @@
       "glossId": "tbesg:G3583"
     },
     "Ἐξῇρα": {
-      "lemma": "ξηρός",
-      "pos": "adjective",
-      "glossId": "tbesg:G3584"
+      "lemma": "ἐξαίρω",
+      "pos": "verb",
+      "glossId": "tbesg:G1808"
     },
     "Ἐξῇρε": {
       "lemma": "ἐξαίρω",
@@ -236890,18 +236890,6 @@
         "11 Σαμαρία (Rec. -άρεια), -ας, ἡ (Heb. שֹׁמְרוֹן; Aram. שָׁמְרַיִן), Samaria; th"
       ],
       "definition": "11 Σαμαρία (Rec. -άρεια), -ας, ἡ (Heb. שֹׁמְרוֹן; Aram. שָׁמְרַיִן), Samaria; the city: Ac 8:5 (and perhaps also 9, 14); the region: Lk 17:11, Jo 4:4, 5, 7, Ac 1:8 8:1 (and perhaps also 8:9, 14) 9:31 15:3.†",
-      "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
-      "strong": ""
-    },
-    "as:ταχειον": {
-      "id": "as:ταχειον",
-      "lemma": "τάχειον",
-      "pos": "noun",
-      "primary": "4 τάχειον, v.s. ταχύ.",
-      "senses": [
-        "4 τάχειον, v.s. ταχύ."
-      ],
-      "definition": "4 τάχειον, v.s. ταχύ.",
       "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
       "strong": ""
     },
@@ -386957,6 +386945,18 @@
       "pos": "noun",
       "glossId": "tbesg:G8815"
     },
+    "Ezek.36.33:2": {
+      "surface": "ἀδωναῒ",
+      "lemma": "Ἀδωναΐ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αδωναι"
+    },
+    "Ezek.36.37:2": {
+      "surface": "ἀδωναῒ",
+      "lemma": "Ἀδωναΐ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αδωναι"
+    },
     "Ezek.4.7:13": {
       "surface": "στερεώσεις",
       "lemma": "στερεόω",
@@ -387034,6 +387034,12 @@
       "lemma": "Λίβανος",
       "pos": "proper noun",
       "glossId": "lxx:proper:λιβανοσ"
+    },
+    "Hos.4.2:0": {
+      "surface": "Ἀρὰ",
+      "lemma": "ἀρά",
+      "pos": "noun",
+      "glossId": "tbesg:G0685"
     },
     "Hos.5.1:24": {
       "surface": "Σκοπιᾷ",
@@ -388801,9 +388807,9 @@
     },
     "Zeph.1.2:0": {
       "surface": "Ἐκλείψει",
-      "lemma": "ἔκλειψις",
-      "pos": "noun",
-      "glossId": "tbesg:G7111"
+      "lemma": "ἐκλείπω",
+      "pos": "verb",
+      "glossId": "tbesg:G1587"
     },
     "Zeph.3.17:19": {
       "surface": "ἀγαπήσει",

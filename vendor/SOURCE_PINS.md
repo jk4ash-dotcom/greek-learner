@@ -109,5 +109,5 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/zech.json` | `03c9ee117ff8e1102f1d1d2b7cf79e0d31ba1526d8545f4c8b0d6df0f9117e37` | Zechariah 1–14 English companion (211 verses; 100% Greek↔English parity) |
 | `vendor/grcbrent/mal.json` | `80b8223747f59abf574d00d03d2e62379897e54b8b39a94e2d808e76814c4d92` | Malachi 1–3 (LXX 3-chapter division; Mal 3:19–24 = Vulgate/Douay-Rheims Mal 4:1–6) Greek text (55 verses, 1,409 tokens) |
 | `vendor/englxxup/mal.json` | `0de860f117778526c29a893636ae7446c83ed550fbfc80a82f66fffce33eab62` | Malachi 1–3 (LXX 3-chapter division; Mal 3:19–24 = Vulgate/Douay-Rheims Mal 4:1–6) English companion (55 verses; 100% Greek↔English parity) |
-| `vendor/lexicon/lexicon.json` | `a1744c95b08bbd89d69389c54d1d8883738bc547bf64564d4bd2af8a12781eb4` | Full curated 44-book Gen–Mal lexicon (47,243 token analyses, 448 verse overrides, 12,297 shipped glosses) |
+| `vendor/lexicon/lexicon.json` | `7a207e81d81f300d3434102f5097a09ae2374e5f263003a816bddc076d0c06a8` | Full curated 44-book Gen–Mal lexicon (47,243 token analyses, 451 verse overrides, 12,296 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |
