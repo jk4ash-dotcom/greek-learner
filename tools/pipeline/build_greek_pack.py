@@ -14,7 +14,7 @@ PACK_VERSION = "0.1.5-poc"
 PACK_SCOPE = "Pentateuch + Historical Books (Josh-2Sam): Gen-Deut + Josh-Ruth + 1-2 Samuel (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
-SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({"Gen.46.31:27"})
+SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({("Gen.46.31:27", "χαναὰν")})
 ALLOWED_POS = frozenset(
     {
         "noun",
@@ -133,7 +133,7 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 if (
                     pos == "proper noun"
                     and not is_capitalized(surface)
-                    and override_key not in SOURCE_LOWERCASE_PROPER_OVERRIDES
+                    and (override_key, surface) not in SOURCE_LOWERCASE_PROPER_OVERRIDES
                 ):
                     raise ValueError(f"Lowercase token {surface!r} resolved to proper noun in {override_key}")
                 gloss_pos = raw_glosses[gloss_id]["pos"]

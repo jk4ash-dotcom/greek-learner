@@ -11,6 +11,7 @@ from pathlib import Path
 from build_greek_pack import (
     ALLOWED_POS,
     BOOKS,
+    GREEK_TOKEN_RE,
     INVISIBLE_FORMAT_RE,
     SOURCE_LOWERCASE_PROPER_OVERRIDES,
     build_pack,
@@ -34,6 +35,80 @@ CYRILLIC_RE = re.compile(r"[\u0400-\u04FF]")
 TRAILING_HYPHEN_RE = re.compile(r"\w-\s*$")
 README_GLOSSES_RE = re.compile(r"([0-9,]+)\s+glosses")
 NON_VERB_EIN_LEMMAS = frozenset({"ἵν", "εἰς", "τρεῖς"})
+ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
+    {
+        ("Αἰγύπτιος", "adjective"),
+        ("Βορρᾶς", "noun"),
+        ("Ναζίρ", "noun"),
+        ("βαδίζω", "verb"),
+        ("βουνός", "noun"),
+        ("γράμμα", "noun"),
+        ("δεσπότης", "noun"),
+        ("εἰμί", "verb"),
+        ("εὐρυχωρία", "noun"),
+        ("ζωή", "noun"),
+        ("θεός", "noun"),
+        ("καί", "conjunction"),
+        ("καλέω", "verb"),
+        ("κατά", "preposition"),
+        ("καταβαίνω", "verb"),
+        ("καταγράφω", "verb"),
+        ("κλαυθμών", "noun"),
+        ("κύριος", "noun"),
+        ("λέγω", "verb"),
+        ("λίψ", "noun"),
+        ("λοιδόρησις", "noun"),
+        ("λύω", "verb"),
+        ("μάν", "noun"),
+        ("μετά", "preposition"),
+        ("μνῆμα", "noun"),
+        ("νότος", "noun"),
+        ("οἶδα", "verb"),
+        ("οὐ", "particle"),
+        ("οὗτος", "pronoun"),
+        ("πάσχα", "noun"),
+        ("πένθος", "noun"),
+        ("παρεμβολή", "noun"),
+        ("πειρασμός", "noun"),
+        ("περιαιρέω", "verb"),
+        ("πηγή", "noun"),
+        ("πικρία", "noun"),
+        ("ποιέω", "verb"),
+        ("σάρδιος", "noun"),
+        ("σαβέκ", "noun"),
+        ("σκηνή", "noun"),
+        ("σύγχυσις", "noun"),
+        ("τίς", "pronoun"),
+        ("φάραγξ", "noun"),
+        ("φέρω", "verb"),
+        ("φρέαρ", "noun"),
+        ("φυλάσσω", "verb"),
+        ("φωνή", "noun"),
+        ("χείρ", "noun"),
+        ("ἀγαθός", "adjective"),
+        ("ἀδικία", "noun"),
+        ("ἀνάθεμα", "noun"),
+        ("ἀντιλογία", "noun"),
+        ("ἀπέρχομαι", "verb"),
+        ("ἀποστέλλω", "verb"),
+        ("ἁγίασμα", "noun"),
+        ("ἄγγελος", "noun"),
+        ("ἄχει", "noun"),
+        ("ἐγγίζω", "verb"),
+        ("ἐλωΐ", "noun"),
+        ("ἐμπυρισμός", "noun"),
+        ("ἐπάνω", "preposition"),
+        ("ἐπιλέγω", "verb"),
+        ("ἐχθρία", "noun"),
+        ("Ἑβραΐς", "adjective"),
+        ("ἰδού", "interjection"),
+        ("Ἰσραηλῖτις", "noun"),
+        ("ὁ", "article"),
+        ("ὁράω", "verb"),
+        ("ὅρκος", "noun"),
+        ("ὅτι", "conjunction"),
+    }
+)
 EXPECTED_BOOKS = [
     ("Gen", "gen.json", 50, 1532, 32789),
     ("Exo", "exo.json", 40, 1164, 24823),
@@ -279,10 +354,12 @@ class GreekPackPipelineTest(unittest.TestCase):
 
         verse_token_pins = [
             ("Gen", "Gen.1.27", 11, "ἄρσεν", "ἄρσην", "adjective", "male"),
+            ("Gen", "Gen.2.13", 6, "Γεῶν", "Γεῶν", "proper noun", "gihon"),
             ("Gen", "Gen.3.15", 25, "τηρήσει", "τηρέω", "verb", "watch"),
             ("Gen", "Gen.3.15", 29, "τηρήσεις", "τηρέω", "verb", "watch"),
             ("Gen", "Gen.4.4", 17, "ἐπεῖδεν", "ἐφοράω", "verb", "inspect"),
             ("Gen", "Gen.4.15", 14, "παραλύσει", "παραλύω", "verb", "paralyze"),
+            ("Gen", "Gen.14.7", 10, "Κάδης", "Κάδης", "proper noun", "kadesh"),
             ("Gen", "Gen.16.12", 22, "κατοικήσει", "κατοικέω", "verb", "dwell"),
             ("Gen", "Gen.17.9", 11, "διατηρήσεις", "διατηρέω", "verb", "keep"),
             ("Gen", "Gen.17.10", 5, "διατηρήσεις", "διατηρέω", "verb", "keep"),
@@ -309,10 +386,13 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Gen", "Gen.41.30", 17, "ἀναλώσει", "ἀναλίσκω", "verb", "consume"),
             ("Gen", "Gen.43.2", 4, "καταφαγεῖν", "κατεσθίω", "verb", "devour"),
             ("Gen", "Gen.45.10", 1, "κατοικήσεις", "κατοικέω", "verb", "dwell"),
+            ("Gen", "Gen.46.21", 12, "Γηρὰ", "Γηρά", "proper noun", "gera"),
+            ("Gen", "Gen.46.21", 21, "Γηρὰ", "Γηρά", "proper noun", "gera"),
             ("Gen", "Gen.46.25", 2, "Βαλλὰς", "Βαλλά", "proper noun", "bilhah"),
             ("Gen", "Gen.49.13", 2, "κατοικήσει", "κατοικέω", "verb", "dwell"),
             ("Exo", "Exo.1.11", 20, "Πειθὼ", "Πειθώ", "proper noun", "pithom"),
             ("Exo", "Exo.1.11", 24, "Ὢν", "Ὤν", "proper noun", "on"),
+            ("Exo", "Exo.1.11", 27, "Ἡλιού", "Ἡλιούπολις", "proper noun", "heliopolis"),
             ("Exo", "Exo.3.14", 19, "Ὢν", "εἰμί", "verb", "be"),
             ("Exo", "Exo.6.1", 6, "ὄψει", "ὁράω", "verb", "see"),
             ("Exo", "Exo.7.4", 27, "ἐκδικήσει", "ἐκδίκησις", "noun", "vengeance"),
@@ -330,9 +410,11 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Num", "Num.23.13", 15, "ὄψει", "ὁράω", "verb", "see"),
             ("Num", "Num.23.13", 23, "ὄψει", "ὁράω", "verb", "see"),
             ("Num", "Num.24.6", 16, "κέδροι", "κέδρος", "noun", "cedar"),
+            ("Num", "Num.26.37", 19, "Μαλὰ", "Μαλά", "proper noun", "mahlah"),
             ("Num", "Num.26.42", 6, "Βαλὲ", "Βαλέ", "proper noun", "bela"),
             ("Num", "Num.26.44", 4, "Βαλὲ", "Βαλέ", "proper noun", "bela"),
             ("Num", "Num.30.17", 20, "ἐ", "ἐν", "preposition", "in"),
+            ("Deut", "Deut.1.1", 26, "Αὐλῶν", "Αὐλών", "proper noun", "aulon"),
             ("Deut", "Deut.1.33", 10, "ὁδηγῶν", "ὁδηγέω", "verb", "guide"),
             ("Deut", "Deut.7.5", 15, "ἄλση", "ἄλσος", "noun", "grove"),
             ("Deut", "Deut.12.3", 12, "ἄλση", "ἄλσος", "noun", "grove"),
@@ -352,6 +434,7 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Deut", "Deut.32.43", 30, "ἐκδικήσει", "ἐκδικέω", "verb", "avenge"),
             ("Deut", "Deut.32.52", 1, "ὄψει", "ὁράω", "verb", "see"),
             ("Deut", "Deut.34.7", 17, "ἐφθάρησαν", "φθείρω", "verb", "destroy"),
+            ("Josh", "Josh.5.12", 28, "Φοινίκων", "Φοῖνιξ", "proper noun", "phoenician"),
             ("Josh", "Josh.6.2", 5, "ἰδον", "ἰδού", "interjection", "behold"),
             ("Josh", "Josh.6.26", 29, "ἐπιστήσει", "ἐφίστημι", "verb", "set"),
             ("Josh", "Josh.8.22", 9, "ἐκενήθησαν", "γίνομαι", "verb", "be"),
@@ -432,7 +515,7 @@ class GreekPackPipelineTest(unittest.TestCase):
             for vid, verse in verses.items():
                 for idx, w in enumerate(verse["words"]):
                     override_key = f"{vid}:{idx}"
-                    if not is_capitalized(w["grc"]) and override_key not in SOURCE_LOWERCASE_PROPER_OVERRIDES:
+                    if not is_capitalized(w["grc"]) and (override_key, w["grc"]) not in SOURCE_LOWERCASE_PROPER_OVERRIDES:
                         self.assertNotEqual(
                             w["pos"],
                             "proper noun",
@@ -441,6 +524,28 @@ class GreekPackPipelineTest(unittest.TestCase):
                     sp = strip_diacritics(w["grc"])
                     if sp.endswith(("ειν", "σθαι")) and w["pos"] != "proper noun" and w["lemma"] not in NON_VERB_EIN_LEMMAS:
                         self.assertEqual(w["pos"], "verb", f"Infinitive-like token {w['grc']} in {vid} tagged {w['pos']!r}")
+
+    def test_mid_verse_capitalized_non_proper_noun_guard(self):
+        books = {osis: load_book_verses(osis) for osis, *_ in BOOKS}
+        unexpected = []
+        for osis, verses in books.items():
+            for vid, verse in verses.items():
+                greek_text = verse["greek"]
+                matches = list(GREEK_TOKEN_RE.finditer(greek_text))
+                self.assertEqual(len(matches), len(verse["words"]), f"Token/match count mismatch in {vid}")
+                for idx, (match, word) in enumerate(zip(matches, verse["words"])):
+                    if idx == 0 or not is_capitalized(word["grc"]) or word["pos"] == "proper noun":
+                        continue
+                    between = greek_text[matches[idx - 1].end() : match.start()]
+                    if "." in between or ";" in between:
+                        continue
+                    if (word["lemma"], word["pos"]) not in ALLOWED_MID_VERSE_CAP_NON_PROPER:
+                        unexpected.append(f"{vid}:{idx} {word['grc']} -> {word['lemma']} ({word['pos']})")
+        self.assertEqual(
+            unexpected,
+            [],
+            f"Unexpected mid-verse capitalized non-proper tokens ({len(unexpected)}): {unexpected[:20]}",
+        )
 
     def test_verse_override_requires_non_empty_surface(self):
         with tempfile.TemporaryDirectory() as tmp:

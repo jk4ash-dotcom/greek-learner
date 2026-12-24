@@ -40,5 +40,5 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/grcbrent/2sam.json` | `e62684f11eff71bbb3f4b324f2e656b61cf0a72bacdfd99dac907c65bc589df5` | 2 Samuel 1–24 LXX Greek (4 Brenton sub-verses `5:16a`, `23:37a–c` merged onto base verses) |
 | `vendor/englxxup/1sam.json` | `779aaa25b62e3edc4fc449863b9de32a1d0006754b59ff0f2085526062894fde` | 1 Samuel 1–31 English companion (matching sub-verse merge) |
 | `vendor/englxxup/2sam.json` | `004896cf0ea39c3c6e6b5df49c3642f8cbac6a4fc9959d2c6b7c6d547a9c71f5` | 2 Samuel 1–24 English companion (matching sub-verse merge) |
-| `vendor/lexicon/lexicon.json` | `eca7f02ea5c0c1e6881586391d3aafae8588baa094265af6fef0505fb68021aa` | Full curated 10-book Gen–2Sam lexicon (19,590 token analyses, 25 verse overrides, 6,143 glosses) |
+| `vendor/lexicon/lexicon.json` | `d33408fd306377eb740f9b862d421ab33ef175028916ad1bfa956a51eb64c510` | Full curated 10-book Gen–2Sam lexicon (19,590 token analyses, 25 verse overrides, 6,146 glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |

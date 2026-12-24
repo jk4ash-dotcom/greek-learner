@@ -469,9 +469,9 @@
       "glossId": "lxx:koine:αυλιζομαι"
     },
     "Αὐλῶν": {
-      "lemma": "αὐλών",
-      "pos": "noun",
-      "glossId": "tbesg:G6605"
+      "lemma": "Αὐλών",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αυλων"
     },
     "Αὐνάν": {
       "lemma": "Αὐνάν",
@@ -2174,9 +2174,9 @@
       "glossId": "lxx:proper:γει"
     },
     "Γεῶν": {
-      "lemma": "γέ",
-      "pos": "particle",
-      "glossId": "tbesg:G1065"
+      "lemma": "Γεῶν",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:γεων"
     },
     "Γηλώμ": {
       "lemma": "Γηλώμ",
@@ -5184,9 +5184,9 @@
       "glossId": "tbesg:G3121"
     },
     "Μαλὰ": {
-      "lemma": "μάλα",
-      "pos": "adjective",
-      "glossId": "tbesg:G8240"
+      "lemma": "Μαλά",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:μαλα"
     },
     "Μαμβρή": {
       "lemma": "Μαμβρῆ",
@@ -9299,9 +9299,9 @@
       "glossId": "tbesg:G5403"
     },
     "Φοινίκων": {
-      "lemma": "φοῖνιξ",
-      "pos": "noun",
-      "glossId": "tbesg:G5404"
+      "lemma": "Φοῖνιξ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:φοινιξ"
     },
     "Φοινίσσης": {
       "lemma": "Φοίνισσα",
@@ -89954,14 +89954,14 @@
       "glossId": "lxx:proper:ηλι"
     },
     "Ἡλιουπόλεως": {
-      "lemma": "Ἡλιουπόλεως",
+      "lemma": "Ἡλιούπολις",
       "pos": "proper noun",
       "glossId": "tbesg:G9829"
     },
     "Ἡλιού": {
-      "lemma": "ἥλιος",
-      "pos": "noun",
-      "glossId": "tbesg:G2246"
+      "lemma": "Ἡλιούπολις",
+      "pos": "proper noun",
+      "glossId": "tbesg:G9829"
     },
     "Ἡλιοὺ": {
       "lemma": "Ἡλιού",
@@ -107254,6 +107254,19 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:proper:αυλων": {
+      "id": "lxx:proper:αυλων",
+      "lemma": "Αὐλών",
+      "pos": "proper noun",
+      "primary": "Aulon (Transjordan place name, Deut 1:1)",
+      "senses": [
+        "Aulon",
+        "place in the Transjordan itinerary (Deut 1:1)"
+      ],
+      "definition": "Aulon (LXX Αὐλών, place named in the Transjordan itinerary of Deut 1:1).",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
     "lxx:proper:αυν": {
       "id": "lxx:proper:αυν",
       "lemma": "Αὔν",
@@ -110420,6 +110433,19 @@
       ],
       "definition": "Proper name in Genesis LXX: Ephah (Erasmian: Gephar).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
+      "strong": ""
+    },
+    "lxx:proper:γεων": {
+      "id": "lxx:proper:γεων",
+      "lemma": "Γεῶν",
+      "pos": "proper noun",
+      "primary": "Gihon (second river of Eden)",
+      "senses": [
+        "Gihon",
+        "second river of Eden (Gen 2:13)"
+      ],
+      "definition": "Gihon (LXX Γεῶν, second river flowing out of Eden encircling the land of Cush/Ethiopia, Gen 2:13).",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
     "lxx:proper:γηλωμ": {
@@ -117552,6 +117578,19 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:proper:μαλα": {
+      "id": "lxx:proper:μαλα",
+      "lemma": "Μαλά",
+      "pos": "proper noun",
+      "primary": "Mahlah (daughter of Zelophehad)",
+      "senses": [
+        "Mahlah",
+        "daughter of Zelophehad (Num 26:37)"
+      ],
+      "definition": "Mahlah (LXX Μαλά, eldest daughter of Zelophehad of Manasseh, Num 26:37).",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
     "lxx:proper:μαλαα": {
       "id": "lxx:proper:μαλαα",
       "lemma": "Μαλαά",
@@ -123644,13 +123683,14 @@
       "id": "lxx:proper:φοινιξ",
       "lemma": "Φοῖνιξ",
       "pos": "proper noun",
-      "primary": "Phoenician",
+      "primary": "Phoenician (inhabitant of Phoenicia/Canaan)",
       "senses": [
         "Phoenician",
-        "Sidonian"
+        "Sidonian",
+        "inhabitant of Phoenicia (Deut 3:9; LXX for Canaan in Josh 5:12)"
       ],
-      "definition": "Phoenician, inhabitant of Phoenicia (Deut 3:9)",
-      "source": "Curated Pentateuch LXX (PD)",
+      "definition": "Phoenician, inhabitant of Phoenicia (Deut 3:9; used in Josh 5:12 for the land of Canaan).",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
     "lxx:proper:φοινισσα": {
@@ -172582,13 +172622,14 @@
     },
     "tbesg:G9829": {
       "id": "tbesg:G9829",
-      "lemma": "Ἡλιουπόλεως",
+      "lemma": "Ἡλιούπολις",
       "pos": "proper noun",
-      "primary": "Heliopolis",
+      "primary": "Heliopolis (City of the Sun; On)",
       "senses": [
-        "Heliopolis"
+        "Heliopolis",
+        "City of the Sun (On, Egypt)"
       ],
-      "definition": "Heliopolis",
+      "definition": "Heliopolis (Egyptian On, City of the Sun; Gen 41:45, 41:50, 46:20; split as Ἡλιού πολις in Exo 1:11).",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9829"
     },
