@@ -11,8 +11,8 @@ from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.14-poc"
-PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Full Major Prophets (Isa-Dan) + Full Minor Prophets (Hos-Mal): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) + Ezekiel + Daniel (all 14 Catholic chapters: Theodotion ch. 1-12 incl. Prayer of Azariah & Song of the Three in ch. 3, Susanna ch. 13, Bel & the Dragon ch. 14) + Hosea + Joel + Amos + Obadiah + Jonah + Micah + Nahum + Habakkuk + Zephaniah + Haggai + Zechariah + Malachi (LXX grcbrent + englxxup)"
+PACK_VERSION = "0.1.15-poc"
+PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Full Major Prophets (Isa-Dan) + Full Minor Prophets (Hos-Mal): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) + Ezekiel + Daniel (all 14 Catholic chapters: Theodotion ch. 1-12 incl. Prayer of Azariah & Song of the Three in ch. 3, Susanna ch. 13, Bel & the Dragon ch. 14) + Hosea + Joel + Amos + Obadiah + Jonah + Micah + Nahum + Habakkuk + Zephaniah + Haggai + Zechariah + Malachi + 1 Maccabees + 2 Maccabees — Full 46-book Catholic Old Testament (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 HTML_BLOCK_TAG_RE = re.compile(r"</?(?:br|lb|date|author)\b[^>]*>", re.IGNORECASE)
@@ -82,6 +82,8 @@ BOOKS = [
     ("Hag", "Haggai", "Prophetic Books", 42, "hag.json"),
     ("Zech", "Zechariah", "Prophetic Books", 43, "zech.json"),
     ("Mal", "Malachi", "Prophetic Books", 44, "mal.json"),
+    ("1Macc", "1 Maccabees", "Historical Books", 45, "1macc.json"),
+    ("2Macc", "2 Maccabees", "Historical Books", 46, "2macc.json"),
 ]
 
 

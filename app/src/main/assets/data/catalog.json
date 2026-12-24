@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.14-poc",
-  "scope": "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Full Major Prophets (Isa-Dan) + Full Minor Prophets (Hos-Mal): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) + Ezekiel + Daniel (all 14 Catholic chapters: Theodotion ch. 1-12 incl. Prayer of Azariah & Song of the Three in ch. 3, Susanna ch. 13, Bel & the Dragon ch. 14) + Hosea + Joel + Amos + Obadiah + Jonah + Micah + Nahum + Habakkuk + Zephaniah + Haggai + Zechariah + Malachi (LXX grcbrent + englxxup)",
+  "version": "0.1.15-poc",
+  "scope": "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Full Major Prophets (Isa-Dan) + Full Minor Prophets (Hos-Mal): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) + Ezekiel + Daniel (all 14 Catholic chapters: Theodotion ch. 1-12 incl. Prayer of Azariah & Song of the Three in ch. 3, Susanna ch. 13, Bel & the Dragon ch. 14) + Hosea + Joel + Amos + Obadiah + Jonah + Micah + Nahum + Habakkuk + Zephaniah + Haggai + Zechariah + Malachi + 1 Maccabees + 2 Maccabees — Full 46-book Catholic Old Testament (LXX grcbrent + englxxup)",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -443,15 +443,35 @@
       "verses": 55,
       "asset": "books/Mal.json",
       "assetGz": "books/Mal.json.gz"
+    },
+    {
+      "osis": "1Macc",
+      "title": "1 Maccabees",
+      "division": "Historical Books",
+      "order": 45,
+      "chapters": 16,
+      "verses": 924,
+      "asset": "books/1Macc.json",
+      "assetGz": "books/1Macc.json.gz"
+    },
+    {
+      "osis": "2Macc",
+      "title": "2 Maccabees",
+      "division": "Historical Books",
+      "order": 46,
+      "chapters": 15,
+      "verses": 555,
+      "asset": "books/2Macc.json",
+      "assetGz": "books/2Macc.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 44,
-    "verses": 25647,
-    "tokens": 524725,
-    "glosses": 12296,
+    "books": 46,
+    "verses": 27126,
+    "tokens": 555097,
+    "glosses": 13112,
     "glossStubs": 0
   }
 }

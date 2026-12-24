@@ -74,7 +74,7 @@ VERB_ENDING_PROPER_GUARD_SUFFIXES = (
     "ωσιν",
     "σον",
 )
-ALLOWED_PROPER_VERB_ENDING_LEMMAS = frozenset({"Ἰασόν", "Μαρισά", "Σοσομαΐ", "Ἡμισουσεωσίν", "Σουσά"})
+ALLOWED_PROPER_VERB_ENDING_LEMMAS = frozenset({"Ἰασόν", "Μαρισά", "Σοσομαΐ", "Ἡμισουσεωσίν", "Σουσά", "Ἁλικαρνασσός"})
 ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
     {
         ("Αἰγύπτιος", "adjective"),
@@ -292,6 +292,16 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ('κρίμα', 'noun'),
         ('κάλλος', 'noun'),
         ('σχοίνισμα', 'noun'),
+        ('Κυπριάρχης', 'noun'),
+        ('Μαρδοχαϊκός', 'adjective'),
+        ('Περσικός', 'adjective'),
+        ('δυνάστης', 'noun'),
+        ('καθαρισμός', 'noun'),
+        ('νομάς', 'noun'),
+        ('πεντηκοστή', 'noun'),
+        ('ἐπιφανής', 'adjective'),
+        ('Ἑλληνισμός', 'noun'),
+        ('ἰδού', 'interjection'),
     }
 )
 EXPECTED_BOOKS = [
@@ -339,6 +349,8 @@ EXPECTED_BOOKS = [
     ("Hag", "hag.json", 2, 38, 947),
     ("Zech", "zech.json", 14, 211, 4942),
     ("Mal", "mal.json", 3, 55, 1409),
+    ("1Macc", "1macc.json", 16, 924, 18393),
+    ("2Macc", "2macc.json", 15, 555, 11979),
 ]
 
 
@@ -381,10 +393,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.14-poc")
-        self.assertEqual(catalog["totals"]["books"], 44)
-        self.assertEqual(catalog["totals"]["verses"], 25647)
-        self.assertEqual(catalog["totals"]["tokens"], 524725)
+        self.assertEqual(catalog["version"], "0.1.15-poc")
+        self.assertEqual(catalog["totals"]["books"], 46)
+        self.assertEqual(catalog["totals"]["verses"], 27126)
+        self.assertEqual(catalog["totals"]["tokens"], 555097)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -475,7 +487,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 524725)
+        self.assertEqual(total_tokens, 555097)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -1257,6 +1269,43 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Wis", "Wis.6.9", 4, "τύραννοι", "τύραννος", "noun", "ruler"),
             ("Wis", "Wis.6.21", 7, "τύραννοι", "τύραννος", "noun", "ruler"),
             ("Wis", "Wis.8.15", 3, "τύραννοι", "τύραννος", "noun", "ruler"),
+            ("1Macc", "1Macc.4.52", 14, "μὴν", "μήν", "noun", "month"),
+            ("1Macc", "1Macc.16.14", 38, "μὴν", "μήν", "noun", "month"),
+            ("1Macc", "1Macc.6.34", 7, "μόρων", "μόρον", "noun", "mulberry"),
+            ("1Macc", "1Macc.8.8", 7, "Αυδίαν", "Λυδία", "proper noun", "lydia"),
+            ("1Macc", "1Macc.8.17", 17, "Ῥώμην", "Ῥώμη", "proper noun", "rome"),
+            ("1Macc", "1Macc.9.69", 1, "ὠργίσθηθυμῷ", "ὀργίζω", "verb", "anger"),
+            ("1Macc", "1Macc.10.33", 2, "φυχὴν", "ψυχή", "noun", "soul"),
+            ("1Macc", "1Macc.11.7", 11, "Ἐλευθέρου", "Ἐλεύθερος", "proper noun", "eleutherus"),
+            ("1Macc", "1Macc.11.34", 12, "Ἀφαίρεμα", "Ἀφαίρεμα", "proper noun", "aphairema"),
+            ("1Macc", "1Macc.12.11", 26, "δέον", "δεῖ", "verb", "necessary"),
+            ("1Macc", "1Macc.12.38", 7, "Σεφήλᾳ", "Σεφήλα", "proper noun", "shephelah"),
+            ("1Macc", "1Macc.13.21", 13, "προὺς", "πρός", "preposition", "to"),
+            ("1Macc", "1Macc.13.27", 19, "ξεστῷ", "ξεστός", "adjective", "polished"),
+            ("1Macc", "1Macc.15.10", 23, "τσὺς", "ὁ", "article", "the"),
+            ("1Macc", "1Macc.15.11", 10, "Δωρᾶ", "Δωρά", "proper noun", "dor"),
+            ("1Macc", "1Macc.15.23", 11, "Δῆλον", "Δῆλος", "proper noun", "delos"),
+            ("2Macc", "2Macc.2.9", 11, "τελειώσεως", "τελείωσις", "noun", "perfection"),
+            ("2Macc", "2Macc.3.39", 18, "κακώσει", "κάκωσις", "noun", "oppression"),
+            ("2Macc", "2Macc.6.12", 25, "εὖναι", "εἰμί", "verb", "be"),
+            ("2Macc", "2Macc.7.1", 7, "μητρὸν", "μήτηρ", "noun", "mother"),
+            ("2Macc", "2Macc.7.23", 30, "αὐτοῦνόμους", "νόμος", "noun", "law"),
+            ("2Macc", "2Macc.8.9", 22, "Ἰουδαίως", "Ἰουδαῖος", "proper noun", "jew"),
+            ("2Macc", "2Macc.8.13", 1, "δει", "δειλανδρέω", "verb", "coward"),
+            ("2Macc", "2Macc.8.13", 2, "λανδροῦντες", "δειλανδρέω", "verb", "coward"),
+            ("2Macc", "2Macc.8.33", 25, "ἐκομίσαντομισθόν", "κομίζω", "verb", "repaid"),
+            ("2Macc", "2Macc.9.28", 18, "μόρῳ", "μόρος", "noun", "death"),
+            ("2Macc", "2Macc.10.12", 4, "Μάκρων", "Μάκρων", "proper noun", "macron"),
+            ("2Macc", "2Macc.12.17", 9, "Χάρακα", "Χάραξ", "proper noun", "charax"),
+            ("2Macc", "2Macc.15.38", 7, "συντάξει", "σύνταξις", "noun", "a rate"),
+            ("2Macc", "2Macc.15.39", 36, "συντάξει", "σύνταξις", "noun", "a rate"),
+            ("1Macc", "1Macc.1.4", 11, "τυράννων", "τύραννος", "noun", "ruler"),
+            ("1Macc", "1Macc.11.29", 12, "ἐχούσας", "ἔχω", "verb", "have"),
+            ("2Macc", "2Macc.4.25", 14, "ὠμοῦ", "ὠμός", "adjective", "cruel"),
+            ("2Macc", "2Macc.5.8", 11, "τύραννον", "τύραννος", "noun", "ruler"),
+            ("2Macc", "2Macc.6.21", 11, "παλαιῶν", "παλαιός", "adjective", "old"),
+            ("2Macc", "2Macc.7.27", 5, "ὠμὸν", "ὠμός", "adjective", "cruel"),
+            ("2Macc", "2Macc.7.27", 6, "τύραννον", "τύραννος", "noun", "ruler"),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]
