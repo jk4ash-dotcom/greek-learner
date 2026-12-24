@@ -12417,10 +12417,10 @@
       },
       {
         "surface": "Ἰουδαίαν",
-        "lemma": "Ἰουδαῖος",
+        "lemma": "Ἰουδαία",
         "pos": "proper noun",
         "morph": "A-ASF",
-        "glossId": "abbottsmith:ιουδαιος"
+        "glossId": "tbesg:G2449"
       },
       {
         "surface": "γῆν",
@@ -18075,10 +18075,10 @@
       },
       {
         "surface": "ἤρχοντο",
-        "lemma": "ἄρχω",
+        "lemma": "ἔρχομαι",
         "pos": "verb",
         "morph": "V-INI-3P",
-        "glossId": "tbesg:G0757"
+        "glossId": "tbesg:G2064"
       },
       {
         "surface": "πρὸς",
@@ -29054,10 +29054,10 @@
       },
       {
         "surface": "ἤρχοντο",
-        "lemma": "ἄρχω",
+        "lemma": "ἔρχομαι",
         "pos": "verb",
         "morph": "V-INI-3P",
-        "glossId": "tbesg:G0757"
+        "glossId": "tbesg:G2064"
       },
       {
         "surface": "πέραν",
@@ -42974,10 +42974,10 @@
       },
       {
         "surface": "ἤρχετο",
-        "lemma": "ἄρχω",
+        "lemma": "ἔρχομαι",
         "pos": "verb",
         "morph": "V-INI-3S",
-        "glossId": "tbesg:G0757"
+        "glossId": "tbesg:G2064"
       },
       {
         "surface": "καὶ",

@@ -304,6 +304,65 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ('ἐπιφανής', 'adjective'),
         ('Ἑλληνισμός', 'noun'),
         ('ἰδού', 'interjection'),
+        ('αἴρω', 'verb'),
+        ('αἷμα', 'noun'),
+        ('βλέπω', 'verb'),
+        ('βλασφημέω', 'verb'),
+        ('βροντή', 'noun'),
+        ('δέω', 'verb'),
+        ('διανοίγω', 'verb'),
+        ('διδάσκαλος', 'noun'),
+        ('δῶρον', 'noun'),
+        ('εἰ', 'conjunction'),
+        ('ζηλωτής', 'noun'),
+        ('θεάομαι', 'verb'),
+        ('θνῄσκω', 'verb'),
+        ('καύσων', 'noun'),
+        ('κεραμεύς', 'noun'),
+        ('κρανίον', 'noun'),
+        ('λιθόστρωτος', 'adjective'),
+        ('μακάριος', 'adjective'),
+        ('μισέω', 'verb'),
+        ('οὐδέ', 'conjunction'),
+        ('οὐδέποτε', 'adjective'),
+        ('οὐδείς', 'adjective'),
+        ('οὐκέτι', 'particle'),
+        ('πληρόω', 'verb'),
+        ('πρίν', 'preposition'),
+        ('προάγω', 'verb'),
+        ('πρῶτος', 'adjective'),
+        ('πόθεν', 'adverb'),
+        ('πᾶς', 'adjective'),
+        ('σήμερον', 'adverb'),
+        ('σύ', 'pronoun'),
+        ('τιμάω', 'verb'),
+        ('τόπος', 'noun'),
+        ('φάντασμα', 'noun'),
+        ('ἀγαπάω', 'verb'),
+        ('ἀγρός', 'noun'),
+        ('ἀνήρ', 'noun'),
+        ('ἀνασείω', 'verb'),
+        ('ἄλλος', 'adjective'),
+        ('ἄξιος', 'adjective'),
+        ('ἄρτος', 'noun'),
+        ('ἐγείρω', 'verb'),
+        ('ἐλαία', 'noun'),
+        ('ἐλαιών', 'noun'),
+        ('ἐλεύθερος', 'adjective'),
+        ('ἐντρέπω', 'verb'),
+        ('ἐπισκέπτομαι', 'verb'),
+        ('ἐχθές', 'noun'),
+        ('ἔτι', 'adverb'),
+        ('ἕξ', 'numeral'),
+        ('Ἑλληνιστί', 'adverb'),
+        ('ἡλικία', 'noun'),
+        ('ἴδε', 'interjection'),
+        ('ὄμβρος', 'noun'),
+        ('ὄρος', 'noun'),
+        ('ὅπου', 'conjunction'),
+        ('ὑπάγω', 'verb'),
+        ('ὕψιστος', 'adjective'),
+        ('Ῥωμαϊστί', 'adverb'),
     }
 )
 EXPECTED_BOOKS = [
@@ -1472,6 +1531,17 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("John", "John.11.48", 11, "Ῥωμαῖοι", "Ῥωμαῖος", "proper noun", "roman"),
             ("John", "John.14.16", 6, "παράκλητον", "παράκλητος", "noun", "advocate"),
             ("John", "John.18.33", 20, "Ἰουδαίων", "Ἰουδαῖος", "proper noun", "jew, judean"),
+            ('Matt', 'Matt.5.32', 20, 'ἀπολελυμένην', 'ἀπολύω', 'verb', 'release'),
+            ('Luke', 'Luke.16.18', 12, 'ἀπολελυμένην', 'ἀπολύω', 'verb', 'release'),
+            ('John', 'John.3.22', 11, 'Ἰουδαίαν', 'Ἰουδαία', 'proper noun', 'judea'),
+            ('John', 'John.4.30', 5, 'ἤρχοντο', 'ἔρχομαι', 'verb', 'come'),
+            ('John', 'John.6.17', 4, 'ἤρχοντο', 'ἔρχομαι', 'verb', 'come'),
+            ('John', 'John.8.2', 11, 'ἤρχετο', 'ἔρχομαι', 'verb', 'come'),
+            ('Matt', 'Matt.27.32', 4, 'Κυρηναῖον', 'Κυρηναῖος', 'proper noun', 'cyrenian'),
+            ('Mark', 'Mark.15.21', 5, 'Κυρηναῖον', 'Κυρηναῖος', 'proper noun', 'cyrenian'),
+            ('Luke', 'Luke.23.26', 7, 'Κυρηναῖον', 'Κυρηναῖος', 'proper noun', 'cyrenian'),
+            ('Matt', 'Matt.2.9', 21, 'οὗ', 'οὗ', 'adverb', 'where'),
+            ('Luke', 'Luke.4.16', 4, 'οὗ', 'οὗ', 'adverb', 'where'),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]
@@ -1479,6 +1549,12 @@ class GreekPackPipelineTest(unittest.TestCase):
             self.assertEqual(word["lemma"], exp_lemma, f"Wrong lemma at {vid}:{idx}: {word}")
             self.assertEqual(word["pos"], exp_pos, f"Wrong POS at {vid}:{idx}: {word}")
             self.assertIn(exp_prim_sub, glosses[word["glossId"]]["primary"].lower())
+
+        luke_17_37 = books["Luke"]["Luke.17.37"]
+        self.assertTrue(
+            luke_17_37["english"]["text"].startswith("They answering, say to him: Where, Lord? Who said to them:")
+        )
+        self.assertEqual(luke_17_37["words"][0]["grc"], "καὶ")
 
         by_lemma = {g["lemma"]: g for g in glosses.values()}
         self.assertEqual(by_lemma["ἕνεκεν"]["pos"], "preposition")
@@ -1537,8 +1613,6 @@ class GreekPackPipelineTest(unittest.TestCase):
         books = {osis: load_book_verses(osis) for osis, *_ in BOOKS}
         unexpected = []
         for osis, verses in books.items():
-            if osis in NT_BOOKS:
-                continue
             for vid, verse in verses.items():
                 greek_text = verse["greek"]
                 matches = list(GREEK_TOKEN_RE.finditer(greek_text))
@@ -1547,7 +1621,7 @@ class GreekPackPipelineTest(unittest.TestCase):
                     if idx == 0 or not is_capitalized(word["grc"]) or word["pos"] == "proper noun":
                         continue
                     between = greek_text[matches[idx - 1].end() : match.start()]
-                    if "." in between or ";" in between:
+                    if "." in between or ";" in between or "·" in between:
                         continue
                     if (word["lemma"], word["pos"]) not in ALLOWED_MID_VERSE_CAP_NON_PROPER:
                         unexpected.append(f"{vid}:{idx} {word['grc']} -> {word['lemma']} ({word['pos']})")
