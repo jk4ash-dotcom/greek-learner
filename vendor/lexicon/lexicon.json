@@ -16558,11 +16558,6 @@
       "pos": "adjective",
       "glossId": "tbesg:G4728"
     },
-    "Στερεώσεις": {
-      "lemma": "στερέωσις",
-      "pos": "noun",
-      "glossId": "lxx:koine:στερεωσισ"
-    },
     "Στηλογραφία": {
       "lemma": "στηλογραφία",
       "pos": "noun",
@@ -16712,11 +16707,6 @@
       "lemma": "συνάγω",
       "pos": "verb",
       "glossId": "tbesg:G4863"
-    },
-    "Συναντῶν": {
-      "lemma": "συναντή",
-      "pos": "noun",
-      "glossId": "tbesg:G9295"
     },
     "Συνεκάλεσε": {
       "lemma": "συγκαλέω",
@@ -37453,11 +37443,6 @@
       "pos": "verb",
       "glossId": "tbesg:G2212"
     },
-    "ζητήσεις": {
-      "lemma": "ζήτησις",
-      "pos": "noun",
-      "glossId": "tbesg:G2214"
-    },
     "ζητήσετε": {
       "lemma": "ζητέω",
       "pos": "verb",
@@ -45758,11 +45743,6 @@
       "pos": "verb",
       "glossId": "tbesg:G2681"
     },
-    "κατασκηνώσεις": {
-      "lemma": "κατασκήνωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G2682"
-    },
     "κατασκηνώσεως": {
       "lemma": "κατασκήνωσις",
       "pos": "noun",
@@ -47667,11 +47647,6 @@
       "lemma": "κατορθόω",
       "pos": "verb",
       "glossId": "lxx:curated:κατορθοω"
-    },
-    "κατορθώσει": {
-      "lemma": "κατόρθωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G7977"
     },
     "κατορθώσω": {
       "lemma": "κατορθόω",
@@ -50852,11 +50827,6 @@
       "lemma": "κραταιόω",
       "pos": "verb",
       "glossId": "tbesg:G2901"
-    },
-    "κραταιώσει": {
-      "lemma": "κραταίωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G8088"
     },
     "κραταιώσητε": {
       "lemma": "κραταιόω",
@@ -80772,11 +80742,6 @@
       "lemma": "στικτός",
       "pos": "adjective",
       "glossId": "tbesg:G9181"
-    },
-    "στιλβώσει": {
-      "lemma": "στίλβωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G9183"
     },
     "στοαὶ": {
       "lemma": "στοά",
@@ -128663,11 +128628,6 @@
       "pos": "verb",
       "glossId": "tbesg:G1847"
     },
-    "ἐξουδενώσεις": {
-      "lemma": "ἐξουδένωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G7352"
-    },
     "ἐξουδενώσεως": {
       "lemma": "ἐξουδένωσις",
       "pos": "noun",
@@ -141649,9 +141609,9 @@
       "glossId": "tbesg:G2081"
     },
     "ἔσωσάς": {
-      "lemma": "σῶς",
-      "pos": "adjective",
-      "glossId": "lxx:koine:σωσ"
+      "lemma": "σῴζω",
+      "pos": "verb",
+      "glossId": "tbesg:G4982"
     },
     "ἔσωσέ": {
       "lemma": "σῴζω",
@@ -146217,11 +146177,6 @@
       "lemma": "εἰμί",
       "pos": "verb",
       "glossId": "tbesg:G1510"
-    },
-    "Ἔσωσας": {
-      "lemma": "σῶς",
-      "pos": "adjective",
-      "glossId": "lxx:koine:σωσ"
     },
     "Ἔταξας": {
       "lemma": "τάσσω",
@@ -160779,9 +160734,9 @@
       "glossId": "tbesg:G5604"
     },
     "ὠδῖνες": {
-      "lemma": "ὠδίνω",
-      "pos": "verb",
-      "glossId": "tbesg:G5605"
+      "lemma": "ὠδίν",
+      "pos": "noun",
+      "glossId": "tbesg:G5604"
     },
     "ὠκοδόμησον": {
       "lemma": "οἰκοδομέω",
@@ -174395,18 +174350,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:koine:στερεωσισ": {
-      "id": "lxx:koine:στερεωσισ",
-      "lemma": "στερέωσις",
-      "pos": "noun",
-      "primary": "firmness",
-      "senses": [
-        "firmness",
-        "steadfastness"
-      ],
-      "definition": "firmness, strengthening, steadfastness",
-      "source": "Curated LXX Koine Gloss (Public Domain)"
-    },
     "lxx:koine:στηλογραφια": {
       "id": "lxx:koine:στηλογραφια",
       "lemma": "στηλογραφία",
@@ -174579,19 +174522,6 @@
       "definition": "to wedge tight, bolt/lock fast",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
-    },
-    "lxx:koine:σωσ": {
-      "id": "lxx:koine:σωσ",
-      "lemma": "σῶς",
-      "pos": "adjective",
-      "primary": "safe",
-      "senses": [
-        "safe",
-        "sound",
-        "whole"
-      ],
-      "definition": "safe, sound, unharmed",
-      "source": "Curated LXX Koine Gloss (Public Domain)"
     },
     "lxx:koine:ταπεινοφρονεω": {
       "id": "lxx:koine:ταπεινοφρονεω",
@@ -208322,11 +208252,13 @@
       "id": "lxx:proper:ρααβ",
       "lemma": "Ῥαάβ",
       "pos": "proper noun",
-      "primary": "Rahab (woman of Jericho)",
+      "primary": "Rahab (woman of Jericho; poetic name for Egypt in the Psalms); Rehob",
       "senses": [
-        "Rahab (woman of Jericho)"
+        "Rahab (woman of Jericho)",
+        "Rahab (poetic name for Egypt, Ps 86)",
+        "Rehob (person and place)"
       ],
-      "definition": "Proper name: Rahab (woman of Jericho)",
+      "definition": "Proper name Rahab: the woman of Jericho (Josh 2; 6); poetic name for Egypt (Ps 86:4). The same LXX spelling Ῥαάβ also renders Rehob, father of Hadadezer (2 Sam 8) and towns in Asher and near Laish (Josh 19; 21; Judg 18).",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -214527,12 +214459,14 @@
       "id": "lxx:proper:σωφαρ",
       "lemma": "Σωφάρ",
       "pos": "proper noun",
-      "primary": "Zophar; Zepho",
+      "primary": "Zophar; Zepho; Shepho; Shophach",
       "senses": [
         "Zophar",
-        "Zepho"
+        "Zepho",
+        "Shepho",
+        "Shophach"
       ],
-      "definition": "Possible sense(s): Zophar, one of Job's three friends (Job); Zepho, son of Eliphaz (Gen 36; 1 Chronicles). LXX Sophar.",
+      "definition": "Possible sense(s): Zophar, one of Job's three friends (Job); Zepho, son of Eliphaz (Gen 36:11, 15; 1 Chr 1:36); Shepho, son of Shobal (Gen 36:23); Shophach, commander of Hadadezer's army (1 Chr 19:16). LXX Sophar.",
       "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
@@ -235456,18 +235390,6 @@
       "definition": "ζητέω , -ῶ, [in LXX chiefly for בּקשׁ pi., also for דּרשׁ, etc. ;] __1. to seek, seek for : Mat.7:7 , 8 Luk.11:9 , 10; with accusative of person(s), Mrk.1:37 , Luk.2:48 , Jhn.6:24 , al.; id. before ἐν, Act.9:11; with accusative of thing(s), Mat.13:45 , Luk.19:10 ; before ἐν, Luk.13:6 , 7; ψυχήν, of plotting against one's life ( Exo.4:19 , al.), Mat.2:20 , Rom.11:3 \" (LXX) . Metaphorical, to seek by thinking, search after, inquire into : Mrk.11:18 , Luk.12:28 , Jhn.16:19 ; τ. θεόν, Act.17:27. __2. to seek or strive after, desire : Mat.12:46 , Mrk.12:12 , Luk.9:9 , Jhn.5:18 , Rom.10:3 , al.; τ. θάνατον, Rev.9:6; τ. βασιλείαν τ. θεοῦ, Mat.6:33 (Dalman, Words , 121f.); τὰ ἄνω, Col.3:1; εἰρήνην, 1Pe.3:11 (LXX). __3. to require, demand : with accusative of thing(s), Mrk.8:12 , Luk.11:29 , 1Co.1:22 , 2Co.13:3 ; before παρά, Mrk.8:11 , al.; ἵνα, 1Co.4:2 (cf. ἀνα-, ἐκ-, ἐπι-, συν-ζητέω). (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2212"
-    },
-    "tbesg:G2214": {
-      "id": "tbesg:G2214",
-      "lemma": "ζήτησις",
-      "pos": "noun",
-      "primary": "controversy",
-      "senses": [
-        "controversy"
-      ],
-      "definition": "ζήτησις , -εως, ἡ (ζητέω). __1. a seeking, search. __2. a questioning, inquiry, debate : Act.15:2 , 7, 2Ti.2:23 , Tit.3:9 ; before περί, Jhn.3:26 , Act.25:20 , 1Ti.6:4 .† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G2214"
     },
     "tbesg:G2218": {
       "id": "tbesg:G2218",
@@ -280240,17 +280162,17 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9181"
     },
-    "tbesg:G9183": {
-      "id": "tbesg:G9183",
-      "lemma": "στίλβωσις",
-      "pos": "noun",
-      "primary": "shine",
+    "tbesg:G9182": {
+      "id": "tbesg:G9182",
+      "lemma": "στιλβόω",
+      "pos": "verb",
+      "primary": "to brighten",
       "senses": [
-        "shine"
+        "to brighten"
       ],
-      "definition": "shine",
+      "definition": "to brighten",
       "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9183"
+      "strong": "G9182"
     },
     "tbesg:G9184": {
       "id": "tbesg:G9184",
@@ -285648,6 +285570,24 @@
       "pos": "verb",
       "glossId": "tbesg:G5013"
     },
+    "Job.36.22:3": {
+      "surface": "κραταιώσει",
+      "lemma": "κραταιόω",
+      "pos": "verb",
+      "glossId": "tbesg:G2901"
+    },
+    "Job.37.18:0": {
+      "surface": "Στερεώσεις",
+      "lemma": "στερεόω",
+      "pos": "verb",
+      "glossId": "tbesg:G4732"
+    },
+    "Job.39.22:0": {
+      "surface": "Συναντῶν",
+      "lemma": "συναντάω",
+      "pos": "verb",
+      "glossId": "tbesg:G4876"
+    },
     "Job.39.4:6": {
       "surface": "γενγήματι",
       "lemma": "γέννημα",
@@ -285864,6 +285804,12 @@
       "pos": "verb",
       "glossId": "tbesg:G4160"
     },
+    "Ps.118.9:2": {
+      "surface": "κατορθώσει",
+      "lemma": "κατορθόω",
+      "pos": "verb",
+      "glossId": "lxx:curated:κατορθοω"
+    },
     "Ps.138.16:4": {
       "surface": "ἀφθαλμοί",
       "lemma": "ὀφθαλμός",
@@ -285924,6 +285870,12 @@
       "pos": "verb",
       "glossId": "tbesg:G9119"
     },
+    "Ps.36.10:9": {
+      "surface": "ζητήσεις",
+      "lemma": "ζητέω",
+      "pos": "verb",
+      "glossId": "tbesg:G2212"
+    },
     "Ps.36.13:6": {
       "surface": "προβλέτει",
       "lemma": "προβλέπω",
@@ -285936,17 +285888,41 @@
       "pos": "noun",
       "glossId": "tbesg:G5568"
     },
+    "Ps.43.8:0": {
+      "surface": "Ἔσωσας",
+      "lemma": "σῴζω",
+      "pos": "verb",
+      "glossId": "tbesg:G4982"
+    },
     "Ps.49.9:12": {
       "surface": "χιυάρους",
       "lemma": "χίμαρος",
       "pos": "noun",
       "glossId": "lxx:curated:χιμαροσ"
     },
+    "Ps.5.12:13": {
+      "surface": "κατασκηνώσεις",
+      "lemma": "κατασκηνόω",
+      "pos": "verb",
+      "glossId": "tbesg:G2681"
+    },
+    "Ps.54.20:4": {
+      "surface": "ταπεινώσει",
+      "lemma": "ταπεινόω",
+      "pos": "verb",
+      "glossId": "tbesg:G5013"
+    },
     "Ps.58.9:1": {
       "surface": "δὺ",
       "lemma": "σύ",
       "pos": "pronoun",
       "glossId": "tbesg:G4771"
+    },
+    "Ps.58.9:5": {
+      "surface": "ἐξουδενώσεις",
+      "lemma": "ἐξουδενόω",
+      "pos": "verb",
+      "glossId": "tbesg:G1847"
     },
     "Ps.58.9:6": {
       "surface": "τάντα",
@@ -285960,11 +285936,29 @@
       "pos": "verb",
       "glossId": "tbesg:G5567"
     },
+    "Ps.7.13:6": {
+      "surface": "στιλβώσει",
+      "lemma": "στιλβόω",
+      "pos": "verb",
+      "glossId": "tbesg:G9182"
+    },
     "Ps.71.10:10": {
       "surface": "Σαβὰ",
       "lemma": "Σαβά",
       "pos": "proper noun",
       "glossId": "lxx:proper:σηβα"
+    },
+    "Ps.71.4:14": {
+      "surface": "ταπεινώσει",
+      "lemma": "ταπεινόω",
+      "pos": "verb",
+      "glossId": "tbesg:G5013"
+    },
+    "Ps.72.20:11": {
+      "surface": "ἐξουδενώσεις",
+      "lemma": "ἐξουδενόω",
+      "pos": "verb",
+      "glossId": "tbesg:G1847"
     },
     "Ps.73.1:4": {
       "surface": "ἀπόσω",
@@ -285983,6 +285977,12 @@
       "lemma": "Κισών",
       "pos": "proper noun",
       "glossId": "lxx:proper:κισων"
+    },
+    "Ps.86.4:1": {
+      "surface": "Ῥαὰβ",
+      "lemma": "Ῥαάβ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ρααβ"
     },
     "Ps.87.10:3": {
       "surface": "ἠσθένησαυ",
@@ -286007,6 +286007,12 @@
       "lemma": "Αἰθάν",
       "pos": "proper noun",
       "glossId": "lxx:proper:αιθαν"
+    },
+    "Ps.9.31:0": {
+      "surface": "ταπεινώσει",
+      "lemma": "ταπεινόω",
+      "pos": "verb",
+      "glossId": "tbesg:G5013"
     },
     "Ps.95.10:11": {
       "surface": "σἰκουμένην",
