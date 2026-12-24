@@ -1722,6 +1722,20 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('Rev', 'Rev.17.10', 15, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
             ('Rev', 'Rev.20.3', 25, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
             ('Rev', 'Rev.22.6', 27, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Heb', 'Heb.1.1', 0, 'Πολυμερῶς', 'πολυμερῶς', 'adverb', 'sundry'),
+            ('Heb', 'Heb.12.1', 14, 'εὐπερίστατον', 'εὐπερίστατος', 'adjective', 'besetting'),
+            ('Titus', 'Titus.2.7', 10, 'ἀφθορίαν', 'ἀφθορία', 'noun', 'incorruption'),
+            ('1Pet', '1Pet.1.3', 16, 'ἀναγεννήσας', 'ἀναγεννάω', 'verb', 'regenerate'),
+            ('1Pet', '1Pet.1.23', 0, 'ἀναγεγεννημένοι', 'ἀναγεννάω', 'verb', 'regenerate'),
+            ('3John', '3John.1.4', 0, 'μειζοτέραν', 'μειζότερος', 'adjective', 'greater'),
+            ('2Thess', '2Thess.3.6', 16, 'ἀτάκτως', 'ἀτάκτως', 'adverb', 'disorderly'),
+            ('2Thess', '2Thess.3.11', 6, 'ἀτάκτως', 'ἀτάκτως', 'adverb', 'disorderly'),
+            ('1Tim', '1Tim.4.7', 4, 'γραώδεις', 'γραώδης', 'adjective', 'old-womanish'),
+            ('1Tim', '1Tim.2.9', 14, 'πλέγμασιν', 'πλέγμα', 'noun', 'plaited'),
+            ('1Thess', '1Thess.5.23', 8, 'ὁλοτελεῖς', 'ὁλοτελής', 'adjective', 'entire'),
+            ('Rev', 'Rev.4.6', 6, 'ὑαλίνη', 'ὑάλινος', 'adjective', 'glassy'),
+            ('1Tim', '1Tim.3.3', 6, 'ἄμαχον', 'ἄμαχος', 'adjective', 'peaceable'),
+            ('Titus', 'Titus.3.2', 2, 'ἀμάχους', 'ἄμαχος', 'adjective', 'peaceable'),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]
@@ -1754,6 +1768,17 @@ class GreekPackPipelineTest(unittest.TestCase):
         self.assertTrue(books["Rev"]["Rev.20.8"]["english"]["text"].startswith("and shall go forth, and seduce the nations"))
         self.assertTrue(books["Rev"]["Rev.20.9"]["english"]["text"].startswith("And they came upon the breadth of the earth"))
         self.assertTrue(books["Rev"]["Rev.20.10"]["english"]["text"].startswith("and the devil, who seduced them, was cast into the pool of fire"))
+        self.assertEqual(glosses["tbesg:G4181"]["primary"], 'in many parts, at sundry times')
+        self.assertEqual(glosses["tbesg:G2139"]["primary"], 'easily besetting, closely surrounding')
+        self.assertEqual(glosses["tbesg:G0090"]["primary"], 'incorruption, integrity')
+        self.assertEqual(glosses["tbesg:G0313"]["primary"], 'to beget again, regenerate')
+        self.assertEqual(glosses["tbesg:G3186"]["primary"], 'greater')
+        self.assertEqual(glosses["tbesg:G0814"]["primary"], 'disorderly, out of order')
+        self.assertEqual(glosses["tbesg:G1126"]["primary"], 'old-womanish, like old wives’ tales')
+        self.assertEqual(glosses["tbesg:G4117"]["primary"], 'braid, plaited hair')
+        self.assertEqual(glosses["tbesg:G3651"]["primary"], 'complete, whole, entire')
+        self.assertEqual(glosses["tbesg:G5193"]["primary"], 'glassy, of glass')
+        self.assertEqual(glosses["tbesg:G0269"]["primary"], 'peaceable')
 
         by_lemma = {g["lemma"]: g for g in glosses.values()}
         self.assertEqual(by_lemma["ἕνεκεν"]["pos"], "preposition")

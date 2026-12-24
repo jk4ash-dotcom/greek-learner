@@ -326489,9 +326489,10 @@
       "id": "tbesg:G0090",
       "lemma": "ἀφθορία",
       "pos": "noun",
-      "primary": "unspoilable",
+      "primary": "incorruption, integrity",
       "senses": [
-        "unspoilable"
+        "incorruption",
+        "integrity"
       ],
       "definition": "incorruption, uprightness , (New Testament) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -328456,9 +328457,9 @@
       "id": "tbesg:G0269",
       "lemma": "ἄμαχος",
       "pos": "adjective",
-      "primary": "peacable",
+      "primary": "peaceable",
       "senses": [
-        "peacable"
+        "peaceable"
       ],
       "definition": "ἄμαχος , -ον (μάχη); __1. invincible (frequently in cl.). __2. abstaining from fighting, non-combatant (Xen.). Metaphorical (cf. MM, VGT , see word), not contentious : 1Ti.3:3 , Tit.3:2 .† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -328957,9 +328958,10 @@
       "id": "tbesg:G0313",
       "lemma": "ἀναγεννάω",
       "pos": "verb",
-      "primary": "to beget",
+      "primary": "to beget again, regenerate",
       "senses": [
-        "to beget"
+        "to beget again",
+        "regenerate"
       ],
       "definition": "ἀνα-γεννάω , -ῶ [in LXX: Sir prol.17 א* (ΑΒאc παρα-)* ;] to beget again : metaphorically, of spiritual birth, 1Pe.1:3 1:23 (cf. Cremer, 147; MM, VGT , see word).† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -334639,9 +334641,10 @@
       "id": "tbesg:G0814",
       "lemma": "ἀτάκτως",
       "pos": "adverb",
-      "primary": "idly",
+      "primary": "disorderly, out of order",
       "senses": [
-        "idly"
+        "disorderly",
+        "out of order"
       ],
       "definition": "ἀ-τάκτως adv. , [in Sm.: 4Ki.9:20 * ;] disorderly, irregularly : 2Th.3:6 3:11 .† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -338141,9 +338144,10 @@
       "id": "tbesg:G1126",
       "lemma": "γραώδης",
       "pos": "adjective",
-      "primary": "old wives’ tale",
+      "primary": "old-womanish, like old wives’ tales",
       "senses": [
-        "old wives’ tale"
+        "old-womanish",
+        "like old wives’ tales"
       ],
       "definition": "γραώδης , -ες (γραῦς, an old woman , εἶδος), anile, old-womanish : 1Ti.4:7. † (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -354051,9 +354055,10 @@
       "id": "tbesg:G2139",
       "lemma": "εὐπερίστατος",
       "pos": "adjective",
-      "primary": "thwarting",
+      "primary": "easily besetting, closely surrounding",
       "senses": [
-        "thwarting"
+        "easily besetting",
+        "closely surrounding"
       ],
       "definition": "εὐ-περί-στατος , -ον (εὖ, περιΐστημι), of sins, readily besetting : Heb.12:1 (on form and sense of the word, see Westc., in l).† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -365857,9 +365862,9 @@
       "id": "tbesg:G3186",
       "lemma": "μειζότερος",
       "pos": "adjective",
-      "primary": "greatest",
+      "primary": "greater",
       "senses": [
-        "greatest"
+        "greater"
       ],
       "definition": "μειζότερος , see: μέγας. μέγας , μεγάλη, μέγα, [in LXX chiefly for גָּדוֹל, also for מַרְבֶּה ,רַב (incl. μείζων), רֹב (μέγιστος) ;] great ; __1. of external form, bodily size, measure, extent : λίθος, Mat.2:60; δράκων, Rev.12:3; ἰχθῦς, Jhn.21:11; πόλις, Rev.11:8; μάχαιρα, Rev.6:4 , al. __2. Of intensity and degree : δύναμις, Act.4:33; φόβος, Mrk.4:41; ἀγάπη, Jhn.15:13; ἄνεμος, ib. 6:18 ; κραυγή, Act.23:9; φῶς, Mat.4:16; πυρετός, Luk.4:38; θλίψις, Mat.24:21. __3. Of rank ; __(a) of persons : θεός (MM, xvi), Tit.2:13; Ἄρτεμις, Act.19:27; compar. (see infr.), Mat.18:1 (cf. Dalman, Words , 113f.); neut. for masc. (Bl., §32, 1), Mat.12:6; __(b) of things : ἁμαρτία, Jhn.19:11; μυστήριον, Eph.5:32; = μεγίστη (see infr., and cf. Field, Notes , 16f.), Mat.22:36; compar. for superl. (M, Pr. , 78), 1Co.13:13. __4. __(a) Compar., μείζων: Mat.11:11 23:17 , al.; neut. pl., μείζονα, contr. μείζω, Jhn.1:51; double compar., μειζότερος (M, Pr. , 236; Bl., §11, 4), III Jo 4 ; __(b) superl, μέγιστος (Deiss., BS , 365), 2Pe.1:4. (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -369903,9 +369908,11 @@
       "id": "tbesg:G3651",
       "lemma": "ὁλοτελής",
       "pos": "adjective",
-      "primary": "wholly",
+      "primary": "complete, whole, entire",
       "senses": [
-        "wholly"
+        "complete",
+        "whole",
+        "entire"
       ],
       "definition": "ὁλοτελής , -ές (ὅλος, τίλος), complete, perfect.. 1Th.5:23. † SYN. : ὁλόκληρος (which see), τέλειος. \"As regards meaning, ὁλόκληρος can hardly be distinguished from ὁλοτελής though, in accordance with its derivation, it draws more special attention to the several parts to which the wholeness spoken of extends, no part being wanting or lacking in completeness\" (M, Th. , 78) (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -375339,9 +375346,10 @@
       "id": "tbesg:G4117",
       "lemma": "πλέγμα",
       "pos": "noun",
-      "primary": "braided",
+      "primary": "braid, plaited hair",
       "senses": [
-        "braided"
+        "braid",
+        "plaited hair"
       ],
       "definition": "πλέγμα , -τος, τό (πλέκω), [in Aq., Th. : Isa.28:5 * ;] what is woven or twisted (as basket-work, nets, etc.); a braiding (sc. τριχῶν, cf. 1Pe.3:3 ) : pl., 1Ti.2:9. † (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -376078,9 +376086,10 @@
       "id": "tbesg:G4181",
       "lemma": "πολυμερῶς",
       "pos": "adverb",
-      "primary": "little by little",
+      "primary": "in many parts, at sundry times",
       "senses": [
-        "little by little"
+        "in many parts",
+        "at sundry times"
       ],
       "definition": "πολυμερῶς adv. (πολύς, μέρος), in many parts or portions : Heb.1:1 (Plut., al.).† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -387379,9 +387388,10 @@
       "id": "tbesg:G5193",
       "lemma": "ὑάλινος",
       "pos": "adjective",
-      "primary": "glass",
+      "primary": "glassy, of glass",
       "senses": [
-        "glass"
+        "glassy",
+        "of glass"
       ],
       "definition": "ὑάλινος , -η, -ον (ὕαλος), of glass, glassy Rev.4:6 15:2 .† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
