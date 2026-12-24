@@ -2,6 +2,7 @@
 import argparse
 import gzip
 import hashlib
+import html
 import io
 import json
 import re
@@ -14,6 +15,11 @@ PACK_VERSION = "0.1.5-poc"
 PACK_SCOPE = "Pentateuch + Historical Books (Josh-2Sam): Gen-Deut + Josh-Ruth + 1-2 Samuel (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
+HTML_BLOCK_TAG_RE = re.compile(r"</?(?:br|lb|date|author)\b[^>]*>", re.IGNORECASE)
+HTML_TAG_RE = re.compile(r"<[^>]+>")
+WHITESPACE_RE = re.compile(r"\s+")
+SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:)])")
+SPACE_AFTER_OPEN_RE = re.compile(r"([(\[])\s+")
 SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({("Gen.46.31:27", "χαναὰν")})
 ALLOWED_POS = frozenset(
     {
@@ -47,6 +53,16 @@ BOOKS = [
 
 def nfc(text: str) -> str:
     return INVISIBLE_FORMAT_RE.sub("", unicodedata.normalize("NFC", text))
+
+
+def clean_gloss_text(text: str) -> str:
+    cleaned = HTML_BLOCK_TAG_RE.sub(" ", nfc(text))
+    cleaned = HTML_TAG_RE.sub("", cleaned)
+    cleaned = html.unescape(cleaned)
+    cleaned = WHITESPACE_RE.sub(" ", cleaned).strip()
+    cleaned = SPACE_BEFORE_PUNCT_RE.sub(r"\1", cleaned)
+    cleaned = SPACE_AFTER_OPEN_RE.sub(r"\1", cleaned)
+    return nfc(cleaned)
 
 
 def is_capitalized(text: str) -> bool:
@@ -236,9 +252,9 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
             "id": gid,
             "lemma": nfc(rg["lemma"]),
             "pos": g_pos,
-            "primary": nfc(rg["primary"]),
-            "senses": [nfc(s) for s in rg["senses"]],
-            "definition": nfc(rg["definition"]),
+            "primary": clean_gloss_text(rg["primary"]),
+            "senses": [clean_gloss_text(s) for s in rg["senses"]],
+            "definition": clean_gloss_text(rg["definition"]),
             "source": nfc(rg["source"]),
             "strong": nfc(rg.get("strong", "")),
         }

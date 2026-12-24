@@ -12,6 +12,7 @@ from build_greek_pack import (
     ALLOWED_POS,
     BOOKS,
     GREEK_TOKEN_RE,
+    HTML_TAG_RE,
     INVISIBLE_FORMAT_RE,
     SOURCE_LOWERCASE_PROPER_OVERRIDES,
     build_pack,
@@ -28,13 +29,52 @@ FORBIDDEN_PROVENANCE = re.compile(
     re.IGNORECASE,
 )
 FORBIDDEN_AGENT_LEAKS = re.compile(
-    r"\b(?:grammateus|scriba|sofer|mahomes|andy|flagged|review pass|check by|TODO|TBD)\b",
+    r"\b(?:grammateus|scriba|sofer|mahomes|andy|flagged|review pass|(?<!held in )check by|TODO|TBD)\b",
     re.IGNORECASE,
 )
 CYRILLIC_RE = re.compile(r"[\u0400-\u04FF]")
 TRAILING_HYPHEN_RE = re.compile(r"\w-\s*$")
 README_GLOSSES_RE = re.compile(r"([0-9,]+)\s+glosses")
 NON_VERB_EIN_LEMMAS = frozenset({"ἵν", "εἰς", "τρεῖς"})
+VERB_ENDING_PROPER_GUARD_SUFFIXES = (
+    "ειτωσαν",
+    "ατωσαν",
+    "ετωσαν",
+    "τωσαν",
+    "ωμεν",
+    "ομεν",
+    "ομεθα",
+    "αμεθα",
+    "σατε",
+    "ησθε",
+    "εσθε",
+    "ασθε",
+    "οντο",
+    "αντο",
+    "ομαι",
+    "εται",
+    "ονται",
+    "θησαν",
+    "ησεν",
+    "ασεν",
+    "ισεν",
+    "ωσεν",
+    "υσεν",
+    "ησαν",
+    "ισαν",
+    "ωσαν",
+    "υσαν",
+    "θητι",
+    "ατω",
+    "ετω",
+    "ετε",
+    "ητε",
+    "ατε",
+    "ωσι",
+    "ωσιν",
+    "σον",
+)
+ALLOWED_PROPER_VERB_ENDING_LEMMAS = frozenset({"Ἰασόν"})
 ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
     {
         ("Αἰγύπτιος", "adjective"),
@@ -53,6 +93,7 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("κατά", "preposition"),
         ("καταβαίνω", "verb"),
         ("καταγράφω", "verb"),
+        ("κατοικέω", "verb"),
         ("κλαυθμών", "noun"),
         ("κύριος", "noun"),
         ("λέγω", "verb"),
@@ -74,6 +115,7 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("πηγή", "noun"),
         ("πικρία", "noun"),
         ("ποιέω", "verb"),
+        ("ποτίζω", "verb"),
         ("σάρδιος", "noun"),
         ("σαβέκ", "noun"),
         ("σκηνή", "noun"),
@@ -81,6 +123,7 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("τίς", "pronoun"),
         ("φάραγξ", "noun"),
         ("φέρω", "verb"),
+        ("φεύγω", "verb"),
         ("φρέαρ", "noun"),
         ("φυλάσσω", "verb"),
         ("φωνή", "noun"),
@@ -367,6 +410,7 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Gen", "Gen.18.24", 10, "ἀνήσεις", "ἀνίημι", "verb", "leave"),
             ("Gen", "Gen.22.21", 12, "Σύρων", "Σύρος", "proper noun", "syrian"),
             ("Gen", "Gen.24.16", 6, "ὄψει", "ὄψις", "noun", "appearance"),
+            ("Gen", "Gen.24.17", 9, "Πότισόν", "ποτίζω", "verb", "water"),
             ("Gen", "Gen.24.57", 3, "Καλέσωμεν", "καλέω", "verb", "call"),
             ("Gen", "Gen.26.7", 36, "ὄψει", "ὄψις", "noun", "appearance"),
             ("Gen", "Gen.29.17", 3, "Λείας", "Λεία", "proper noun", "leah"),
@@ -389,6 +433,7 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Gen", "Gen.46.21", 12, "Γηρὰ", "Γηρά", "proper noun", "gera"),
             ("Gen", "Gen.46.21", 21, "Γηρὰ", "Γηρά", "proper noun", "gera"),
             ("Gen", "Gen.46.25", 2, "Βαλλὰς", "Βαλλά", "proper noun", "bilhah"),
+            ("Gen", "Gen.47.4", 36, "Κατοικείτωσαν", "κατοικέω", "verb", "dwell"),
             ("Gen", "Gen.49.13", 2, "κατοικήσει", "κατοικέω", "verb", "dwell"),
             ("Exo", "Exo.1.11", 20, "Πειθὼ", "Πειθώ", "proper noun", "pithom"),
             ("Exo", "Exo.1.11", 24, "Ὢν", "Ὤν", "proper noun", "on"),
@@ -435,24 +480,33 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Deut", "Deut.32.52", 1, "ὄψει", "ὁράω", "verb", "see"),
             ("Deut", "Deut.34.7", 17, "ἐφθάρησαν", "φθείρω", "verb", "destroy"),
             ("Josh", "Josh.5.12", 28, "Φοινίκων", "Φοῖνιξ", "proper noun", "phoenician"),
+            ("Josh", "Josh.3.8", 24, "Ἰορδάνῃ", "Ἰορδάνης", "proper noun", "jordan"),
+            ("Josh", "Josh.4.1", 8, "Ἰορδανην", "Ἰορδάνης", "proper noun", "jordan"),
+            ("Josh", "Josh.4.5", 11, "Ἰροδάνου", "Ἰορδάνης", "proper noun", "jordan"),
+            ("Josh", "Josh.4.7", 2, "δηλώσεις", "δηλόω", "verb", "make clear"),
             ("Josh", "Josh.6.2", 5, "ἰδον", "ἰδού", "interjection", "behold"),
             ("Josh", "Josh.6.26", 29, "ἐπιστήσει", "ἐφίστημι", "verb", "set"),
             ("Josh", "Josh.8.22", 9, "ἐκενήθησαν", "γίνομαι", "verb", "be"),
             ("Josh", "Josh.10.41", 1, "Κάδης", "Κάδης", "proper noun", "kadesh"),
             ("Josh", "Josh.17.18", 16, "ἐξολοθρεύ", "ἐξολοθρεύω", "verb", "root out"),
             ("Josh", "Josh.17.18", 17, "σῃς", "ἐξολοθρεύω", "verb", "root out"),
+            ("Josh", "Josh.15.4", 24, "Λιβός", "λίψ", "noun", "southwest"),
             ("Josh", "Josh.18.4", 18, "δεήσει", "δεῖ", "verb", "necessary"),
+            ("Josh", "Josh.18.12", 9, "Ἱορδάνου", "Ἰορδάνης", "proper noun", "jordan"),
             ("Josh", "Josh.24.20", 10, "κακώσει", "κακόω", "verb", "harm"),
             ("Judg", "Judg.3.13", 7, "Ἀμμὼν", "Ἀμμών", "proper noun", "ammon"),
             ("Judg", "Judg.3.15", 14, "Γηρὰ", "Γηρά", "proper noun", "gera"),
             ("Judg", "Judg.17.2", 19, "ὠσί", "οὖς", "noun", "ear"),
             ("Judg", "Judg.19.8", 24, "κλῖναι", "κλίνω", "verb", "bow"),
+            ("Judg", "Judg.8.4", 5, "Ἰορδανὴν", "Ἰορδάνης", "proper noun", "jordan"),
+            ("Judg", "Judg.20.32", 16, "Φύγωμεν", "φεύγω", "verb", "flee"),
             ("Ruth", "Ruth.2.14", 21, "ὄξει", "ὄξος", "noun", "vinegar"),
             ("Ruth", "Ruth.3.13", 8, "ἀγχιστεύσῃ", "ἀγχιστεύω", "verb", "kinsman-redeemer"),
             ("Ruth", "Ruth.4.11", 29, "Λίαν", "Λεία", "proper noun", "leah"),
             ("1Sam", "1Sam.2.10", 70, "ὑψώσει", "ὑψόω", "verb", "lift up"),
             ("1Sam", "1Sam.2.10", 72, "χριστοῦ", "χριστός", "adjective", "anointed"),
             ("1Sam", "1Sam.2.36", 6, "σον", "σύ", "pronoun", "you"),
+            ("1Sam", "1Sam.6.16", 6, "ἑώρων", "ὁράω", "verb", "see"),
             ("1Sam", "1Sam.15.23", 15, "ἐξουδενώσει", "ἐξουδενόω", "verb", "reject"),
             ("1Sam", "1Sam.16.20", 14, "ἐι", "ἐν", "preposition", "in"),
             ("1Sam", "1Sam.22.7", 28, "τάξει", "τάσσω", "verb", "appoint"),
@@ -463,6 +517,7 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("2Sam", "2Sam.15.32", 17, "Χουσὶ", "Χουσί", "proper noun", "hushai"),
             ("2Sam", "2Sam.17.17", 30, "τἰς", "εἰς", "preposition", "into"),
             ("2Sam", "2Sam.22.17", 2, "ὕξ", "ὕψος", "noun", "height"),
+            ("2Sam", "2Sam.22.49", 11, "ὑψώσεις", "ὑψόω", "verb", "lift up"),
             ("2Sam", "2Sam.23.33", 3, "Ἀμνὰν", "Ἀμνάν", "proper noun", "ahiam"),
             ("2Sam", "2Sam.23.37", 3, "Ἁδροὶ", "Ἁδροΐ", "proper noun", "hiddai"),
         ]
@@ -546,6 +601,45 @@ class GreekPackPipelineTest(unittest.TestCase):
             [],
             f"Unexpected mid-verse capitalized non-proper tokens ({len(unexpected)}): {unexpected[:20]}",
         )
+
+    def test_proper_noun_verb_ending_guard(self):
+        books = {osis: load_book_verses(osis) for osis, *_ in BOOKS}
+        suspects = []
+        for osis, verses in books.items():
+            for vid, verse in verses.items():
+                for idx, word in enumerate(verse["words"]):
+                    if not word["glossId"].startswith("lxx:proper:"):
+                        continue
+                    if word["lemma"] in ALLOWED_PROPER_VERB_ENDING_LEMMAS:
+                        continue
+                    plain = strip_diacritics(word["grc"])
+                    for suffix in VERB_ENDING_PROPER_GUARD_SUFFIXES:
+                        if plain.endswith(suffix) and len(plain) > len(suffix) + 1:
+                            suspects.append(f"{vid}:{idx} {word['grc']} ({word['glossId']}, -{suffix})")
+                            break
+        self.assertEqual(
+            suspects,
+            [],
+            f"Capitalized verb-like token fell into lxx:proper:* ({len(suspects)}): {suspects[:20]}",
+        )
+
+    def test_zero_html_and_javascript_in_glosses(self):
+        glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
+        for gid, g in glosses.items():
+            self.assertTrue(g["definition"].strip(), f"Blank definition after HTML strip for {gid}")
+            for field in (g["primary"], g["definition"], *g["senses"]):
+                self.assertIsNone(
+                    HTML_TAG_RE.search(field),
+                    f"Raw HTML tag found in gloss {gid}: {field[:120]!r}",
+                )
+                self.assertNotIn(
+                    "javascript:",
+                    field.lower(),
+                    f"javascript: URI found in gloss {gid}: {field[:120]!r}",
+                )
+        for gid in ("tbesg:G6220", "tbesg:G8103", "tbesg:G9104"):
+            self.assertIn(gid, glosses)
+            self.assertTrue(glosses[gid]["definition"].strip())
 
     def test_verse_override_requires_non_empty_surface(self):
         with tempfile.TemporaryDirectory() as tmp:

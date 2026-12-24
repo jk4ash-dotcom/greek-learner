@@ -4159,9 +4159,9 @@
       "glossId": "tbesg:G2729"
     },
     "Κατοικείτωσαν": {
-      "lemma": "Κατοικείτωσαν",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:κατοικειτωσαν"
+      "lemma": "κατοικέω",
+      "pos": "verb",
+      "glossId": "tbesg:G2730"
     },
     "Κατὰ": {
       "lemma": "κατά",
@@ -4794,9 +4794,9 @@
       "glossId": "lxx:proper:λιβανοσ"
     },
     "Λιβός": {
-      "lemma": "Λιβός",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:λιβοσ"
+      "lemma": "λίψ",
+      "pos": "noun",
+      "glossId": "tbesg:G3047"
     },
     "Λιβὸς": {
       "lemma": "λίψ",
@@ -7014,9 +7014,9 @@
       "glossId": "lxx:curated:ποντοσ"
     },
     "Πότισόν": {
-      "lemma": "Πότισόν",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:ποτισον"
+      "lemma": "ποτίζω",
+      "pos": "verb",
+      "glossId": "tbesg:G4222"
     },
     "Πᾶν": {
       "lemma": "πᾶς",
@@ -9394,9 +9394,9 @@
       "glossId": "tbesg:G5456"
     },
     "Φύγωμεν": {
-      "lemma": "Φύγωμεν",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:φυγωμεν"
+      "lemma": "φεύγω",
+      "pos": "verb",
+      "glossId": "tbesg:G5343"
     },
     "Φύλαξαι": {
       "lemma": "φυλάσσω",
@@ -14834,9 +14834,9 @@
       "glossId": "tbesg:G1213"
     },
     "δηλώσεις": {
-      "lemma": "δήλωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G6809"
+      "lemma": "δηλόω",
+      "pos": "verb",
+      "glossId": "tbesg:G1213"
     },
     "διʼ": {
       "lemma": "διά",
@@ -84044,9 +84044,9 @@
       "glossId": "tbesg:G3708"
     },
     "ἑώρων": {
-      "lemma": "ὥρα",
-      "pos": "noun",
-      "glossId": "tbesg:G5610"
+      "lemma": "ὁράω",
+      "pos": "verb",
+      "glossId": "tbesg:G3708"
     },
     "ἑὼραται": {
       "lemma": "ὁράω",
@@ -91879,19 +91879,19 @@
       "glossId": "tbesg:G2446"
     },
     "Ἰορδάνῃ": {
-      "lemma": "Ἰορδάνῃ",
+      "lemma": "Ἰορδάνης",
       "pos": "proper noun",
-      "glossId": "lxx:proper:ιορδανη"
+      "glossId": "tbesg:G2446"
     },
     "Ἰορδανην": {
-      "lemma": "Ἰορδανην",
+      "lemma": "Ἰορδάνης",
       "pos": "proper noun",
-      "glossId": "lxx:proper:ιορδανην"
+      "glossId": "tbesg:G2446"
     },
     "Ἰορδανὴν": {
-      "lemma": "Ἰορδανην",
+      "lemma": "Ἰορδάνης",
       "pos": "proper noun",
-      "glossId": "lxx:proper:ιορδανην"
+      "glossId": "tbesg:G2446"
     },
     "Ἰουβάλ": {
       "lemma": "Ἰουβάλ",
@@ -91944,9 +91944,9 @@
       "glossId": "lxx:proper:ιουδα"
     },
     "Ἰροδάνου": {
-      "lemma": "Ἰροδάνου",
+      "lemma": "Ἰορδάνης",
       "pos": "proper noun",
-      "glossId": "lxx:proper:ιροδανου"
+      "glossId": "tbesg:G2446"
     },
     "Ἰρὰς": {
       "lemma": "Ἰράς",
@@ -92299,9 +92299,9 @@
       "glossId": "tbesg:G2444"
     },
     "Ἱορδάνου": {
-      "lemma": "Ἱορδάνου",
+      "lemma": "Ἰορδάνης",
       "pos": "proper noun",
-      "glossId": "lxx:proper:ιορδανου"
+      "glossId": "tbesg:G2446"
     },
     "Ἱσραήλ": {
       "lemma": "Ἰσραήλ",
@@ -96004,9 +96004,9 @@
       "glossId": "tbesg:G5312"
     },
     "ὑψώσεις": {
-      "lemma": "ὕψωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G9611"
+      "lemma": "ὑψόω",
+      "pos": "verb",
+      "glossId": "tbesg:G5312"
     },
     "ὑψώσω": {
       "lemma": "ὑψόω",
@@ -115250,42 +115250,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:proper:ιορδανη": {
-      "id": "lxx:proper:ιορδανη",
-      "lemma": "Ἰορδάνῃ",
-      "pos": "proper noun",
-      "primary": "Iordane",
-      "senses": [
-        "Iordane"
-      ],
-      "definition": "Proper name: Iordane",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
-    "lxx:proper:ιορδανην": {
-      "id": "lxx:proper:ιορδανην",
-      "lemma": "Ἰορδανην",
-      "pos": "proper noun",
-      "primary": "Iordanen",
-      "senses": [
-        "Iordanen"
-      ],
-      "definition": "Proper name: Iordanen",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
-    "lxx:proper:ιορδανου": {
-      "id": "lxx:proper:ιορδανου",
-      "lemma": "Ἱορδάνου",
-      "pos": "proper noun",
-      "primary": "Hiordanou",
-      "senses": [
-        "Hiordanou"
-      ],
-      "definition": "Proper name: Hiordanou",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
     "lxx:proper:ιουβαλ": {
       "id": "lxx:proper:ιουβαλ",
       "lemma": "Ἰουβάλ",
@@ -115379,18 +115343,6 @@
         "Iras"
       ],
       "definition": "Iras (biblical proper name in LXX)",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
-    "lxx:proper:ιροδανου": {
-      "id": "lxx:proper:ιροδανου",
-      "lemma": "Ἰροδάνου",
-      "pos": "proper noun",
-      "primary": "Irodanou",
-      "senses": [
-        "Irodanou"
-      ],
-      "definition": "Proper name: Irodanou",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -116222,18 +116174,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:proper:κατοικειτωσαν": {
-      "id": "lxx:proper:κατοικειτωσαν",
-      "lemma": "Κατοικείτωσαν",
-      "pos": "proper noun",
-      "primary": "Katoikeitosan",
-      "senses": [
-        "Katoikeitosan"
-      ],
-      "definition": "Proper name in Genesis LXX: Katoikeitosan (Erasmian: Katoikeitosan).",
-      "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
-      "strong": ""
-    },
     "lxx:proper:καφαν": {
       "id": "lxx:proper:καφαν",
       "lemma": "Καφάν",
@@ -116963,18 +116903,6 @@
         "Lebanon (mountain range)"
       ],
       "definition": "Proper name: Lebanon (mountain range)",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
-    "lxx:proper:λιβοσ": {
-      "id": "lxx:proper:λιβοσ",
-      "lemma": "Λιβός",
-      "pos": "proper noun",
-      "primary": "Libos",
-      "senses": [
-        "Libos"
-      ],
-      "definition": "Proper name: Libos",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -120050,18 +119978,6 @@
         "Petephres"
       ],
       "definition": "Proper name in Genesis LXX: Petephres (Erasmian: Petephres).",
-      "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
-      "strong": ""
-    },
-    "lxx:proper:ποτισον": {
-      "id": "lxx:proper:ποτισον",
-      "lemma": "Πότισόν",
-      "pos": "proper noun",
-      "primary": "Potison",
-      "senses": [
-        "Potison"
-      ],
-      "definition": "Proper name in Genesis LXX: Potison (Erasmian: Potison).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
       "strong": ""
     },
@@ -123751,18 +123667,6 @@
         "Putiel"
       ],
       "definition": "Putiel, father-in-law of Eleazar son of Aaron (Exod 6:25)",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
-    "lxx:proper:φυγωμεν": {
-      "id": "lxx:proper:φυγωμεν",
-      "lemma": "Φύγωμεν",
-      "pos": "proper noun",
-      "primary": "Phugomen",
-      "senses": [
-        "Phugomen"
-      ],
-      "definition": "Proper name: Phugomen",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -158204,18 +158108,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G6806"
     },
-    "tbesg:G6809": {
-      "id": "tbesg:G6809",
-      "lemma": "δήλωσις",
-      "pos": "noun",
-      "primary": "manifestation",
-      "senses": [
-        "manifestation"
-      ],
-      "definition": "<b>a pointing out, manifestation, explaining, shewing </b>, (Thucydides); δ. ποιεῖσθαι = δηλοῦν, (Thucydides) (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G6809"
-    },
     "tbesg:G6810": {
       "id": "tbesg:G6810",
       "lemma": "διάβασις",
@@ -171647,18 +171539,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9609"
     },
-    "tbesg:G9611": {
-      "id": "tbesg:G9611",
-      "lemma": "ὕψωσις",
-      "pos": "noun",
-      "primary": "act of exaltation",
-      "senses": [
-        "act of exaltation"
-      ],
-      "definition": "act of exaltation",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9611"
-    },
     "tbesg:G9612": {
       "id": "tbesg:G9612",
       "lemma": "ὕω",
@@ -172725,11 +172605,23 @@
       "pos": "verb",
       "glossId": "tbesg:G5021"
     },
+    "1Sam.6.16:6": {
+      "surface": "ἑώρων",
+      "lemma": "ὁράω",
+      "pos": "verb",
+      "glossId": "tbesg:G3708"
+    },
     "2Sam.22.17:2": {
       "surface": "ὕξ",
       "lemma": "ὕψος",
       "pos": "noun",
       "glossId": "tbesg:G5311"
+    },
+    "2Sam.22.49:11": {
+      "surface": "ὑψώσεις",
+      "lemma": "ὑψόω",
+      "pos": "verb",
+      "glossId": "tbesg:G5312"
     },
     "Deut.12.10:17": {
       "surface": "καταπαύσει",
@@ -172797,6 +172689,12 @@
       "pos": "noun",
       "glossId": "tbesg:G3799"
     },
+    "Gen.24.17:9": {
+      "surface": "Πότισόν",
+      "lemma": "ποτίζω",
+      "pos": "verb",
+      "glossId": "tbesg:G4222"
+    },
     "Gen.26.7:36": {
       "surface": "ὄψει",
       "lemma": "ὄψις",
@@ -172821,6 +172719,12 @@
       "pos": "proper noun",
       "glossId": "tbesg:G5477"
     },
+    "Gen.47.4:36": {
+      "surface": "Κατοικείτωσαν",
+      "lemma": "κατοικέω",
+      "pos": "verb",
+      "glossId": "tbesg:G2730"
+    },
     "Josh.17.18:16": {
       "surface": "ἐξολοθρεύ",
       "lemma": "ἐξολοθρεύω",
@@ -172833,6 +172737,30 @@
       "pos": "verb",
       "glossId": "tbesg:G1842"
     },
+    "Josh.18.12:9": {
+      "surface": "Ἱορδάνου",
+      "lemma": "Ἰορδάνης",
+      "pos": "proper noun",
+      "glossId": "tbesg:G2446"
+    },
+    "Josh.4.1:8": {
+      "surface": "Ἰορδανην",
+      "lemma": "Ἰορδάνης",
+      "pos": "proper noun",
+      "glossId": "tbesg:G2446"
+    },
+    "Josh.4.5:11": {
+      "surface": "Ἰροδάνου",
+      "lemma": "Ἰορδάνης",
+      "pos": "proper noun",
+      "glossId": "tbesg:G2446"
+    },
+    "Josh.4.7:2": {
+      "surface": "δηλώσεις",
+      "lemma": "δηλόω",
+      "pos": "verb",
+      "glossId": "tbesg:G1213"
+    },
     "Josh.6.2:5": {
       "surface": "ἰδον",
       "lemma": "ἰδού",
@@ -172844,6 +172772,18 @@
       "lemma": "γίνομαι",
       "pos": "verb",
       "glossId": "tbesg:G1096"
+    },
+    "Judg.20.32:16": {
+      "surface": "Φύγωμεν",
+      "lemma": "φεύγω",
+      "pos": "verb",
+      "glossId": "tbesg:G5343"
+    },
+    "Judg.8.4:5": {
+      "surface": "Ἰορδανὴν",
+      "lemma": "Ἰορδάνης",
+      "pos": "proper noun",
+      "glossId": "tbesg:G2446"
     },
     "Lev.16.27:27": {
       "surface": "ταὶ",
