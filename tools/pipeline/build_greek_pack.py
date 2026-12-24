@@ -11,8 +11,8 @@ from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.10-poc"
-PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach (LXX grcbrent + englxxup)"
+PACK_VERSION = "0.1.11-poc"
+PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Major Prophets Part 1 (Isa-Bar): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 HTML_BLOCK_TAG_RE = re.compile(r"</?(?:br|lb|date|author)\b[^>]*>", re.IGNORECASE)
@@ -64,6 +64,10 @@ BOOKS = [
     ("Song", "Song of Songs", "Wisdom Books", 24, "song.json"),
     ("Wis", "Wisdom", "Wisdom Books", 25, "wis.json"),
     ("Sir", "Sirach", "Wisdom Books", 26, "sir.json"),
+    ("Isa", "Isaiah", "Prophetic Books", 27, "isa.json"),
+    ("Jer", "Jeremiah", "Prophetic Books", 28, "jer.json"),
+    ("Lam", "Lamentations", "Prophetic Books", 29, "lam.json"),
+    ("Bar", "Baruch", "Prophetic Books", 30, "bar.json"),
 ]
 
 

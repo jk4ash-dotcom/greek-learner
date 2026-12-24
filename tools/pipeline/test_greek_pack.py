@@ -35,7 +35,7 @@ FORBIDDEN_AGENT_LEAKS = re.compile(
 CYRILLIC_RE = re.compile(r"[\u0400-\u04FF]")
 TRAILING_HYPHEN_RE = re.compile(r"\w-\s*$")
 README_GLOSSES_RE = re.compile(r"([0-9,]+)\s+glosses")
-NON_VERB_EIN_LEMMAS = frozenset({"ἵν", "εἰς", "τρεῖς"})
+NON_VERB_EIN_LEMMAS = frozenset({"ἵν", "εἰς", "τρεῖς", "ἱερεύς"})
 VERB_ENDING_PROPER_GUARD_SUFFIXES = (
     "ειτωσαν",
     "ατωσαν",
@@ -208,6 +208,68 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("δοῦλος", "noun"),
         ("ἡγέομαι", "verb"),
         ("ὕμνος", "noun"),
+        ('Αἰλαμίτης', 'noun'),
+        ('Λακωνικός', 'noun'),
+        ('Ἑλληνικός', 'adjective'),
+        ('πόλις', 'noun'),
+        ('σωτήριος', 'adjective'),
+        ('γλύμμα', 'noun'),
+        ('καταλείπω', 'verb'),
+        ('ἔρημος', 'adjective'),
+        ('λαός', 'noun'),
+        ('ἐπιζητέω', 'verb'),
+        ('διάπτωσις', 'noun'),
+        ('πολυάνδριον', 'noun'),
+        ('μέτοικος', 'noun'),
+        ('οὐαί', 'interjection'),
+        ('σπείρω', 'verb'),
+        ('αιλάμ', 'noun'),
+        ('αὐλή', 'noun'),
+        ('αὐτός', 'pronoun'),
+        ('βασίλισσα', 'noun'),
+        ('γίνομαι', 'verb'),
+        ('δύναμις', 'noun'),
+        ('λαλέω', 'verb'),
+        ('λόγος', 'noun'),
+        ('μαλακία', 'noun'),
+        ('παρά', 'preposition'),
+        ('πατάσσω', 'verb'),
+        ('περί', 'preposition'),
+        ('προφήτης', 'noun'),
+        ('προφητεύω', 'verb'),
+        ('πρός', 'preposition'),
+        ('τέταρτος', 'adjective'),
+        ('τετράπους', 'adjective'),
+        ('ἀβροχία', 'noun'),
+        ('ἀλλόφυλος', 'adjective'),
+        ('ἀνίστημι', 'verb'),
+        ('ἀρχή', 'noun'),
+        ('ἄμμος', 'noun'),
+        ('ἐκ', 'preposition'),
+        ('ἐν', 'preposition'),
+        ('ἐνιαυτός', 'noun'),
+        ('ἐντέλλομαι', 'verb'),
+        ('ἐπί', 'preposition'),
+        ('ἔθνος', 'noun'),
+        ('ἱερεύς', 'noun'),
+        ('ὅραμα', 'noun'),
+        ('ὅρασις', 'noun'),
+        ('ὅς', 'pronoun'),
+        ('ῥῆμα', 'noun'),
+        ('ταχέως', 'adverb'),
+        ('μέγας', 'adjective'),
+        ('εὐλογέω', 'verb'),
+        ('πῶς', 'particle'),
+        ('κοπιάω', 'verb'),
+        ('ἡνίκα', 'conjunction'),
+        ('ῥύομαι', 'verb'),
+        ('θέλημα', 'noun'),
+        ('οἰκουμένη', 'noun'),
+        ('θρόνος', 'noun'),
+        ('βωμός', 'noun'),
+        ('ἀκούω', 'verb'),
+        ('ὅτε', 'conjunction'),
+        ('γράφω', 'verb'),
     }
 )
 EXPECTED_BOOKS = [
@@ -237,6 +299,10 @@ EXPECTED_BOOKS = [
     ("Song", "song.json", 8, 117, 2013),
     ("Wis", "wis.json", 19, 436, 6926),
     ("Sir", "sir.json", 51, 1358, 18624),
+    ("Isa", "isa.json", 66, 1289, 27064),
+    ("Jer", "jer.json", 52, 1296, 28840),
+    ("Lam", "lam.json", 5, 153, 2497),
+    ("Bar", "bar.json", 6, 213, 3895),
 ]
 
 
@@ -279,10 +345,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.10-poc")
-        self.assertEqual(catalog["totals"]["books"], 26)
-        self.assertEqual(catalog["totals"]["verses"], 19855)
-        self.assertEqual(catalog["totals"]["tokens"], 397644)
+        self.assertEqual(catalog["version"], "0.1.11-poc")
+        self.assertEqual(catalog["totals"]["books"], 30)
+        self.assertEqual(catalog["totals"]["verses"], 22806)
+        self.assertEqual(catalog["totals"]["tokens"], 459940)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -307,6 +373,11 @@ class GreekPackPipelineTest(unittest.TestCase):
             if osis == "Sir":
                 self.assertIn("ΠΟΛΛΩΝ", pack["verses"][0]["greek"])
                 self.assertIn("ΠΑΣΑ σοφία", pack["verses"][0]["greek"])
+            if osis == "Bar":
+                self.assertEqual(exp_ch, 6)
+                bar6_1 = [v for v in pack["verses"] if v["id"] == "Bar.6.1"]
+                self.assertEqual(len(bar6_1), 1, "Baruch must include ch. 6 (Letter of Jeremiah) per Catholic canon")
+                self.assertIn("ἐπιστολῆς", bar6_1[0]["greek"])
             if osis == "Ps":
                 self.assertEqual(exp_ch, 150)
                 self.assertEqual(max(int(r["chapter"]) for r in grc_src), 150)
@@ -350,7 +421,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 397644)
+        self.assertEqual(total_tokens, 459940)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -372,9 +443,18 @@ class GreekPackPipelineTest(unittest.TestCase):
             key = (g["lemma"], g["pos"])
             self.assertNotIn(key, by_lemma_pos, f"Duplicate (lemma, pos) {key}: {by_lemma_pos.get(key)} and {gid}")
             by_lemma_pos[key] = gid
-            if g["lemma"] not in {"μήν"}:
-                self.assertNotIn(g["lemma"], by_lemma, f"Duplicate lemma {g['lemma']!r}: {gid}")
+            if g["lemma"] in by_lemma:
+                self.assertEqual(
+                    {gid, by_lemma[g["lemma"]]["id"]},
+                    {"tbesg:G3376", "tbesg:G3375"},
+                    f"Duplicate lemma {g['lemma']!r}: {by_lemma[g['lemma']]['id']} and {gid}",
+                )
+                self.assertNotEqual(g["pos"], by_lemma[g["lemma"]]["pos"], f"Duplicate lemma {g['lemma']!r} with same POS")
             by_lemma[g["lemma"]] = g
+        self.assertEqual(
+            {gid: g["pos"] for gid, g in glosses.items() if g["lemma"] == "μήν"},
+            {"tbesg:G3376": "noun", "tbesg:G3375": "particle"},
+        )
 
         expected_substrs = {
             "στερέωμα": "firmament",
@@ -870,6 +950,52 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('Wis', 'Wis.2.2', 22, 'κινήσει', 'κίνησις', 'noun', 'motion'),
             ('Wis', 'Wis.4.7', 6, 'ἀναπαύσει', 'ἀνάπαυσις', 'noun', 'rest'),
             ('Wis', 'Wis.8.17', 5, 'φροντίσας', 'φροντίζω', 'verb', 'be careful'),
+            ('Exo', 'Exo.7.15', 13, 'συναντῶν', 'συναντάω', 'verb', 'meet'),
+            ('Isa', 'Isa.3.17', 1, 'ταπεινώσει', 'ταπεινόω', 'verb', 'humble'),
+            ('Isa', 'Isa.11.13', 12, 'ζηλώσει', 'ζηλόω', 'verb', 'be eager'),
+            ('Isa', 'Isa.11.13', 17, 'θλίψει', 'θλίβω', 'verb', 'press'),
+            ('Isa', 'Isa.11.15', 1, 'ἐρημώσει', 'ἐρημόω', 'verb', 'lay waste'),
+            ('Isa', 'Isa.22.22', 25, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'open'),
+            ('Isa', 'Isa.24.1', 6, 'ἐρημώσει', 'ἐρημόω', 'verb', 'lay waste'),
+            ('Isa', 'Isa.25.11', 13, 'ταπεινώσει', 'ταπεινόω', 'verb', 'humble'),
+            ('Isa', 'Isa.25.12', 7, 'ταπεινώσει', 'ταπεινόω', 'verb', 'humble'),
+            ('Isa', 'Isa.41.12', 0, 'Ζητήσεις', 'ζητέω', 'verb', 'seek'),
+            ('Isa', 'Isa.58.7', 25, 'ὑπερόψει', 'ὑπεροράω', 'verb', 'to neglect'),
+            ('Jer', 'Jer.5.9', 12, 'ἐκδικήσει', 'ἐκδικέω', 'verb', 'avenge'),
+            ('Jer', 'Jer.5.29', 13, 'ἐκδικήσει', 'ἐκδικέω', 'verb', 'avenge'),
+            ('Jer', 'Jer.9.8', 12, 'ἐκδικήσει', 'ἐκδικέω', 'verb', 'avenge'),
+            ('Jer', 'Jer.10.23', 13, 'κατορθώσει', 'κατορθόω', 'verb', 'to set upright'),
+            ('Jer', 'Jer.34.4', 1, 'συντάξεις', 'συντάσσω', 'verb', 'to direct'),
+            ('Jer', 'Jer.51.35', 2, 'ζητήσεις', 'ζητέω', 'verb', 'seek'),
+            ('Isa', 'Isa.53.4', 21, 'κακώσει', 'κάκωσις', 'noun', 'oppression'),
+            ('Jer', 'Jer.4.12', 1, 'πληρώσεως', 'πλήρωσις', 'noun', 'a filling'),
+            ('Jer', 'Jer.5.24', 22, 'πληρώσεως', 'πλήρωσις', 'noun', 'a filling'),
+            ('Jer', 'Jer.8.5', 12, 'προαιρέσει', 'προαίρεσις', 'noun', 'a resolve'),
+            ('Jer', 'Jer.11.14', 14, 'δεήσει', 'δέησις', 'noun', 'petition'),
+            ('Jer', 'Jer.11.14', 29, 'κακώσεως', 'κάκωσις', 'noun', 'oppression'),
+            ('Jer', 'Jer.28.2', 19, 'κακώσεως', 'κάκωσις', 'noun', 'oppression'),
+            ('Jer', 'Jer.32.28', 19, 'πιόντες', 'πίνω', 'verb', 'drink'),
+            ('Isa', 'Isa.22.3', 7, 'ἁλόντες', 'ἁλίσκομαι', 'verb', 'captured'),
+            ('Isa', 'Isa.40.11', 15, 'ἐχούσας', 'ἔχω', 'verb', 'have'),
+            ('Jer', 'Jer.28.39', 8, 'μεθύσω', 'μεθύσκω', 'verb', 'to get drunk'),
+            ('Jer', 'Jer.38.14', 2, 'μεθύσω', 'μεθύσκω', 'verb', 'to get drunk'),
+            ('Isa', 'Isa.66.23', 2, 'μὴν', 'μήν', 'noun', 'month'),
+            ('Isa', 'Isa.66.23', 4, 'μηνὸς', 'μήν', 'noun', 'month'),
+            ('Bar', 'Bar.1.2', 8, 'μηνὸς', 'μήν', 'noun', 'month'),
+            ('Bar', 'Bar.2.29', 7, 'μὴν', 'μήν', 'particle', 'certainly'),
+            ('Isa', 'Isa.28.8', 0, 'Ἀρὰ', 'ἀρά', 'noun', 'curse'),
+            ('Isa', 'Isa.32.2', 17, 'Σειὼν', 'Σιών', 'proper noun', 'sion'),
+            ('Isa', 'Isa.36.2', 7, 'Λάχης', 'Λαχίς', 'proper noun', 'lachis'),
+            ('Isa', 'Isa.39.2', 4, 'Ἐξεκίας', 'Ἑζεκίας', 'proper noun', 'hezekiah'),
+            ('Isa', 'Isa.45.15', 11, 'σωρήρ', 'σωτήρ', 'noun', 'savior'),
+            ('Jer', 'Jer.2.18', 11, 'Γηῶν', 'Γηών', 'proper noun', 'gihon'),
+            ('Jer', 'Jer.26.19', 8, 'Μέμφις', 'Μέμφις', 'proper noun', 'memphis'),
+            ('Lam', 'Lam.1.1', 0, 'ΑΛΕΦ', 'ἄλεφ', 'noun', 'aleph'),
+            ('Lam', 'Lam.1.5', 0, 'Η', 'ἥ', 'noun', 'he'),
+            ('Lam', 'Lam.1.14', 0, 'ΝΟΥΝ', 'νοῦν', 'noun', 'nun'),
+            ('Bar', 'Bar.6.70', 0, 'Ὥσοερ', 'ὥσπερ', 'conjunction', 'just as'),
+            ('Bar', 'Bar.6.55', 15, 'ἱερεῖν', 'ἱερεύς', 'noun', 'priest'),
+            ('Bar', 'Bar.6.73', 1, 'οὖ', 'οὖν', 'conjunction', 'therefore'),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]

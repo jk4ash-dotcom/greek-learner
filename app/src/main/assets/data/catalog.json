@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.10-poc",
-  "scope": "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach (LXX grcbrent + englxxup)",
+  "version": "0.1.11-poc",
+  "scope": "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Major Prophets Part 1 (Isa-Bar): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) (LXX grcbrent + englxxup)",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -263,15 +263,55 @@
       "verses": 1358,
       "asset": "books/Sir.json",
       "assetGz": "books/Sir.json.gz"
+    },
+    {
+      "osis": "Isa",
+      "title": "Isaiah",
+      "division": "Prophetic Books",
+      "order": 27,
+      "chapters": 66,
+      "verses": 1289,
+      "asset": "books/Isa.json",
+      "assetGz": "books/Isa.json.gz"
+    },
+    {
+      "osis": "Jer",
+      "title": "Jeremiah",
+      "division": "Prophetic Books",
+      "order": 28,
+      "chapters": 52,
+      "verses": 1296,
+      "asset": "books/Jer.json",
+      "assetGz": "books/Jer.json.gz"
+    },
+    {
+      "osis": "Lam",
+      "title": "Lamentations",
+      "division": "Prophetic Books",
+      "order": 29,
+      "chapters": 5,
+      "verses": 153,
+      "asset": "books/Lam.json",
+      "assetGz": "books/Lam.json.gz"
+    },
+    {
+      "osis": "Bar",
+      "title": "Baruch",
+      "division": "Prophetic Books",
+      "order": 30,
+      "chapters": 6,
+      "verses": 213,
+      "asset": "books/Bar.json",
+      "assetGz": "books/Bar.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 26,
-    "verses": 19855,
-    "tokens": 397644,
-    "glosses": 11240,
+    "books": 30,
+    "verses": 22806,
+    "tokens": 459940,
+    "glosses": 11860,
     "glossStubs": 0
   }
 }
