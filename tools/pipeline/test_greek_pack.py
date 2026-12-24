@@ -104,7 +104,14 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("μάν", "noun"),
         ("μετά", "preposition"),
         ("μνῆμα", "noun"),
+        ("Συριακός", "adjective"),
+        ("Ἀράβισσα", "noun"),
+        ("ἑωσφόρος", "noun"),
+        ("ἕσπερος", "noun"),
+        ("νέος", "adjective"),
         ("νότος", "noun"),
+        ("ποιμαίνω", "verb"),
+        ("χριστός", "adjective"),
         ("οἶδα", "verb"),
         ("οὐ", "particle"),
         ("οὗτος", "pronoun"),
@@ -207,6 +214,8 @@ EXPECTED_BOOKS = [
     ("Tob", "tob.json", 14, 245, 5470),
     ("Jdt", "jdt.json", 16, 339, 9158),
     ("Esth", "esth.json", 10, 164, 5807),
+    ("Job", "job.json", 42, 1068, 13538),
+    ("Ps", "ps.json", 150, 2527, 34654),
 ]
 
 
@@ -249,10 +258,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.8-poc")
-        self.assertEqual(catalog["totals"]["books"], 19)
-        self.assertEqual(catalog["totals"]["verses"], 13252)
-        self.assertEqual(catalog["totals"]["tokens"], 306260)
+        self.assertEqual(catalog["version"], "0.1.9-poc")
+        self.assertEqual(catalog["totals"]["books"], 21)
+        self.assertEqual(catalog["totals"]["verses"], 16847)
+        self.assertEqual(catalog["totals"]["tokens"], 354452)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -271,6 +280,11 @@ class GreekPackPipelineTest(unittest.TestCase):
             self.assertEqual(len(pack["verses"]), exp_vs)
             self.assertEqual(len(pack["chapters"]), exp_ch)
             self.assertEqual([c["chapter"] for c in pack["chapters"]], list(range(1, exp_ch + 1)))
+            if osis == "Ps":
+                self.assertEqual(exp_ch, 150)
+                self.assertEqual(max(int(r["chapter"]) for r in grc_src), 150)
+                self.assertEqual(max(int(r["chapter"]) for r in en_src), 150)
+                self.assertFalse(any(v["id"].startswith("Ps.151.") for v in pack["verses"]), "Psalm 151 must be excluded")
 
             grc_src = sorted(grc_src, key=lambda r: (int(r["chapter"]), int(r["verse"])))
             en_src = sorted(en_src, key=lambda r: (int(r["chapter"]), int(r["verse"])))
@@ -309,7 +323,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 306260)
+        self.assertEqual(total_tokens, 354452)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -597,6 +611,81 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Jdt", "Jdt.16.6", 1, "Παντοκράτωρ", "παντοκράτωρ", "noun", "almighty"),
             ("Esth", "Esth.4.17", 93, "Ἀμάν", "Ἀμάν", "proper noun", "haman"),
             ("Esth", "Esth.9.26", 15, "Φρουραί", "φρουραί", "noun", "purim"),
+            ('Job', 'Job.1.20', 3, 'ἔῤῥξε', 'ῥήγνυμι', 'verb', 'to throw violently'),
+            ('Job', 'Job.19.17', 7, 'καλακευων', 'κολακεύω', 'verb', 'flatter'),
+            ('Job', 'Job.31.26', 5, 'ἐπιθαύσκοντα', 'ἐπιφαύσκω', 'verb', 'shine upon'),
+            ('Job', 'Job.34.14', 6, 'σνεῦμα', 'πνεῦμα', 'noun', 'spirit; breath, wind'),
+            ('Job', 'Job.34.25', 9, 'ταπεινωθήσοται', 'ταπεινόω', 'verb', 'to humble'),
+            ('Job', 'Job.39.4', 6, 'γενγήματι', 'γέννημα', 'noun', 'offspring'),
+            ('Job', 'Job.40.25', 7, 'φορβαίεαν', 'φορβειά', 'noun', 'halter'),
+            ('Job', 'Job.41.11', 9, 'ἑς', 'ὡς', 'adverb', 'as, when'),
+            ('Job', 'Job.42.14', 5, 'Ἡμέραν', 'Ἡμέρα', 'proper noun', 'jemimah (hemera / day)'),
+            ('Job', 'Job.42.16', 17, 'Σἴδεν', 'ὁράω', 'verb', 'to see, look upon'),
+            ('Job', 'Job.42.7', 16, 'Ἐλὺιφὰς', 'Ἐλιφάς', 'proper noun', 'eliphaz'),
+            ('Job', 'Job.42.7', 18, 'Θαιμανὺίτῃ', 'Θαιμανίτης', 'proper noun', 'temanite'),
+            ('Job', 'Job.6.18', 2, 'κατελείφηθν', 'καταλείπω', 'verb', 'to leave behind'),
+            ('Job', 'Job.6.30', 5, 'μουἄδικον', 'ἄδικος', 'adjective', 'unjust'),
+            ('Ps', 'Ps.100.3', 12, 'μοικαρδία', 'καρδία', 'noun', 'heart'),
+            ('Ps', 'Ps.104.2', 0, 'Ασατε', 'ᾄδω', 'verb', 'to sing'),
+            ('Ps', 'Ps.118.108', 5, 'εὐλόκησον', 'εὐδοκέω', 'verb', 'to delight'),
+            ('Ps', 'Ps.118.169', 0, 'Ἐγγυσάτω', 'ἐγγίζω', 'verb', 'to come near'),
+            ('Ps', 'Ps.118.73', 3, 'ἔποίησάν', 'ποιέω', 'verb', 'to make, do, create'),
+            ('Ps', 'Ps.138.16', 4, 'ἀφθαλμοί', 'ὀφθαλμός', 'noun', 'eye'),
+            ('Ps', 'Ps.141.6', 3, 'ἐκέραξα', 'κράζω', 'verb', 'to cry'),
+            ('Ps', 'Ps.148.14', 5, 'ὕμονς', 'ὕμνος', 'noun', 'hymn'),
+            ('Ps', 'Ps.17.40', 9, 'ἐπανισταένους', 'ἐπανίστημι', 'verb', 'to rebel against'),
+            ('Ps', 'Ps.28.1', 12, 'Κρίῳ', 'κύριος', 'noun', 'lord (lxx for the divine name); lord, master'),
+            ('Ps', 'Ps.28.8', 4, 'συνσσείσει', 'συσσείω', 'verb', 'shake violently'),
+            ('Ps', 'Ps.29.6', 12, 'τοεσπέρας', 'ἑσπέρα', 'noun', 'evening'),
+            ('Ps', 'Ps.32.5', 1, 'ἐγεημοσύνην', 'ἐλεημοσύνη', 'noun', 'almsgiving, charity, mercy'),
+            ('Ps', 'Ps.33.14', 2, 'γνῶσσάν', 'γλῶσσα', 'noun', 'tongue'),
+            ('Ps', 'Ps.34.14', 10, 'σκυθρωπάξων', 'σκυθρωπάζω', 'verb', 'to look downcast'),
+            ('Ps', 'Ps.36.13', 6, 'προβλέτει', 'προβλέπω', 'verb', 'to foresee/plan'),
+            ('Ps', 'Ps.37.1', 0, 'Φαλμὸς', 'ψαλμός', 'noun', 'psalm'),
+            ('Ps', 'Ps.49.9', 12, 'χιυάρους', 'χίμαρος', 'noun', 'male goat; he-goat'),
+            ('Ps', 'Ps.58.9', 1, 'δὺ', 'σύ', 'pronoun', 'you'),
+            ('Ps', 'Ps.58.9', 6, 'τάντα', 'πᾶς', 'adjective', 'all'),
+            ('Ps', 'Ps.60.9', 1, 'ψαγῶ', 'ψάλλω', 'verb', 'to sing praise'),
+            ('Ps', 'Ps.73.1', 4, 'ἀπόσω', 'ἀπωθέω', 'verb', 'to thrust away, reject, cast off'),
+            ('Ps', 'Ps.77.60', 0, 'Ισραήλ', 'Ἰσραήλ', 'proper noun', 'israel'),
+            ('Ps', 'Ps.87.10', 3, 'ἠσθένησαυ', 'ἀσθενέω', 'verb', 'be weak: weak'),
+            ('Ps', 'Ps.95.10', 11, 'σἰκουμένην', 'οἰκουμένη', 'noun', 'world'),
+            ('Job', 'Job.9.9', 2, 'Πλειάδα', 'Πλειάς', 'proper noun', 'pleiades'),
+            ('Job', 'Job.38.31', 3, 'Πλειάδος', 'Πλειάς', 'proper noun', 'pleiades'),
+            ('Job', 'Job.42.14', 9, 'Κασίαν', 'Κασία', 'proper noun', 'keziah (cassia)'),
+            ('Job', 'Job.42.14', 13, 'Ἀμαλθαίας', 'Ἀμάλθεια', 'proper noun', 'amalthea (horn of plenty)'),
+            ('Ps', 'Ps.3.3', 13, 'διάψαλμα', 'διάψαλμα', 'noun', 'selah; musical interlude'),
+            ('Ps', 'Ps.104.1', 0, 'Ἀλληλούϊα', 'ἀλληλουϊα', 'noun', 'hallelujah'),
+            ('Ps', 'Ps.15.1', 0, 'Στηλογραφία', 'στηλογραφία', 'noun', 'pillar inscription'),
+            ('Ps', 'Ps.2.2', 16, 'Χριστοῦ', 'χριστός', 'adjective', 'anointed; anointed one; messiah; christ'),
+            ("Job", 'Job.11.5', 9, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'to open'),
+            ("Job", 'Job.12.14', 9, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'to open'),
+            ("Job", 'Job.41.6', 4, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'to open'),
+            ("Job", 'Job.19.4', 0, 'Ναὶ', 'ναί', 'particle', 'yes'),
+            ('Job', 'Job.11.1', 2, 'Σωφὰρ', 'Σωφάρ', 'proper noun', 'zophar'),
+            ('Job', 'Job.2.11', 28, 'Σωφὰρ', 'Σωφάρ', 'proper noun', 'zophar'),
+            ('Job', 'Job.2.11', 29, 'Μιναίων', 'Μιναῖος', 'proper noun', 'minaean (naamathite)'),
+            ('Job', 'Job.20.1', 2, 'Σωφὰρ', 'Σωφάρ', 'proper noun', 'zophar'),
+            ('Job', 'Job.29.9', 0, 'Ἁδροὶ', 'ἁδρός', 'noun', 'stout'),
+            ('Job', 'Job.42.17', 147, 'Σωφὰρ', 'Σωφάρ', 'proper noun', 'zophar'),
+            ('Job', 'Job.42.17', 149, 'Μιναίων', 'Μιναῖος', 'proper noun', 'minaean (naamathite)'),
+            ('Job', 'Job.42.9', 10, 'Σωφὰρ', 'Σωφάρ', 'proper noun', 'zophar'),
+            ('Job', 'Job.6.19', 4, 'Σαβῶν', 'Σαβά', 'proper noun', 'sheba'),
+            ('Ps', 'Ps.137.1', 3, 'Ἀγγαίου', 'Ἀγγαίου', 'proper noun', 'haggai'),
+            ('Ps', 'Ps.137.1', 5, 'Ζαχαρίου', 'Ζαχαρίου', 'proper noun', 'zechariah'),
+            ('Ps', 'Ps.145.1', 1, 'Ἀγγαίου', 'Ἀγγαίου', 'proper noun', 'haggai'),
+            ('Ps', 'Ps.145.1', 3, 'Ζαχαρίου', 'Ζαχαρίου', 'proper noun', 'zechariah'),
+            ('Ps', 'Ps.146.1', 1, 'Ἀγγαίου', 'Ἀγγαίου', 'proper noun', 'haggai'),
+            ('Ps', 'Ps.146.1', 3, 'Ζαχαρίου', 'Ζαχαρίου', 'proper noun', 'zechariah'),
+            ('Ps', 'Ps.147.1', 1, 'Ἀγγαίου', 'Ἀγγαίου', 'proper noun', 'haggai'),
+            ('Ps', 'Ps.147.1', 3, 'Ζαχαρίου', 'Ζαχαρίου', 'proper noun', 'zechariah'),
+            ('Ps', 'Ps.148.1', 1, 'Ἀγγαίου', 'Ἀγγαίου', 'proper noun', 'haggai'),
+            ('Ps', 'Ps.148.1', 3, 'Ζαχαρίου', 'Ζαχαρίου', 'proper noun', 'zechariah'),
+            ('Ps', 'Ps.71.10', 10, 'Σαβὰ', 'Σαβά', 'proper noun', 'seba'),
+            ('Ps', 'Ps.82.10', 14, 'Κεισῶν', 'Κισών', 'proper noun', 'kishon (river/wadi in jezreel)'),
+            ('Ps', 'Ps.87.1', 13, 'Αἰμὰν', 'Αἱμάν', 'proper noun', 'heman'),
+            ('Ps', 'Ps.88.13', 8, 'Ἑρμὼν', 'Ἐρμών', 'proper noun', 'hermon'),
+            ('Ps', 'Ps.88.1', 1, 'Αἰθὰμ', 'Αἰθάν', 'proper noun', 'ethan'),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]

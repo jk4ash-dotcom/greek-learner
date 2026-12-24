@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.8-poc",
-  "scope": "Pentateuch + Historical Books (Josh-Esth): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther (LXX grcbrent + englxxup)",
+  "version": "0.1.9-poc",
+  "scope": "Pentateuch + Historical Books (Josh-Esth) + Wisdom Books (Job-Ps): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 (LXX grcbrent + englxxup)",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -193,15 +193,35 @@
       "verses": 164,
       "asset": "books/Esth.json",
       "assetGz": "books/Esth.json.gz"
+    },
+    {
+      "osis": "Job",
+      "title": "Job",
+      "division": "Wisdom Books",
+      "order": 20,
+      "chapters": 42,
+      "verses": 1068,
+      "asset": "books/Job.json",
+      "assetGz": "books/Job.json.gz"
+    },
+    {
+      "osis": "Ps",
+      "title": "Psalms",
+      "division": "Wisdom Books",
+      "order": 21,
+      "chapters": 150,
+      "verses": 2527,
+      "asset": "books/Ps.json",
+      "assetGz": "books/Ps.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 19,
-    "verses": 13252,
-    "tokens": 306260,
-    "glosses": 9185,
+    "books": 21,
+    "verses": 16847,
+    "tokens": 354452,
+    "glosses": 9945,
     "glossStubs": 0
   }
 }

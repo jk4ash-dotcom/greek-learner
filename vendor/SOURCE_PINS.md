@@ -9,6 +9,7 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 |---|---|---|---|---|
 | eBible `grcbrent` | `https://ebible.org/Scriptures/grcbrent_usfx.zip` | 2026-12-19 | Public Domain | `275b0ab4b8069c59ae980ccc80f99fd25559d4a8a72d7ca6c2700326f335f042` |
 | eBible `englxxup` | `https://ebible.org/Scriptures/englxxup_usfx.zip` | 2026-12-07 | Public Domain | `b4d60bc35a831171cbb3717f9fbf80c01dd4737def6783005f62f9ac2af90c1d` |
+| eBible `englxxup` (USFM) | `https://ebible.org/Scriptures/englxxup_usfm.zip` | 2026-12-07 | Public Domain | `61d26a7a3034dfaa3c8c44e60fb1a33eb2c6e3bc4a8f99e9e293d4d0c02e0057` |
 | Faithlife `SBLGNT` | `https://github.com/Faithlife/SBLGNT` | `489e9591fcb25c7d13c953247376aec4e3b5f431` | CC BY 4.0 | — |
 | Clear-Bible `macula-greek` (stripped, 0 MARBLE) | `https://github.com/Clear-Bible/macula-greek` | `8423afe47b9e8f24b7772e808af45c7159a6fe7e` | CC BY 4.0 | `7f71504fdee8659bdd9f85342e4103d645864c2851b8205915bb298f0c004cc5` |
 | STEPBible `TBESG` | `STEPBible.github.io/STEPBible-Data` | Cached 2026-12-23 | CC BY 4.0 | `734a5b64a1152f67604bf09d32f15c0ba537151961752fcf168087b41b4d93ea` |
@@ -58,5 +59,9 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/jdt.json` | `60848a2ae6a28f506e852d0a079399e7234bd8d11d7b7937a8e581cdde6ce9d6` | Judith 1–16 English companion |
 | `vendor/grcbrent/esth.json` | `3e1eb25c4e1a98f7504039ec09e717bc0d5ed73295fe3eb2f811b27503e3ba5e` | Esther 1–10 Greek text (88 Brenton lettered sub-verses merged: Additions A–F) |
 | `vendor/englxxup/esth.json` | `1fbcedc8327c87abc049844ed23df70c8276aedd4e55c64b4b76fcebd071a883` | Esther 1–10 English companion (matching Additions A–F sub-verse merge) |
-| `vendor/lexicon/lexicon.json` | `0af48cbffa33739a2bf99cf094297961723487ae14a0cec5e55704280a4f3e70` | Full curated 19-book Gen–Esth lexicon (27,594 token analyses, 135 verse overrides, 9,185 shipped glosses) |
+| `vendor/grcbrent/job.json` | `7343be0ccb4eb1554d81a0ca5ffbb0d5ccc32388e6cd18ff4bec7b8bae125fa7` | Job 1–42 Greek text (1,068 integer verses; 14 Brenton lettered sub-verses merged: 2:9a–e, 19:4a, 23:15a, 36:28a–b, 42:17a–e) |
+| `vendor/englxxup/job.json` | `a90be559fbd34468d924c1921a2851e96ec1c8f30f59d3618e40977512653ba6` | Job 1–42 English companion (matching 14 sub-verse merge) |
+| `vendor/grcbrent/ps.json` | `6075a3660c6855f9b3ad451ea61753fa91af2b5ce6f9f85262dcf3f3012a88f5` | Psalms 1–150 Greek text (2,527 integer verses; 1 sub-verse `144:13a` merged onto `144:13`; LXX/Vulgate numbering; **Catholic 150-Psalm canon strictly enforced — Psalm 151 excluded**) |
+| `vendor/englxxup/ps.json` | `24cc731303233c007a9508192b9174f040e2ac462bfa489676a389169c884986` | Psalms 1–150 English companion (matching `144:13a` merge; 38 USFX-truncated `\d` Psalm superscriptions restored verbatim from pinned `englxxup_usfm.zip` `20-PSAenglxxup.usfm`; **Psalm 151 excluded**) |
+| `vendor/lexicon/lexicon.json` | `0fc8fae0715a61072898b5d368f5386b036e2a55bb6189c900b8bbe10b6e6fb2` | Full curated 21-book Gen–Ps lexicon (32,818 token analyses, 186 verse overrides, 9,945 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |

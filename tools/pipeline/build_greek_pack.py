@@ -11,8 +11,8 @@ from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.8-poc"
-PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther (LXX grcbrent + englxxup)"
+PACK_VERSION = "0.1.9-poc"
+PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth) + Wisdom Books (Job-Ps): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 HTML_BLOCK_TAG_RE = re.compile(r"</?(?:br|lb|date|author)\b[^>]*>", re.IGNORECASE)
@@ -57,6 +57,8 @@ BOOKS = [
     ("Tob", "Tobit", "Historical Books", 17, "tob.json"),
     ("Jdt", "Judith", "Historical Books", 18, "jdt.json"),
     ("Esth", "Esther", "Historical Books", 19, "esth.json"),
+    ("Job", "Job", "Wisdom Books", 20, "job.json"),
+    ("Ps", "Psalms", "Wisdom Books", 21, "ps.json"),
 ]
 
 
