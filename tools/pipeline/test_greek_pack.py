@@ -74,7 +74,7 @@ VERB_ENDING_PROPER_GUARD_SUFFIXES = (
     "ωσιν",
     "σον",
 )
-ALLOWED_PROPER_VERB_ENDING_LEMMAS = frozenset({"Ἰασόν"})
+ALLOWED_PROPER_VERB_ENDING_LEMMAS = frozenset({"Ἰασόν", "Μαρισά", "Σοσομαΐ", "Ἡμισουσεωσίν"})
 ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
     {
         ("Αἰγύπτιος", "adjective"),
@@ -150,6 +150,29 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("ὁράω", "verb"),
         ("ὅρκος", "noun"),
         ("ὅτι", "conjunction"),
+        ("βουλή", "noun"),
+        ("ἥλιος", "noun"),
+        ("κονιορτός", "noun"),
+        ("σῴζω", "verb"),
+        ("υἱός", "noun"),
+        ("ὅδε", "pronoun"),
+        ("ὅριον", "noun"),
+        ("διακοπή", "noun"),
+        ("εὐλογία", "noun"),
+        ("ἐάν", "conjunction"),
+        ("ἐκλέγομαι", "verb"),
+        ("ἰσχύς", "noun"),
+        ("ἱκανόω", "verb"),
+        ("καθίζω", "verb"),
+        ("κατόρθωσις", "noun"),
+        ("κοιλάς", "noun"),
+        ("λαμβάνω", "verb"),
+        ("μή", "particle"),
+        ("οὐχί", "particle"),
+        ("οὕτως", "adverb"),
+        ("προστίθημι", "verb"),
+        ("στενός", "adjective"),
+        ("χάρις", "noun"),
     }
 )
 EXPECTED_BOOKS = [
@@ -163,6 +186,10 @@ EXPECTED_BOOKS = [
     ("Ruth", "ruth.json", 4, 85, 2084),
     ("1Sam", "1sam.json", 31, 771, 20093),
     ("2Sam", "2sam.json", 24, 693, 17958),
+    ("1Kgs", "1kgs.json", 22, 754, 20801),
+    ("2Kgs", "2kgs.json", 25, 719, 18766),
+    ("1Chr", "1chr.json", 29, 931, 16336),
+    ("2Chr", "2chr.json", 36, 820, 21461),
 ]
 
 
@@ -205,10 +232,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.5-poc")
-        self.assertEqual(catalog["totals"]["books"], 10)
-        self.assertEqual(catalog["totals"]["verses"], 8611)
-        self.assertEqual(catalog["totals"]["tokens"], 195224)
+        self.assertEqual(catalog["version"], "0.1.7-poc")
+        self.assertEqual(catalog["totals"]["books"], 14)
+        self.assertEqual(catalog["totals"]["verses"], 11835)
+        self.assertEqual(catalog["totals"]["tokens"], 272588)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -265,7 +292,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 195224)
+        self.assertEqual(total_tokens, 272588)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -300,6 +327,11 @@ class GreekPackPipelineTest(unittest.TestCase):
             "διαθήκη": "covenant",
             "ὁλοκάρπωσις": "burnt offering",
             "ὁλοκαύτωμα": "burnt offering",
+            "ἐξομολογέω": "give thanks",
+            "ἐφημερία": "course",
+            "κήρυγμα": "proclamation",
+            "Κῦρος": "cyrus",
+            "ἀριήλ": "lion-like",
             "λέπρα": "mildew",
             "χαλκοῦς": "bronze",
             "σημεῖον": "signal-pole",

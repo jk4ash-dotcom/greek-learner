@@ -40,5 +40,13 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/grcbrent/2sam.json` | `e62684f11eff71bbb3f4b324f2e656b61cf0a72bacdfd99dac907c65bc589df5` | 2 Samuel 1–24 LXX Greek (4 Brenton sub-verses `5:16a`, `23:37a–c` merged onto base verses) |
 | `vendor/englxxup/1sam.json` | `779aaa25b62e3edc4fc449863b9de32a1d0006754b59ff0f2085526062894fde` | 1 Samuel 1–31 English companion (matching sub-verse merge) |
 | `vendor/englxxup/2sam.json` | `004896cf0ea39c3c6e6b5df49c3642f8cbac6a4fc9959d2c6b7c6d547a9c71f5` | 2 Samuel 1–24 English companion (matching sub-verse merge) |
-| `vendor/lexicon/lexicon.json` | `64d7fdb1a09e30df89f3f9eb5075b8aca548e0ab6cc6ef1aa44a83f3ab9ef07a` | Full curated 10-book Gen–2Sam lexicon (19,590 token analyses, 35 verse overrides, 6,136 glosses) |
+| `vendor/grcbrent/1kgs.json` | `25ae9a8f056d1e87118e010df67e5cb38e1977ba83ec2729f305e6f4fc133abf` | 1 Kings 1–22 Greek text (69 Brenton lettered sub-verses merged) |
+| `vendor/englxxup/1kgs.json` | `d01300e8428f6405d2b56515ea357711f2126b99e46d3c48c68f6798872ce8ad` | 1 Kings 1–22 English companion (matching sub-verse merge) |
+| `vendor/grcbrent/2kgs.json` | `975eb9a7bb4db07a9d35c38a3440ca9d324143985a873e134df7c0539685e7e4` | 2 Kings 1–25 Greek text (4 Brenton lettered sub-verses merged) |
+| `vendor/englxxup/2kgs.json` | `e0c488d5aed7d5f02ba46a301430edf88be7ba9ef74dcaa766a81b286c13403f` | 2 Kings 1–25 English companion (matching sub-verse merge) |
+| `vendor/grcbrent/1chr.json` | `9d5417e06f11760cfbd53e370129d0240bec08edb271b8f63b125e21f5ef4249` | 1 Chronicles 1–29 Greek text (0 sub-verses) |
+| `vendor/englxxup/1chr.json` | `e7a5bcfe6b805ab864e6999cce2afa65c018b47d71c9e322623971889ade9bad` | 1 Chronicles 1–29 English companion |
+| `vendor/grcbrent/2chr.json` | `903d1ad9efa0ee05408ccdd51ab8c16a290eec4c3fc60aa5ca63dcdee20adaaa` | 2 Chronicles 1–36 Greek text (12 Brenton lettered sub-verses merged: 35:19a–d, 36:2a–c, 36:4a, 36:5a–d) |
+| `vendor/englxxup/2chr.json` | `c4164f3a88c9e7ecdd883d3471b3e06d67ec98bc4df07d3d9951a93df5695262` | 2 Chronicles 1–36 English companion (matching sub-verse merge) |
+| `vendor/lexicon/lexicon.json` | `f45a6b5f907370415c02b6a45c078254aa3e71359f24a42ef1f4d4ecbe24cd50` | Full curated 14-book Gen–2Chr lexicon (24,313 token analyses, 116 verse overrides, 8,039 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |
