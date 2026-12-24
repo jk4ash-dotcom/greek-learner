@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.7-poc",
-  "scope": "Pentateuch + Historical Books (Josh-2Chr): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles (LXX grcbrent + englxxup)",
+  "version": "0.1.8-poc",
+  "scope": "Pentateuch + Historical Books (Josh-Esth): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther (LXX grcbrent + englxxup)",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -143,15 +143,65 @@
       "verses": 820,
       "asset": "books/2Chr.json",
       "assetGz": "books/2Chr.json.gz"
+    },
+    {
+      "osis": "Ezra",
+      "title": "Ezra",
+      "division": "Historical Books",
+      "order": 15,
+      "chapters": 10,
+      "verses": 280,
+      "asset": "books/Ezra.json",
+      "assetGz": "books/Ezra.json.gz"
+    },
+    {
+      "osis": "Neh",
+      "title": "Nehemiah",
+      "division": "Historical Books",
+      "order": 16,
+      "chapters": 13,
+      "verses": 389,
+      "asset": "books/Neh.json",
+      "assetGz": "books/Neh.json.gz"
+    },
+    {
+      "osis": "Tob",
+      "title": "Tobit",
+      "division": "Historical Books",
+      "order": 17,
+      "chapters": 14,
+      "verses": 245,
+      "asset": "books/Tob.json",
+      "assetGz": "books/Tob.json.gz"
+    },
+    {
+      "osis": "Jdt",
+      "title": "Judith",
+      "division": "Historical Books",
+      "order": 18,
+      "chapters": 16,
+      "verses": 339,
+      "asset": "books/Jdt.json",
+      "assetGz": "books/Jdt.json.gz"
+    },
+    {
+      "osis": "Esth",
+      "title": "Esther",
+      "division": "Historical Books",
+      "order": 19,
+      "chapters": 10,
+      "verses": 164,
+      "asset": "books/Esth.json",
+      "assetGz": "books/Esth.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 14,
-    "verses": 11835,
-    "tokens": 272588,
-    "glosses": 8034,
+    "books": 19,
+    "verses": 13252,
+    "tokens": 306260,
+    "glosses": 9184,
     "glossStubs": 0
   }
 }

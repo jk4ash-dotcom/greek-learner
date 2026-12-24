@@ -74,7 +74,7 @@ VERB_ENDING_PROPER_GUARD_SUFFIXES = (
     "ωσιν",
     "σον",
 )
-ALLOWED_PROPER_VERB_ENDING_LEMMAS = frozenset({"Ἰασόν", "Μαρισά", "Σοσομαΐ", "Ἡμισουσεωσίν"})
+ALLOWED_PROPER_VERB_ENDING_LEMMAS = frozenset({"Ἰασόν", "Μαρισά", "Σοσομαΐ", "Ἡμισουσεωσίν", "Σουσά"})
 ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
     {
         ("Αἰγύπτιος", "adjective"),
@@ -136,6 +136,17 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("ἀπέρχομαι", "verb"),
         ("ἀποστέλλω", "verb"),
         ("ἁγίασμα", "noun"),
+        ("Δαμασκηνός", "adjective"),
+        ("Ἰουδαΐζω", "verb"),
+        ("ἀπό", "preposition"),
+        ("βασιλεύς", "noun"),
+        ("δίκαιος", "adjective"),
+        ("ἐξάρχω", "verb"),
+        ("ἔρχομαι", "verb"),
+        ("εὐλογητός", "adjective"),
+        ("ὅπως", "conjunction"),
+        ("παντοκράτωρ", "noun"),
+        ("φρουραί", "noun"),
         ("ἄγγελος", "noun"),
         ("ἄχει", "noun"),
         ("ἐγγίζω", "verb"),
@@ -191,6 +202,11 @@ EXPECTED_BOOKS = [
     ("2Kgs", "2kgs.json", 25, 719, 18766),
     ("1Chr", "1chr.json", 29, 931, 16336),
     ("2Chr", "2chr.json", 36, 820, 21461),
+    ("Ezra", "ezra.json", 10, 280, 5558),
+    ("Neh", "neh.json", 13, 389, 7679),
+    ("Tob", "tob.json", 14, 245, 5470),
+    ("Jdt", "jdt.json", 16, 339, 9158),
+    ("Esth", "esth.json", 10, 164, 5807),
 ]
 
 
@@ -233,10 +249,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.7-poc")
-        self.assertEqual(catalog["totals"]["books"], 14)
-        self.assertEqual(catalog["totals"]["verses"], 11835)
-        self.assertEqual(catalog["totals"]["tokens"], 272588)
+        self.assertEqual(catalog["version"], "0.1.8-poc")
+        self.assertEqual(catalog["totals"]["books"], 19)
+        self.assertEqual(catalog["totals"]["verses"], 13252)
+        self.assertEqual(catalog["totals"]["tokens"], 306260)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -293,7 +309,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 272588)
+        self.assertEqual(total_tokens, 306260)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -562,6 +578,17 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("1Chr", "1Chr.21.17", 28, "Θθεός", "θεός", "noun", "god"),
             ("1Chr", "1Chr.21.29", 18, "Βαμὰ", "βαμά", "noun", "high place"),
             ("1Sam", "1Sam.9.19", 14, "Βαμὰ", "Βαμά", "proper noun", "bama"),
+            ("Ezra", "Ezra.1.2", 2, "Κύρος", "Κῦρος", "proper noun", "cyrus"),
+            ("Ezra", "Ezra.5.17", 12, "γάζης", "γάζα", "noun", "treasure"),
+            ("Neh", "Neh.1.1", 13, "ἤμηνν", "εἰμί", "verb", "be"),
+            ("Neh", "Neh.12.17", 9, "βαλγὰς", "Βαλγάς", "proper noun", "balgas"),
+            ("Tob", "Tob.1.2", 14, "κυδίως", "Κυδίως", "proper noun", "kudios"),
+            ("Tob", "Tob.1.14", 12, "Ῥάγοις", "Ῥάγαι", "proper noun", "rages"),
+            ("Tob", "Tob.2.10", 24, "λευκώματα", "λεύκωμα", "noun", "white film"),
+            ("Jdt", "Jdt.13.6", 13, "ἀκινάνην", "ἀκινάκης", "noun", "short sword"),
+            ("Jdt", "Jdt.16.6", 1, "Παντοκράτωρ", "παντοκράτωρ", "noun", "almighty"),
+            ("Esth", "Esth.4.17", 93, "Ἀμάν", "Ἀμάν", "proper noun", "haman"),
+            ("Esth", "Esth.9.26", 15, "Φρουραί", "φρουραί", "noun", "purim"),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]

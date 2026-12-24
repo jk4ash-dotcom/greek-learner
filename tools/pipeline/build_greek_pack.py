@@ -11,8 +11,8 @@ from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.7-poc"
-PACK_SCOPE = "Pentateuch + Historical Books (Josh-2Chr): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles (LXX grcbrent + englxxup)"
+PACK_VERSION = "0.1.8-poc"
+PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 HTML_BLOCK_TAG_RE = re.compile(r"</?(?:br|lb|date|author)\b[^>]*>", re.IGNORECASE)
@@ -20,7 +20,7 @@ HTML_TAG_RE = re.compile(r"<[^>]+>")
 WHITESPACE_RE = re.compile(r"\s+")
 SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:)])")
 SPACE_AFTER_OPEN_RE = re.compile(r"([(\[])\s+")
-SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({("Gen.46.31:27", "χαναὰν"), ("2Kgs.25.10:9", "χαλδαίων"), ("1Chr.21.1:13", "ἰσραήλ"), ("1Chr.21.2:4", "δαυὶδ")})
+SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({("Gen.46.31:27", "χαναὰν"), ("2Kgs.25.10:9", "χαλδαίων"), ("1Chr.21.1:13", "ἰσραήλ"), ("1Chr.21.2:4", "δαυὶδ"), ("Neh.12.17:9", "βαλγὰς"), ("Tob.1.2:14", "κυδίως")})
 ALLOWED_POS = frozenset(
     {
         "noun",
@@ -52,6 +52,11 @@ BOOKS = [
     ("2Kgs", "2 Kings", "Historical Books", 12, "2kgs.json"),
     ("1Chr", "1 Chronicles", "Historical Books", 13, "1chr.json"),
     ("2Chr", "2 Chronicles", "Historical Books", 14, "2chr.json"),
+    ("Ezra", "Ezra", "Historical Books", 15, "ezra.json"),
+    ("Neh", "Nehemiah", "Historical Books", 16, "neh.json"),
+    ("Tob", "Tobit", "Historical Books", 17, "tob.json"),
+    ("Jdt", "Judith", "Historical Books", 18, "jdt.json"),
+    ("Esth", "Esther", "Historical Books", 19, "esth.json"),
 ]
 
 

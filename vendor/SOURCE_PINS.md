@@ -48,5 +48,15 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/1chr.json` | `e7a5bcfe6b805ab864e6999cce2afa65c018b47d71c9e322623971889ade9bad` | 1 Chronicles 1–29 English companion |
 | `vendor/grcbrent/2chr.json` | `903d1ad9efa0ee05408ccdd51ab8c16a290eec4c3fc60aa5ca63dcdee20adaaa` | 2 Chronicles 1–36 Greek text (12 Brenton lettered sub-verses merged: 35:19a–d, 36:2a–c, 36:4a, 36:5a–d) |
 | `vendor/englxxup/2chr.json` | `c4164f3a88c9e7ecdd883d3471b3e06d67ec98bc4df07d3d9951a93df5695262` | 2 Chronicles 1–36 English companion (matching sub-verse merge) |
-| `vendor/lexicon/lexicon.json` | `c8cb30ce0cbb28522c87947aa88195e510f2dc4ece34648acec561b7cb47433a` | Full curated 14-book Gen–2Chr lexicon (24,308 token analyses, 124 verse overrides, 8,034 shipped glosses) |
+| `vendor/grcbrent/ezra.json` | `cd270f4123fb16e1dcc3e6481dc7e62c37a6263cdf5a0b45b568ae1e9aa429b9` | Ezra 1–10 Greek text (0 sub-verses) |
+| `vendor/englxxup/ezra.json` | `2a8bdb8ed9ff52a331af1c56eee6aae216253deb3cea43596763e004ea940e19` | Ezra 1–10 English companion |
+| `vendor/grcbrent/neh.json` | `48d415c67f96c160341628bb48d79b4a1d62a05a3408ca9ac1d657640d5e2940` | Nehemiah 1–13 Greek text (0 sub-verses) |
+| `vendor/englxxup/neh.json` | `11d17cfc08ef01b920df38fc1fe73f3e9b8cd48dca5640b90b05eda24ae1a138` | Nehemiah 1–13 English companion |
+| `vendor/grcbrent/tob.json` | `057007866bbed64edfa4496014191424ad3b10906a6e564ece3b9819ade72ba5` | Tobit 1–14 Greek text (0 sub-verses) |
+| `vendor/englxxup/tob.json` | `ca5c7e3a26181c87a260793bf2b02e961991534ccbdb9b7f4098e17b2f996c60` | Tobit 1–14 English companion |
+| `vendor/grcbrent/jdt.json` | `3cc54080ada53df39ba8f3350915e83784cb0c639012be117e5ee54a2a64a03e` | Judith 1–16 Greek text (0 sub-verses) |
+| `vendor/englxxup/jdt.json` | `60848a2ae6a28f506e852d0a079399e7234bd8d11d7b7937a8e581cdde6ce9d6` | Judith 1–16 English companion |
+| `vendor/grcbrent/esth.json` | `3e1eb25c4e1a98f7504039ec09e717bc0d5ed73295fe3eb2f811b27503e3ba5e` | Esther 1–10 Greek text (88 Brenton lettered sub-verses merged: Additions A–F) |
+| `vendor/englxxup/esth.json` | `1fbcedc8327c87abc049844ed23df70c8276aedd4e55c64b4b76fcebd071a883` | Esther 1–10 English companion (matching Additions A–F sub-verse merge) |
+| `vendor/lexicon/lexicon.json` | `50a8885350ed53552a5c29a2b3bb892522e01fbfece4125ba9691b0782eb1114` | Full curated 19-book Gen–Esth lexicon (27,600 token analyses, 127 verse overrides, 9,184 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |

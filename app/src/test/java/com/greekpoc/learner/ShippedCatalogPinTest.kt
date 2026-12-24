@@ -29,8 +29,8 @@ class ShippedCatalogPinTest {
     @Test
     fun buildConfigMatchesScaffoldPin() {
         assertEquals("com.greekpoc.learner", BuildConfig.APPLICATION_ID)
-        assertEquals(8, BuildConfig.VERSION_CODE)
-        assertEquals("0.1.7-poc", BuildConfig.VERSION_NAME)
+        assertEquals(9, BuildConfig.VERSION_CODE)
+        assertEquals("0.1.8-poc", BuildConfig.VERSION_NAME)
     }
 
     @Test
@@ -53,6 +53,11 @@ class ShippedCatalogPinTest {
         assertEquals("2 Kings", BookTitles.title("2Kgs"))
         assertEquals("1 Chronicles", BookTitles.title("1Chr"))
         assertEquals("2 Chronicles", BookTitles.title("2Chr"))
+        assertEquals("Ezra", BookTitles.title("Ezra"))
+        assertEquals("Nehemiah", BookTitles.title("Neh"))
+        assertEquals("Tobit", BookTitles.title("Tob"))
+        assertEquals("Judith", BookTitles.title("Jdt"))
+        assertEquals("Esther", BookTitles.title("Esth"))
         assertEquals("Sirach", BookTitles.title("Sir"))
         assertEquals("2 Maccabees", BookTitles.title("2Macc"))
         assertEquals("Matthew", BookTitles.title("Matt"))
@@ -62,10 +67,10 @@ class ShippedCatalogPinTest {
     @Test
     fun shippedCatalogAndPentateuchBooksHaveZeroStubs() = runBlocking {
         val repo = openShippedRepo()
-        assertEquals("0.1.7-poc", repo.metaVersion)
-        assertEquals(14, repo.catalog.totals.books)
-        assertEquals(11835, repo.catalog.totals.verses)
-        assertEquals(272588, repo.catalog.totals.tokens)
+        assertEquals("0.1.8-poc", repo.metaVersion)
+        assertEquals(19, repo.catalog.totals.books)
+        assertEquals(13252, repo.catalog.totals.verses)
+        assertEquals(306260, repo.catalog.totals.tokens)
         assertEquals(0, repo.catalog.totals.glossStubs)
 
         val expected = listOf(
@@ -82,7 +87,12 @@ class ShippedCatalogPinTest {
             Triple("1Kgs", 22, 754),
             Triple("2Kgs", 25, 719),
             Triple("1Chr", 29, 931),
-            Triple("2Chr", 36, 820)
+            Triple("2Chr", 36, 820),
+            Triple("Ezra", 10, 280),
+            Triple("Neh", 13, 389),
+            Triple("Tob", 14, 245),
+            Triple("Jdt", 16, 339),
+            Triple("Esth", 10, 164)
         )
         val glosses = repo.ensureGlosses()
         assertEquals(repo.catalog.totals.glosses, glosses.size)
@@ -103,6 +113,6 @@ class ShippedCatalogPinTest {
                 }
             }
         }
-        assertEquals(272588, tokens)
+        assertEquals(306260, tokens)
     }
 }
