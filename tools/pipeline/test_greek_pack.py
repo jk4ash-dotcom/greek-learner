@@ -372,7 +372,8 @@ class GreekPackPipelineTest(unittest.TestCase):
             key = (g["lemma"], g["pos"])
             self.assertNotIn(key, by_lemma_pos, f"Duplicate (lemma, pos) {key}: {by_lemma_pos.get(key)} and {gid}")
             by_lemma_pos[key] = gid
-            self.assertNotIn(g["lemma"], by_lemma, f"Duplicate lemma {g['lemma']!r}: {gid}")
+            if g["lemma"] not in {"μήν"}:
+                self.assertNotIn(g["lemma"], by_lemma, f"Duplicate lemma {g['lemma']!r}: {gid}")
             by_lemma[g["lemma"]] = g
 
         expected_substrs = {
@@ -818,6 +819,57 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('Wis', 'Wis.2.23', 14, 'ἀτόν', 'αὐτός', 'pronoun', 'he'),
             ('Wis', 'Wis.5.10', 2, 'δειρχομενη', 'διέρχομαι', 'verb', 'to pass through'),
             ('Wis', 'Wis.5.23', 10, 'ἐρημώσει', 'ἐρημόω', 'verb', 'to lay waste'),
+            ('Eccl', 'Eccl.2.22', 11, 'προαιρέσει', 'προαίρεσις', 'noun', 'resolve'),
+            ('Eccl', 'Eccl.4.6', 3, 'ἀναπαύσεως', 'ἀνάπαυσις', 'noun', 'rest'),
+            ('Eccl', 'Eccl.9.17', 3, 'ἀναπαύσει', 'ἀνάπαυσις', 'noun', 'rest'),
+            ('Prov', 'Prov.12.13', 18, 'συναντῶν', 'συναντάω', 'verb', 'to meet'),
+            ('Prov', 'Prov.12.13', 21, 'ἐκθλίψει', 'ἐκθλίβω', 'verb', 'to squeeze out'),
+            ('Prov', 'Prov.13.12', 9, 'ἄγοντος', 'ἄγω', 'verb', 'to bring'),
+            ('Prov', 'Prov.23.31', 15, 'ὑπέρου', 'ὕπερον', 'noun', 'pestle'),
+            ('Prov', 'Prov.24.58', 2, 'πιόντες', 'πίνω', 'verb', 'to drink'),
+            ('Prov', 'Prov.27.16', 0, 'Βορέας', 'Βορρᾶς', 'noun', 'north'),
+            ('Prov', 'Prov.7.15', 6, 'ποθοῦσα', 'ποθέω', 'verb', 'feel absence'),
+            ('Sir', 'Sir.1.12', 2, 'τέρψει', 'τέρπω', 'verb', 'delight'),
+            ('Sir', 'Sir.13.12', 10, 'κακώσεως', 'κάκωσις', 'noun', 'oppression'),
+            ('Sir', 'Sir.15.5', 11, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'to open'),
+            ('Sir', 'Sir.16.26', 10, 'ποιήσεως', 'ποίησις', 'noun', 'making'),
+            ('Sir', 'Sir.17.27', 11, 'ἀνθομολόγησιν', 'ἀνθομολόγησις', 'noun', 'confession'),
+            ('Sir', 'Sir.20.15', 6, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'to open'),
+            ('Sir', 'Sir.20.21', 8, 'ἀναπαύσει', 'ἀνάπαυσις', 'noun', 'rest'),
+            ('Sir', 'Sir.21.28', 8, 'παροικήσει', 'παροίκησις', 'noun', 'sojourning'),
+            ('Sir', 'Sir.22.3', 3, 'γεννήσει', 'γέννησις', 'noun', 'birth'),
+            ('Sir', 'Sir.24.2', 5, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'to open'),
+            ('Sir', 'Sir.24.31', 6, 'μεθύσω', 'μεθύσκω', 'verb', 'to get drunk'),
+            ('Sir', 'Sir.26.12', 20, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'to open'),
+            ('Sir', 'Sir.26.13', 2, 'τέρψει', 'τέρπω', 'verb', 'delight'),
+            ('Sir', 'Sir.29.12', 12, 'κακώσεως', 'κάκωσις', 'noun', 'oppression'),
+            ('Sir', 'Sir.29.24', 10, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'to open'),
+            ('Sir', 'Sir.34.2', 7, 'ἐκνήψει', 'ἐκνήφω', 'verb', 'to wake up'),
+            ('Sir', 'Sir.34.3', 8, 'ἀναπαύσει', 'ἀνάπαυσις', 'noun', 'rest'),
+            ('Sir', 'Sir.34.31', 24, 'ἀπαιτήσει', 'ἀπαίτησις', 'noun', 'exaction'),
+            ('Sir', 'Sir.34.4', 8, 'ἀναπαύσει', 'ἀνάπαυσις', 'noun', 'rest'),
+            ('Sir', 'Sir.34.4', 9, 'ἐπιδεὴς', 'ἐπιδεής', 'adjective', 'needy'),
+            ('Sir', 'Sir.38.23', 1, 'ἀναπαύσει', 'ἀνάπαυσις', 'noun', 'rest'),
+            ('Sir', 'Sir.39.15', 8, 'αἰνέσει', 'αἴνεσις', 'noun', 'praise'),
+            ('Sir', 'Sir.39.15', 20, 'ἐξομολογήσει', 'ἐξομολόγησις', 'noun', 'acknowledgment'),
+            ('Sir', 'Sir.39.5', 15, 'ἀνοίξει', 'ἀνοίγω', 'verb', 'to open'),
+            ('Sir', 'Sir.40.28', 2, 'ἐπαιτήσεως', 'ἐπαίτησις', 'noun', 'begging'),
+            ('Sir', 'Sir.40.5', 17, 'ἀναπαύσεως', 'ἀνάπαυσις', 'noun', 'rest'),
+            ('Sir', 'Sir.40.6', 4, 'ἀναπαύσει', 'ἀνάπαυσις', 'noun', 'rest'),
+            ('Sir', 'Sir.41.21', 12, 'κατανοήσεως', 'κατανόησις', 'noun', 'consideration'),
+            ('Sir', 'Sir.43.12', 3, 'κυκλώσει', 'κύκλωσις', 'noun', 'encircling'),
+            ('Sir', 'Sir.43.8', 0, 'Μὴν', 'μήν', 'noun', 'month'),
+            ('Sir', 'Sir.45.11', 9, 'δέσει', 'δέσις', 'noun', 'binding'),
+            ('Sir', 'Sir.48.11', 7, 'ἀγαπήσει', 'ἀγάπησις', 'noun', 'affection'),
+            ('Sir', 'Sir.48.13', 7, 'κοιμήσει', 'κοίμησις', 'noun', 'sleep'),
+            ('Sir', 'Sir.50.21', 3, 'προσκυνήσει', 'προσκύνησις', 'noun', 'worship'),
+            ('Sir', 'Sir.51.11', 8, 'ἐξομολογήσει', 'ἐξομολόγησις', 'noun', 'acknowledgment'),
+            ('Sir', 'Sir.51.19', 8, 'ποιήσει', 'ποίησις', 'noun', 'making'),
+            ('Sir', 'Sir.51.29', 12, 'αἰνέσει', 'αἴνεσις', 'noun', 'praise'),
+            ('Wis', 'Wis.16.2', 3, 'εὐεργετήσας', 'εὐεργετέω', 'verb', 'to do good'),
+            ('Wis', 'Wis.2.2', 22, 'κινήσει', 'κίνησις', 'noun', 'motion'),
+            ('Wis', 'Wis.4.7', 6, 'ἀναπαύσει', 'ἀνάπαυσις', 'noun', 'rest'),
+            ('Wis', 'Wis.8.17', 5, 'φροντίσας', 'φροντίζω', 'verb', 'be careful'),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]

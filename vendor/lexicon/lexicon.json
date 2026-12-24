@@ -2629,9 +2629,9 @@
       "glossId": "lxx:curated:βοοζυγιον"
     },
     "Βορέας": {
-      "lemma": "βορά",
+      "lemma": "Βορρᾶς",
       "pos": "noun",
-      "glossId": "tbesg:G6684"
+      "glossId": "tbesg:G1005"
     },
     "Βορέης": {
       "lemma": "Βορρᾶς",
@@ -41394,9 +41394,9 @@
       "glossId": "tbesg:G2109"
     },
     "εὐεργετήσας": {
-      "lemma": "εὐεργέτης",
-      "pos": "noun",
-      "glossId": "tbesg:G2110"
+      "lemma": "εὐεργετέω",
+      "pos": "verb",
+      "glossId": "tbesg:G2109"
     },
     "εὐεργετηθήσονται": {
       "lemma": "εὐεργετέω",
@@ -49529,9 +49529,9 @@
       "glossId": "tbesg:G2559"
     },
     "κακώσεως": {
-      "lemma": "κακόω",
-      "pos": "verb",
-      "glossId": "tbesg:G2559"
+      "lemma": "κάκωσις",
+      "pos": "noun",
+      "glossId": "tbesg:G2561"
     },
     "κακώσεώς": {
       "lemma": "κάκωσις",
@@ -53219,9 +53219,9 @@
       "glossId": "tbesg:G2657"
     },
     "κατανοήσεως": {
-      "lemma": "κατανοέω",
-      "pos": "verb",
-      "glossId": "tbesg:G2657"
+      "lemma": "κατανόησις",
+      "pos": "noun",
+      "glossId": "lxx:curated:κατανοησισ"
     },
     "κατανοήσω": {
       "lemma": "κατανοέω",
@@ -67539,9 +67539,9 @@
       "glossId": "tbesg:G3183"
     },
     "μεθύσω": {
-      "lemma": "μέθυσος",
-      "pos": "noun",
-      "glossId": "tbesg:G3183"
+      "lemma": "μεθύσκω",
+      "pos": "verb",
+      "glossId": "tbesg:G3182"
     },
     "μεθύων": {
       "lemma": "μεθύω",
@@ -83524,9 +83524,9 @@
       "glossId": "tbesg:G4095"
     },
     "πιόντες": {
-      "lemma": "πίων",
-      "pos": "noun",
-      "glossId": "tbesg:G8798"
+      "lemma": "πίνω",
+      "pos": "verb",
+      "glossId": "tbesg:G4095"
     },
     "πιότης": {
       "lemma": "πιότης",
@@ -85239,9 +85239,9 @@
       "glossId": "tbesg:G8829"
     },
     "ποθοῦσα": {
-      "lemma": "πόθεν",
-      "pos": "adverb",
-      "glossId": "tbesg:G4159"
+      "lemma": "ποθέω",
+      "pos": "verb",
+      "glossId": "tbesg:G8829"
     },
     "ποθοῦσιν": {
       "lemma": "ποθέω",
@@ -85359,9 +85359,9 @@
       "glossId": "tbesg:G4160"
     },
     "ποιήσεως": {
-      "lemma": "ποιέω",
-      "pos": "verb",
-      "glossId": "tbesg:G4160"
+      "lemma": "ποίησις",
+      "pos": "noun",
+      "glossId": "tbesg:G4162"
     },
     "ποιήσεῖς": {
       "lemma": "ποιέω",
@@ -99739,9 +99739,9 @@
       "glossId": "tbesg:G4876"
     },
     "συναντῶν": {
-      "lemma": "συνίημι",
+      "lemma": "συναντάω",
       "pos": "verb",
-      "glossId": "tbesg:G4920"
+      "glossId": "tbesg:G4876"
     },
     "συναντῶσιν": {
       "lemma": "συναντάω",
@@ -103359,9 +103359,9 @@
       "glossId": "lxx:koine:τερπω"
     },
     "τέρψει": {
-      "lemma": "τέρψις",
-      "pos": "noun",
-      "glossId": "tbesg:G9426"
+      "lemma": "τέρπω",
+      "pos": "verb",
+      "glossId": "lxx:koine:τερπω"
     },
     "τέρψεις": {
       "lemma": "τέρπω",
@@ -110104,9 +110104,9 @@
       "glossId": "tbesg:G5431"
     },
     "φροντίσας": {
-      "lemma": "φροντίς",
-      "pos": "noun",
-      "glossId": "tbesg:G9665"
+      "lemma": "φροντίζω",
+      "pos": "verb",
+      "glossId": "tbesg:G5431"
     },
     "φροντίσιν": {
       "lemma": "φροντίς",
@@ -120469,9 +120469,9 @@
       "glossId": "tbesg:G0372"
     },
     "ἀναπαύσεως": {
-      "lemma": "ἀναπαύω",
-      "pos": "verb",
-      "glossId": "tbesg:G0373"
+      "lemma": "ἀνάπαυσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0372"
     },
     "ἀναπαύσηται": {
       "lemma": "ἀναπαύω",
@@ -121895,13 +121895,13 @@
     },
     "ἀνθομολογήσει": {
       "lemma": "ἀνθομολόγησις",
-      "pos": "verb",
+      "pos": "noun",
       "glossId": "tbesg:G6343"
     },
     "ἀνθομολογησόμεθά": {
-      "lemma": "ἀνθομολόγησις",
+      "lemma": "ἀνθομολογέομαι",
       "pos": "verb",
-      "glossId": "tbesg:G6343"
+      "glossId": "tbesg:G0437"
     },
     "ἀνθομολογούμενος": {
       "lemma": "ἀνθομολογέομαι",
@@ -121910,7 +121910,7 @@
     },
     "ἀνθομολόγησιν": {
       "lemma": "ἀνθομολόγησις",
-      "pos": "verb",
+      "pos": "noun",
       "glossId": "tbesg:G6343"
     },
     "ἀνθοῦσα": {
@@ -122079,9 +122079,9 @@
       "glossId": "tbesg:G0455"
     },
     "ἀνοίξει": {
-      "lemma": "ἄνοιξις",
-      "pos": "noun",
-      "glossId": "tbesg:G0457"
+      "lemma": "ἀνοίγω",
+      "pos": "verb",
+      "glossId": "tbesg:G0455"
     },
     "ἀνοίξεις": {
       "lemma": "ἀνοίγω",
@@ -132884,9 +132884,9 @@
       "glossId": "tbesg:G0071"
     },
     "ἄγοντος": {
-      "lemma": "ἀγών",
-      "pos": "noun",
-      "glossId": "tbesg:G0073"
+      "lemma": "ἄγω",
+      "pos": "verb",
+      "glossId": "tbesg:G0071"
     },
     "ἄγουσι": {
       "lemma": "ἄγω",
@@ -144179,9 +144179,9 @@
       "glossId": "lxx:koine:εκθλιβη"
     },
     "ἐκθλίψει": {
-      "lemma": "ἔκθλιψις",
-      "pos": "noun",
-      "glossId": "lxx:curated:εκθλιψισ"
+      "lemma": "ἐκθλίβω",
+      "pos": "verb",
+      "glossId": "tbesg:G7095"
     },
     "ἐκθλιβόντων": {
       "lemma": "ἐκθλίβω",
@@ -145144,9 +145144,9 @@
       "glossId": "tbesg:G1592"
     },
     "ἐκνήψει": {
-      "lemma": "ἔκνηψις",
-      "pos": "noun",
-      "glossId": "tbesg:G7123"
+      "lemma": "ἐκνήφω",
+      "pos": "verb",
+      "glossId": "tbesg:G1594"
     },
     "ἐκοίμησε": {
       "lemma": "κοιμάω",
@@ -157299,9 +157299,9 @@
       "glossId": "tbesg:G1870"
     },
     "ἐπαιτήσεως": {
-      "lemma": "ἐπαιτέω",
-      "pos": "verb",
-      "glossId": "tbesg:G1871"
+      "lemma": "ἐπαίτησις",
+      "pos": "noun",
+      "glossId": "lxx:curated:επαιτησισ"
     },
     "ἐπαιτεῖν": {
       "lemma": "ἐπαιτέω",
@@ -159269,9 +159269,9 @@
       "glossId": "tbesg:G7402"
     },
     "ἐπιδεὴς": {
-      "lemma": "ἐπιδέω",
-      "pos": "verb",
-      "glossId": "tbesg:G7402"
+      "lemma": "ἐπιδεής",
+      "pos": "adjective",
+      "glossId": "lxx:curated:επιδεησ"
     },
     "ἐπιδιδοὺς": {
       "lemma": "ἐπιδίδωμι",
@@ -189745,7 +189745,7 @@
     },
     "ὑπέρου": {
       "lemma": "ὕπερον",
-      "pos": "verb",
+      "pos": "noun",
       "glossId": "tbesg:G9555"
     },
     "ὑπέστη": {
@@ -201269,6 +201269,20 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:curated:δεσισ": {
+      "id": "lxx:curated:δεσισ",
+      "lemma": "δέσις",
+      "pos": "noun",
+      "primary": "binding, setting",
+      "senses": [
+        "binding",
+        "fastening",
+        "setting"
+      ],
+      "definition": "a binding, fastening, setting of jewels in gold (Sir 45:11)",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
     "lxx:curated:δημοτησ": {
       "id": "lxx:curated:δημοτησ",
       "lemma": "δημότης",
@@ -202340,20 +202354,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:curated:εκθλιψισ": {
-      "id": "lxx:curated:εκθλιψισ",
-      "lemma": "ἔκθλιψις",
-      "pos": "noun",
-      "primary": "squeezing out, oppression",
-      "senses": [
-        "squeezing out",
-        "oppression",
-        "distress"
-      ],
-      "definition": "squeezing out, crushing, oppression",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
     "lxx:curated:εκκαθαιρω": {
       "id": "lxx:curated:εκκαθαιρω",
       "lemma": "ἐκκαθαίρω",
@@ -203383,6 +203383,20 @@
         "to be of good cheer"
       ],
       "definition": "to be of good cheer, take courage",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
+    "lxx:curated:επιδεησ": {
+      "id": "lxx:curated:επιδεησ",
+      "lemma": "ἐπιδεής",
+      "pos": "adjective",
+      "primary": "needy, in want",
+      "senses": [
+        "needy",
+        "in want",
+        "lacking"
+      ],
+      "definition": "in want of, needy, lacking, poor (Sir 34:4)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -205429,6 +205443,20 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:curated:κατανοησισ": {
+      "id": "lxx:curated:κατανοησισ",
+      "lemma": "κατανόησις",
+      "pos": "noun",
+      "primary": "consideration, contemplation",
+      "senses": [
+        "consideration",
+        "contemplation",
+        "careful observation"
+      ],
+      "definition": "careful observation, consideration, contemplation (Sir 41:21)",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
     "lxx:curated:καταξιοσ": {
       "id": "lxx:curated:καταξιοσ",
       "lemma": "κατάξιος",
@@ -206109,6 +206137,20 @@
         "din"
       ],
       "definition": "loud noise, crash, thunderous din",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
+    "lxx:curated:κυκλωσισ": {
+      "id": "lxx:curated:κυκλωσισ",
+      "lemma": "κύκλωσις",
+      "pos": "noun",
+      "primary": "encircling, circuit",
+      "senses": [
+        "encircling",
+        "circuit",
+        "compass"
+      ],
+      "definition": "a going round, encircling, circuit, compass (Sir 43:12)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -206887,6 +206929,19 @@
       "definition": "from no place, from nowhere",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
+    },
+    "lxx:curated:μην_noun": {
+      "id": "lxx:curated:μην_noun",
+      "lemma": "μήν",
+      "pos": "noun",
+      "primary": "month",
+      "senses": [
+        "month",
+        "lunar month"
+      ],
+      "definition": "a month, lunar month (Sir 43:8; Strong's G3376)",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": "G3376"
     },
     "lxx:curated:μηνιαμα": {
       "id": "lxx:curated:μηνιαμα",
@@ -209161,6 +209216,20 @@
         "carefully"
       ],
       "definition": "attentively, with careful heed",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
+    "lxx:curated:προσκυνησισ": {
+      "id": "lxx:curated:προσκυνησισ",
+      "lemma": "προσκύνησις",
+      "pos": "noun",
+      "primary": "worship, prostration",
+      "senses": [
+        "worship",
+        "prostration",
+        "reverence"
+      ],
+      "definition": "prostration in reverence, worship, homage (Sir 50:21)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -261823,18 +261892,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G0456"
     },
-    "tbesg:G0457": {
-      "id": "tbesg:G0457",
-      "lemma": "ἄνοιξις",
-      "pos": "noun",
-      "primary": "opening",
-      "senses": [
-        "opening"
-      ],
-      "definition": "ἄνοιξις , -εως, ἡ (ἀνοίγω), an opening (in M Gr. , springtime): ἐν ἀ., as often as I open, Eph.6:19. † (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G0457"
-    },
     "tbesg:G0458": {
       "id": "tbesg:G0458",
       "lemma": "ἀνομία",
@@ -291602,9 +291659,11 @@
       "id": "tbesg:G4162",
       "lemma": "ποίησις",
       "pos": "noun",
-      "primary": "he did",
+      "primary": "making, doing",
       "senses": [
-        "he did"
+        "making",
+        "doing",
+        "performance"
       ],
       "definition": "ποίησις , -εως, ἡ (ποιέω) [in LXX chiefly for מַעֲשֶׂה and cognate forms ;] __1. a making (Hdt., Thuc., al.). __2. a doing ( Sir.19:18 51:19): Jas.1:25 .† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -304111,7 +304170,7 @@
     "tbesg:G6343": {
       "id": "tbesg:G6343",
       "lemma": "ἀνθομολόγησις",
-      "pos": "verb",
+      "pos": "noun",
       "primary": "confession",
       "senses": [
         "confession"
@@ -310589,18 +310648,6 @@
       "definition": "to extract marrow",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G7122"
-    },
-    "tbesg:G7123": {
-      "id": "tbesg:G7123",
-      "lemma": "ἔκνηψις",
-      "pos": "noun",
-      "primary": "soberness",
-      "senses": [
-        "soberness"
-      ],
-      "definition": "soberness",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G7123"
     },
     "tbesg:G7125": {
       "id": "tbesg:G7125",
@@ -331272,7 +331319,7 @@
     "tbesg:G9555": {
       "id": "tbesg:G9555",
       "lemma": "ὕπερον",
-      "pos": "verb",
+      "pos": "noun",
       "primary": "a pestle",
       "senses": [
         "a pestle"
@@ -334162,6 +334209,12 @@
       "pos": "conjunction",
       "glossId": "tbesg:G3754"
     },
+    "Eccl.2.22:11": {
+      "surface": "προαιρέσει",
+      "lemma": "προαίρεσις",
+      "pos": "noun",
+      "glossId": "tbesg:G8886"
+    },
     "Eccl.2.4:1": {
       "surface": "ποίημἀ",
       "lemma": "ποίημα",
@@ -334173,6 +334226,12 @@
       "lemma": "συναντάω",
       "pos": "verb",
       "glossId": "tbesg:G4876"
+    },
+    "Eccl.9.17:3": {
+      "surface": "ἀναπαύσει",
+      "lemma": "ἀνάπαυσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0372"
     },
     "Esth.8.17:28": {
       "surface": "Ἰουδάϊζον",
@@ -334924,6 +334983,24 @@
       "pos": "verb",
       "glossId": "tbesg:G5013"
     },
+    "Sir.20.21:8": {
+      "surface": "ἀναπαύσει",
+      "lemma": "ἀνάπαυσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0372"
+    },
+    "Sir.21.28:8": {
+      "surface": "παροικήσει",
+      "lemma": "παροίκησις",
+      "pos": "noun",
+      "glossId": "tbesg:G8656"
+    },
+    "Sir.22.3:3": {
+      "surface": "γεννήσει",
+      "lemma": "γέννησις",
+      "pos": "noun",
+      "glossId": "tbesg:G1083"
+    },
     "Sir.22.5:9": {
       "surface": "ἀμιμασθήσεται",
       "lemma": "ἀτιμάζω",
@@ -335008,11 +335085,47 @@
       "pos": "noun",
       "glossId": "tbesg:G7499"
     },
+    "Sir.34.31:24": {
+      "surface": "ἀπαιτήσει",
+      "lemma": "ἀπαίτησις",
+      "pos": "noun",
+      "glossId": "tbesg:G6389"
+    },
+    "Sir.34.3:8": {
+      "surface": "ἀναπαύσει",
+      "lemma": "ἀνάπαυσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0372"
+    },
+    "Sir.34.4:8": {
+      "surface": "ἀναπαύσει",
+      "lemma": "ἀνάπαυσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0372"
+    },
     "Sir.38.21:12": {
       "surface": "κακώσεις",
       "lemma": "κακόω",
       "pos": "verb",
       "glossId": "tbesg:G2559"
+    },
+    "Sir.38.23:1": {
+      "surface": "ἀναπαύσει",
+      "lemma": "ἀνάπαυσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0372"
+    },
+    "Sir.39.15:20": {
+      "surface": "ἐξομολογήσει",
+      "lemma": "ἐξομολόγησις",
+      "pos": "noun",
+      "glossId": "tbesg:G7347"
+    },
+    "Sir.39.15:8": {
+      "surface": "αἰνέσει",
+      "lemma": "αἴνεσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0133"
     },
     "Sir.39.18:10": {
       "surface": "ἐλαττώσει",
@@ -335026,11 +335139,47 @@
       "pos": "adjective",
       "glossId": "abbottsmith:αμφοτεροι"
     },
+    "Sir.40.6:4": {
+      "surface": "ἀναπαύσει",
+      "lemma": "ἀνάπαυσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0372"
+    },
+    "Sir.43.12:3": {
+      "surface": "κυκλώσει",
+      "lemma": "κύκλωσις",
+      "pos": "noun",
+      "glossId": "lxx:curated:κυκλωσισ"
+    },
+    "Sir.43.8:0": {
+      "surface": "Μὴν",
+      "lemma": "μήν",
+      "pos": "noun",
+      "glossId": "lxx:curated:μην_noun"
+    },
+    "Sir.45.11:9": {
+      "surface": "δέσει",
+      "lemma": "δέσις",
+      "pos": "noun",
+      "glossId": "lxx:curated:δεσισ"
+    },
     "Sir.45.1:12": {
       "surface": "ἐγαπημένον",
       "lemma": "ἀγαπάω",
       "pos": "verb",
       "glossId": "tbesg:G0025"
+    },
+    "Sir.48.11:7": {
+      "surface": "ἀγαπήσει",
+      "lemma": "ἀγάπησις",
+      "pos": "noun",
+      "glossId": "tbesg:G6113"
+    },
+    "Sir.48.13:7": {
+      "surface": "κοιμήσει",
+      "lemma": "κοίμησις",
+      "pos": "noun",
+      "glossId": "tbesg:G2838"
     },
     "Sir.48.5:4": {
       "surface": "θυνάτου",
@@ -335050,11 +335199,35 @@
       "pos": "verb",
       "glossId": "tbesg:G2664"
     },
+    "Sir.50.21:3": {
+      "surface": "προσκυνήσει",
+      "lemma": "προσκύνησις",
+      "pos": "noun",
+      "glossId": "lxx:curated:προσκυνησισ"
+    },
+    "Sir.51.11:8": {
+      "surface": "ἐξομολογήσει",
+      "lemma": "ἐξομολόγησις",
+      "pos": "noun",
+      "glossId": "tbesg:G7347"
+    },
     "Sir.51.12:0": {
       "surface": "Ἔσωσας",
       "lemma": "σῴζω",
       "pos": "verb",
       "glossId": "tbesg:G4982"
+    },
+    "Sir.51.19:8": {
+      "surface": "ποιήσει",
+      "lemma": "ποίησις",
+      "pos": "noun",
+      "glossId": "tbesg:G4162"
+    },
+    "Sir.51.29:12": {
+      "surface": "αἰνέσει",
+      "lemma": "αἴνεσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0133"
     },
     "Song.1.13:6": {
       "surface": "ἀυαμέσου",
@@ -335193,6 +335366,18 @@
       "lemma": "αὐτός",
       "pos": "pronoun",
       "glossId": "tbesg:G0846"
+    },
+    "Wis.2.2:22": {
+      "surface": "κινήσει",
+      "lemma": "κίνησις",
+      "pos": "noun",
+      "glossId": "tbesg:G2796"
+    },
+    "Wis.4.7:6": {
+      "surface": "ἀναπαύσει",
+      "lemma": "ἀνάπαυσις",
+      "pos": "noun",
+      "glossId": "tbesg:G0372"
     },
     "Wis.5.10:2": {
       "surface": "δειρχομενη",

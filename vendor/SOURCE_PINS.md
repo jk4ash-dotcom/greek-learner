@@ -73,5 +73,5 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/wis.json` | `c049d6c7e3ca4a12a1b9ec67773e68d5047a2f9b81241db4d54e861fbd14ef02` | Wisdom of Solomon 1–19 English companion (436 verses) |
 | `vendor/grcbrent/sir.json` | `fc6fb3ee20932b852476d299c37950370b9f317517789672750831c01c6ff59a` | Sirach 1–51 Greek text (1,358 integer verses; 10 Brenton lettered sub-verses merged: Sirach Prologue `1:1` + `1:1a–1:1g` with opening verse `1:1h` merged into `Sir.1.1`, plus `30:13a–b` merged into `Sir.30.13`) |
 | `vendor/englxxup/sir.json` | `6c938c5c39c5af79227c6667482aba4db018fef7b21e3fb5509f9c353be9aaa6` | Sirach 1–51 English companion (matching Sirach Prologue `1:1a–h` and `30:13a–b` merge; 100% Greek↔English parity) |
-| `vendor/lexicon/lexicon.json` | `221f17dda2c2e97858a861895204627cb6f0a2a38a40e074e021833be8e4fa5f` | Full curated 26-book Gen–Sir lexicon (39,280 token analyses, 277 verse overrides, 11,237 shipped glosses) |
+| `vendor/lexicon/lexicon.json` | `731606862a46ab1c3f4d4313e5d80a8ee2c5c2e38755bd2b0b0a968993169252` | Full curated 26-book Gen–Sir lexicon (39,280 token analyses, 300 verse overrides, 11,240 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |
