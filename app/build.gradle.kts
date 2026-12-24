@@ -24,8 +24,8 @@ android {
         applicationId = "com.greekpoc.learner"
         minSdk = 26
         targetSdk = 35
-        versionCode = 4
-        versionName = "0.1.3-poc"
+        versionCode = 6
+        versionName = "0.1.5-poc"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         val gitShaProvider = providers.exec {
             commandLine("git", "rev-parse", "--short=12", "HEAD")

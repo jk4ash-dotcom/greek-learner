@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.3-poc",
-  "scope": "Full Pentateuch: Genesis 1-50 + Exodus 1-40 + Leviticus 1-27 + Numbers 1-36 + Deuteronomy 1-34 (LXX grcbrent + englxxup)",
+  "version": "0.1.5-poc",
+  "scope": "Pentateuch + Historical Books (Josh-2Sam): Gen-Deut + Josh-Ruth + 1-2 Samuel (LXX grcbrent + englxxup)",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -53,15 +53,65 @@
       "verses": 958,
       "asset": "books/Deut.json",
       "assetGz": "books/Deut.json.gz"
+    },
+    {
+      "osis": "Josh",
+      "title": "Joshua",
+      "division": "Historical Books",
+      "order": 6,
+      "chapters": 24,
+      "verses": 643,
+      "asset": "books/Josh.json",
+      "assetGz": "books/Josh.json.gz"
+    },
+    {
+      "osis": "Judg",
+      "title": "Judges",
+      "division": "Historical Books",
+      "order": 7,
+      "chapters": 21,
+      "verses": 618,
+      "asset": "books/Judg.json",
+      "assetGz": "books/Judg.json.gz"
+    },
+    {
+      "osis": "Ruth",
+      "title": "Ruth",
+      "division": "Historical Books",
+      "order": 8,
+      "chapters": 4,
+      "verses": 85,
+      "asset": "books/Ruth.json",
+      "assetGz": "books/Ruth.json.gz"
+    },
+    {
+      "osis": "1Sam",
+      "title": "1 Samuel",
+      "division": "Historical Books",
+      "order": 9,
+      "chapters": 31,
+      "verses": 771,
+      "asset": "books/1Sam.json",
+      "assetGz": "books/1Sam.json.gz"
+    },
+    {
+      "osis": "2Sam",
+      "title": "2 Samuel",
+      "division": "Historical Books",
+      "order": 10,
+      "chapters": 24,
+      "verses": 693,
+      "asset": "books/2Sam.json",
+      "assetGz": "books/2Sam.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 5,
-    "verses": 5801,
-    "tokens": 124640,
-    "glosses": 4415,
+    "books": 10,
+    "verses": 8611,
+    "tokens": 195224,
+    "glosses": 6143,
     "glossStubs": 0
   }
 }

@@ -40,6 +40,11 @@ EXPECTED_BOOKS = [
     ("Lev", "lev.json", 27, 859, 19134),
     ("Num", "num.json", 36, 1288, 25052),
     ("Deut", "deut.json", 34, 958, 22842),
+    ("Josh", "josh.json", 24, 643, 14848),
+    ("Judg", "judg.json", 21, 618, 15601),
+    ("Ruth", "ruth.json", 4, 85, 2084),
+    ("1Sam", "1sam.json", 31, 771, 20093),
+    ("2Sam", "2sam.json", 24, 693, 17958),
 ]
 
 
@@ -82,10 +87,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.3-poc")
-        self.assertEqual(catalog["totals"]["books"], 5)
-        self.assertEqual(catalog["totals"]["verses"], 5801)
-        self.assertEqual(catalog["totals"]["tokens"], 124640)
+        self.assertEqual(catalog["version"], "0.1.5-poc")
+        self.assertEqual(catalog["totals"]["books"], 10)
+        self.assertEqual(catalog["totals"]["verses"], 8611)
+        self.assertEqual(catalog["totals"]["tokens"], 195224)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -142,7 +147,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 124640)
+        self.assertEqual(total_tokens, 195224)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -237,6 +242,26 @@ class GreekPackPipelineTest(unittest.TestCase):
             "κέδρος": "cedar",
             "δορκάς": "gazelle",
             "πόντος": "sea",
+            "ἀγχιστεύς": "kinsman-redeemer",
+            "ἀγχιστεία": "redemption",
+            "ἐφώδ": "ephod",
+            "Ναζίρ": "nazirite",
+            "πόκος": "fleece",
+            "αἴνιγμα": "riddle",
+            "σιαγών": "jawbone",
+            "χριστός": "anointed",
+            "χρίω": "anoint",
+            "ἀλλόφυλος": "philistine",
+            "κιβωτός": "ark",
+            "κέρας": "horn",
+            "ἐφούδ": "ephod",
+            "σφενδόνη": "sling",
+            "ὑπερασπιστής": "shield",
+            "σαβαώθ": "hosts",
+            "οἶκος": "dynasty",
+            "θρόνος": "throne",
+            "βασιλεία": "kingdom",
+            "ἐξουδενόω": "reject",
         }
         for lemma, substr in expected_substrs.items():
             self.assertIn(lemma, by_lemma, f"Missing curated lemma {lemma}")
@@ -327,6 +352,36 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Deut", "Deut.32.43", 30, "ἐκδικήσει", "ἐκδικέω", "verb", "avenge"),
             ("Deut", "Deut.32.52", 1, "ὄψει", "ὁράω", "verb", "see"),
             ("Deut", "Deut.34.7", 17, "ἐφθάρησαν", "φθείρω", "verb", "destroy"),
+            ("Josh", "Josh.6.2", 5, "ἰδον", "ἰδού", "interjection", "behold"),
+            ("Josh", "Josh.6.26", 29, "ἐπιστήσει", "ἐφίστημι", "verb", "set"),
+            ("Josh", "Josh.8.22", 9, "ἐκενήθησαν", "γίνομαι", "verb", "be"),
+            ("Josh", "Josh.10.41", 1, "Κάδης", "Κάδης", "proper noun", "kadesh"),
+            ("Josh", "Josh.17.18", 16, "ἐξολοθρεύ", "ἐξολοθρεύω", "verb", "root out"),
+            ("Josh", "Josh.17.18", 17, "σῃς", "ἐξολοθρεύω", "verb", "root out"),
+            ("Josh", "Josh.18.4", 18, "δεήσει", "δεῖ", "verb", "necessary"),
+            ("Josh", "Josh.24.20", 10, "κακώσει", "κακόω", "verb", "harm"),
+            ("Judg", "Judg.3.13", 7, "Ἀμμὼν", "Ἀμμών", "proper noun", "ammon"),
+            ("Judg", "Judg.3.15", 14, "Γηρὰ", "Γηρά", "proper noun", "gera"),
+            ("Judg", "Judg.17.2", 19, "ὠσί", "οὖς", "noun", "ear"),
+            ("Judg", "Judg.19.8", 24, "κλῖναι", "κλίνω", "verb", "bow"),
+            ("Ruth", "Ruth.2.14", 21, "ὄξει", "ὄξος", "noun", "vinegar"),
+            ("Ruth", "Ruth.3.13", 8, "ἀγχιστεύσῃ", "ἀγχιστεύω", "verb", "kinsman-redeemer"),
+            ("Ruth", "Ruth.4.11", 29, "Λίαν", "Λεία", "proper noun", "leah"),
+            ("1Sam", "1Sam.2.10", 70, "ὑψώσει", "ὑψόω", "verb", "lift up"),
+            ("1Sam", "1Sam.2.10", 72, "χριστοῦ", "χριστός", "adjective", "anointed"),
+            ("1Sam", "1Sam.2.36", 6, "σον", "σύ", "pronoun", "you"),
+            ("1Sam", "1Sam.15.23", 15, "ἐξουδενώσει", "ἐξουδενόω", "verb", "reject"),
+            ("1Sam", "1Sam.16.20", 14, "ἐι", "ἐν", "preposition", "in"),
+            ("1Sam", "1Sam.22.7", 28, "τάξει", "τάσσω", "verb", "appoint"),
+            ("2Sam", "2Sam.3.2", 12, "Ἀμνὼν", "Ἀμνών", "proper noun", "amnon"),
+            ("2Sam", "2Sam.7.16", 3, "οἶκος", "οἶκος", "noun", "dynasty"),
+            ("2Sam", "2Sam.7.16", 7, "βασιλεία", "βασιλεία", "noun", "kingdom"),
+            ("2Sam", "2Sam.7.16", 15, "θρόνος", "θρόνος", "noun", "throne"),
+            ("2Sam", "2Sam.15.32", 17, "Χουσὶ", "Χουσί", "proper noun", "hushai"),
+            ("2Sam", "2Sam.17.17", 30, "τἰς", "εἰς", "preposition", "into"),
+            ("2Sam", "2Sam.22.17", 2, "ὕξ", "ὕψος", "noun", "height"),
+            ("2Sam", "2Sam.23.33", 3, "Ἀμνὰν", "Ἀμνάν", "proper noun", "ahiam"),
+            ("2Sam", "2Sam.23.37", 3, "Ἁδροὶ", "Ἁδροΐ", "proper noun", "hiddai"),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]

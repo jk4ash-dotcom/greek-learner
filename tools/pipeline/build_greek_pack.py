@@ -10,8 +10,8 @@ from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.3-poc"
-PACK_SCOPE = "Full Pentateuch: Genesis 1-50 + Exodus 1-40 + Leviticus 1-27 + Numbers 1-36 + Deuteronomy 1-34 (LXX grcbrent + englxxup)"
+PACK_VERSION = "0.1.5-poc"
+PACK_SCOPE = "Pentateuch + Historical Books (Josh-2Sam): Gen-Deut + Josh-Ruth + 1-2 Samuel (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({"Gen.46.31:27"})
@@ -37,6 +37,11 @@ BOOKS = [
     ("Lev", "Leviticus", "Pentateuch", 3, "lev.json"),
     ("Num", "Numbers", "Pentateuch", 4, "num.json"),
     ("Deut", "Deuteronomy", "Pentateuch", 5, "deut.json"),
+    ("Josh", "Joshua", "Historical Books", 6, "josh.json"),
+    ("Judg", "Judges", "Historical Books", 7, "judg.json"),
+    ("Ruth", "Ruth", "Historical Books", 8, "ruth.json"),
+    ("1Sam", "1 Samuel", "Historical Books", 9, "1sam.json"),
+    ("2Sam", "2 Samuel", "Historical Books", 10, "2sam.json"),
 ]
 
 
