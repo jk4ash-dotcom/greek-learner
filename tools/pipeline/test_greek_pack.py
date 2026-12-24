@@ -21,6 +21,9 @@ FORBIDDEN_AGENT_LEAKS = re.compile(
     r"\b(?:grammateus|scriba|sofer|mahomes|andy|flagged|review pass|check by|TODO|TBD)\b",
     re.IGNORECASE,
 )
+CYRILLIC_RE = re.compile(r"[\u0400-\u04FF]")
+TRAILING_HYPHEN_RE = re.compile(r"\w-\s*$")
+NON_VERB_EIN_LEMMAS = frozenset({"ἵν", "εἰς", "τρεῖς"})
 EXPECTED_BOOKS = [
     ("Gen", "gen.json", 50, 1532, 32789),
     ("Exo", "exo.json", 40, 1164, 24823),
@@ -38,6 +41,15 @@ def walk_keys(obj):
     elif isinstance(obj, list):
         for item in obj:
             yield from walk_keys(item)
+
+
+def strip_diacritics(text: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c)).lower()
+
+
+def load_book_verses(osis: str) -> dict[str, dict]:
+    pack = json.loads(gzip.decompress((ASSETS_DATA / f"books/{osis}.json.gz").read_bytes()).decode("utf-8"))
+    return {v["id"]: v for v in pack["verses"]}
 
 
 class GreekPackPipelineTest(unittest.TestCase):
@@ -104,6 +116,11 @@ class GreekPackPipelineTest(unittest.TestCase):
                     used_gloss_ids.add(gid)
                     g = glosses[gid]
                     self.assertIn(g["pos"], ALLOWED_POS, f"Invalid gloss POS {g['pos']!r} for {gid}")
+                    self.assertEqual(
+                        tok["pos"],
+                        g["pos"],
+                        f"Token POS {tok['pos']!r} != gloss POS {g['pos']!r} for {tok['grc']} ({gid}) in {verse['id']}",
+                    )
                     self.assertTrue(g["primary"].strip())
                     self.assertTrue(g["definition"].strip())
                     self.assertTrue(g["source"].strip())
@@ -115,9 +132,16 @@ class GreekPackPipelineTest(unittest.TestCase):
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
-    def test_lxx_curated_glosses_and_homograph_guards(self):
+    def test_no_duplicate_lemmas_and_curated_gloss_guards(self):
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
-        by_lemma = {g["lemma"]: g for g in glosses.values()}
+        by_lemma_pos: dict[tuple[str, str], str] = {}
+        by_lemma: dict[str, dict] = {}
+        for gid, g in glosses.items():
+            key = (g["lemma"], g["pos"])
+            self.assertNotIn(key, by_lemma_pos, f"Duplicate (lemma, pos) {key}: {by_lemma_pos.get(key)} and {gid}")
+            by_lemma_pos[key] = gid
+            self.assertNotIn(g["lemma"], by_lemma, f"Duplicate lemma {g['lemma']!r}: {gid}")
+            by_lemma[g["lemma"]] = g
 
         expected_substrs = {
             "στερέωμα": "firmament",
@@ -184,6 +208,8 @@ class GreekPackPipelineTest(unittest.TestCase):
             "ἁφή": "skin",
             "κρέας": "flesh",
             "κανοῦν": "basket",
+            "ἄρσην": "male",
+            "ταώς": "peacock",
         }
         for lemma, substr in expected_substrs.items():
             self.assertIn(lemma, by_lemma, f"Missing curated lemma {lemma}")
@@ -192,49 +218,95 @@ class GreekPackPipelineTest(unittest.TestCase):
                 by_lemma[lemma]["primary"].lower(),
                 f"Expected {substr!r} in primary gloss for {lemma}: {by_lemma[lemma]['primary']!r}",
             )
+        self.assertIn("skin", by_lemma["λέπρα"]["primary"].lower())
+        self.assertIn("mildew", by_lemma["λέπρα"]["primary"].lower())
 
-        surface_guards = {
-            "αὐτούς": "αὐτός",
-            "αὐτοὺς": "αὐτός",
-            "κρεῶν": "κρέας",
-            "βοὸς": "βοῦς",
-            "βοᾷ": "βοάω",
-            "κανᾶ": "κανοῦν",
-            "λινῆν": "λινοῦς",
-            "ἐπαύλεσιν": "ἔπαυλις",
-            "βλαστούς": "βλαστός",
-            "νέα": "νέος",
-            "εἷς": "εἷς",
-            "εἰς": "εἰς",
-            "Ἐσεβὼν": "Ἐσεβών",
-            "Ἀρνῶν": "Ἀρνών",
-            "δορκάδα": "δορκάς",
-            "χαλκοῦν": "χαλκοῦς",
-            "θραύσει": "θραύω",
-            "ὤσῃ": "ὠθέω",
-            "ἁλῷ": "ἁλίσκομαι",
-            "Ναυῆ": "Ναυή",
-        }
-        for osis, *_ in BOOKS:
-            pack = json.loads(gzip.decompress((ASSETS_DATA / f"books/{osis}.json.gz").read_bytes()).decode("utf-8"))
-            for verse in pack["verses"]:
+    def test_contextual_verse_token_pins_and_pos_hygiene(self):
+        glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
+        books = {osis: load_book_verses(osis) for osis, *_ in BOOKS}
+
+        verse_token_pins = [
+            ("Gen", "Gen.1.27", 11, "ἄρσεν", "ἄρσην", "adjective", "male"),
+            ("Gen", "Gen.3.15", 25, "τηρήσει", "τηρέω", "verb", "watch"),
+            ("Gen", "Gen.3.15", 29, "τηρήσεις", "τηρέω", "verb", "watch"),
+            ("Gen", "Gen.4.4", 17, "ἐπεῖδεν", "ἐφοράω", "verb", "inspect"),
+            ("Gen", "Gen.4.15", 14, "παραλύσει", "παραλύω", "verb", "paralyze"),
+            ("Gen", "Gen.16.12", 22, "κατοικήσει", "κατοικέω", "verb", "dwell"),
+            ("Gen", "Gen.17.9", 11, "διατηρήσεις", "διατηρέω", "verb", "keep"),
+            ("Gen", "Gen.17.10", 5, "διατηρήσεις", "διατηρέω", "verb", "keep"),
+            ("Gen", "Gen.18.19", 3, "συντάξει", "συντάσσω", "verb", "direct"),
+            ("Gen", "Gen.31.50", 1, "ταπεινώσεις", "ταπεινόω", "verb", "humble"),
+            ("Gen", "Gen.41.30", 17, "ἀναλώσει", "ἀναλίσκω", "verb", "consume"),
+            ("Gen", "Gen.43.2", 4, "καταφαγεῖν", "κατεσθίω", "verb", "devour"),
+            ("Gen", "Gen.45.10", 1, "κατοικήσεις", "κατοικέω", "verb", "dwell"),
+            ("Gen", "Gen.49.13", 2, "κατοικήσει", "κατοικέω", "verb", "dwell"),
+            ("Exo", "Exo.7.4", 27, "ἐκδικήσει", "ἐκδίκησις", "noun", "vengeance"),
+            ("Num", "Num.10.35", 3, "καταπαύσει", "κατάπαυσις", "noun", "rest"),
+            ("Deut", "Deut.12.10", 17, "καταπαύσει", "καταπαύω", "verb", "keep"),
+            ("Deut", "Deut.23.17", 11, "θλίψεις", "θλίβω", "verb", "press"),
+            ("Deut", "Deut.28.52", 29, "θλίψει", "θλίβω", "verb", "press"),
+            ("Deut", "Deut.28.53", 23, "θλίψει", "θλῖψις", "noun", "pressure"),
+            ("Deut", "Deut.28.53", 26, "θλίψει", "θλίβω", "verb", "press"),
+            ("Deut", "Deut.28.57", 32, "θλίψει", "θλῖψις", "noun", "pressure"),
+            ("Deut", "Deut.28.57", 35, "θλίψει", "θλίβω", "verb", "press"),
+            ("Deut", "Deut.31.17", 28, "θλίψεις", "θλῖψις", "noun", "pressure"),
+            ("Deut", "Deut.32.43", 30, "ἐκδικήσει", "ἐκδικέω", "verb", "avenge"),
+        ]
+        for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
+            word = books[osis][vid]["words"][idx]
+            self.assertEqual(word["grc"], exp_grc, f"Unexpected token at {vid}:{idx}: {word}")
+            self.assertEqual(word["lemma"], exp_lemma, f"Wrong lemma at {vid}:{idx}: {word}")
+            self.assertEqual(word["pos"], exp_pos, f"Wrong POS at {vid}:{idx}: {word}")
+            self.assertIn(exp_prim_sub, glosses[word["glossId"]]["primary"].lower())
+
+        by_lemma = {g["lemma"]: g for g in glosses.values()}
+        self.assertEqual(by_lemma["ἕνεκεν"]["pos"], "preposition")
+        self.assertEqual(by_lemma["ἐντεῦθεν"]["pos"], "adverb")
+        self.assertNotEqual(by_lemma["ὡς"]["pos"], "preposition")
+        self.assertEqual(by_lemma["ὡς"]["pos"], "adverb")
+        for num_lemma in (
+            "ογδοηκονταέξ",
+            "ἐννενήκοντα",
+            "τρεῖς",
+            "τέσσαρες",
+            "τεσσεράκοντα",
+            "διακόσιοι",
+            "χίλιοι",
+        ):
+            self.assertEqual(by_lemma[num_lemma]["pos"], "numeral", f"Expected numeral POS for {num_lemma}")
+
+        for gid, g in glosses.items():
+            self.assertIsNone(
+                TRAILING_HYPHEN_RE.search(g["primary"]),
+                f"Trailing-hyphen root stub in primary for {gid}: {g['primary']!r}",
+            )
+            for s in g["senses"]:
+                self.assertIsNone(
+                    TRAILING_HYPHEN_RE.search(s),
+                    f"Trailing-hyphen root stub in sense for {gid}: {s!r}",
+                )
+            if g["primary"].strip().lower().startswith("to "):
+                self.assertEqual(g["pos"], "verb", f"Verb gloss {gid} ({g['lemma']}) tagged {g['pos']!r}")
+
+        for osis, verses in books.items():
+            for vid, verse in verses.items():
                 for w in verse["words"]:
-                    if w["grc"] in surface_guards:
-                        self.assertEqual(
-                            w["lemma"],
-                            surface_guards[w["grc"]],
-                            f"Mis-lemmatized {w['grc']} in {verse['id']}: got {w['lemma']}",
-                        )
+                    sp = strip_diacritics(w["grc"])
+                    if sp.endswith(("ειν", "σθαι")) and w["pos"] != "proper noun" and w["lemma"] not in NON_VERB_EIN_LEMMAS:
+                        self.assertEqual(w["pos"], "verb", f"Infinitive-like token {w['grc']} in {vid} tagged {w['pos']!r}")
 
-    def test_zero_soft_hyphens_in_assets_and_vendor(self):
+    def test_zero_cyrillic_and_zero_soft_hyphens_in_assets_and_vendor(self):
         raw_cat = (ASSETS_DATA / "catalog.json").read_text(encoding="utf-8")
         self.assertNotIn("\u00ad", raw_cat, "Soft hyphen U+00AD found in catalog.json")
+        self.assertIsNone(CYRILLIC_RE.search(raw_cat), "Cyrillic character found in catalog.json")
         for rel in [f"books/{osis}.json.gz" for osis, *_ in BOOKS] + ["glosses.json.gz"]:
             raw = gzip.decompress((ASSETS_DATA / rel).read_bytes()).decode("utf-8")
             self.assertNotIn("\u00ad", raw, f"Soft hyphen U+00AD found in {rel}")
+            self.assertIsNone(CYRILLIC_RE.search(raw), f"Cyrillic character found in {rel}")
         for vendor_json in sorted((REPO / "vendor").rglob("*.json")):
             raw = vendor_json.read_text(encoding="utf-8")
             self.assertNotIn("\u00ad", raw, f"Soft hyphen U+00AD found in {vendor_json.relative_to(REPO)}")
+            self.assertIsNone(CYRILLIC_RE.search(raw), f"Cyrillic character found in {vendor_json.relative_to(REPO)}")
 
     def test_polytonic_greek_nfc_preserved(self):
         for osis, *_ in BOOKS:

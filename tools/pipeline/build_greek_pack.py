@@ -56,12 +56,14 @@ def canonical_json_bytes(obj: object) -> bytes:
 def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
     lex_bundle = json.loads((repo_root / "vendor/lexicon/lexicon.json").read_text(encoding="utf-8"))
     token_analyses = lex_bundle["token_analyses"]
+    verse_overrides = lex_bundle.get("verse_overrides", {})
     raw_glosses = lex_bundle["glosses"]
 
     books_dir = out_data_dir / "books"
     books_dir.mkdir(parents=True, exist_ok=True)
 
     used_gloss_ids: set[str] = set()
+    used_override_keys: set[str] = set()
     catalog_books = []
     total_verses = 0
     total_tokens = 0
@@ -85,9 +87,20 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 raise ValueError(f"Missing englxxup companion for {verse_id}")
 
             words = []
-            for match in GREEK_TOKEN_RE.finditer(greek_text):
+            for token_index, match in enumerate(GREEK_TOKEN_RE.finditer(greek_text)):
                 surface = nfc(match.group(0))
-                analysis = token_analyses.get(surface)
+                override_key = f"{verse_id}:{token_index}"
+                override = verse_overrides.get(override_key)
+                if override is not None:
+                    expected_surface = override.get("surface")
+                    if expected_surface is not None and nfc(expected_surface) != surface:
+                        raise ValueError(
+                            f"Verse override surface mismatch at {override_key}: expected {expected_surface!r}, got {surface!r}"
+                        )
+                    analysis = override
+                    used_override_keys.add(override_key)
+                else:
+                    analysis = token_analyses.get(surface)
                 if analysis is None:
                     raise ValueError(f"Unresolved Greek token {surface!r} in {verse_id}")
                 gloss_id = analysis["glossId"]
@@ -96,6 +109,11 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 pos = analysis["pos"]
                 if pos not in ALLOWED_POS:
                     raise ValueError(f"Invalid POS {pos!r} for {surface!r} in {verse_id}")
+                gloss_pos = raw_glosses[gloss_id]["pos"]
+                if pos != gloss_pos:
+                    raise ValueError(
+                        f"Token POS {pos!r} != gloss POS {gloss_pos!r} for {surface!r} ({gloss_id}) in {verse_id}"
+                    )
                 used_gloss_ids.add(gloss_id)
                 words.append(
                     {
@@ -176,6 +194,10 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 "assetGz": f"books/{osis}.json.gz",
             }
         )
+
+    unused_overrides = sorted(set(verse_overrides.keys()) - used_override_keys)
+    if unused_overrides:
+        raise ValueError(f"Unused verse_overrides entries: {unused_overrides[:10]}")
 
     glosses = {}
     for gid in sorted(used_gloss_ids):

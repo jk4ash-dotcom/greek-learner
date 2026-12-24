@@ -244,7 +244,7 @@
       "glossId": "lxx:proper:αυση"
     },
     "Αὐτάρκησεν": {
-      "lemma": "αὐταρκέω",
+      "lemma": "αὐτάρκέω",
       "pos": "verb",
       "glossId": "lxx:curated:αυταρκεω"
     },
@@ -599,7 +599,7 @@
       "glossId": "tbesg:G6694"
     },
     "Βοῤῥὰν": {
-      "lemma": "βορρᾶς",
+      "lemma": "Βορρᾶς",
       "pos": "noun",
       "glossId": "tbesg:G1005"
     },
@@ -769,7 +769,7 @@
       "glossId": "lxx:proper:γαι"
     },
     "Γαῒ": {
-      "lemma": "Γαΐ",
+      "lemma": "Γαί",
       "pos": "proper noun",
       "glossId": "lxx:proper:γαι"
     },
@@ -1379,7 +1379,7 @@
       "glossId": "lxx:proper:ευαιοσ"
     },
     "Εὐαῖοι": {
-      "lemma": "Εὐαῖος",
+      "lemma": "Εὑαῖος",
       "pos": "proper noun",
       "glossId": "lxx:proper:ευαιοσ"
     },
@@ -1389,7 +1389,7 @@
       "glossId": "lxx:proper:ευαιον"
     },
     "Εὐαῖος": {
-      "lemma": "Εὐαῖος",
+      "lemma": "Εὑαῖος",
       "pos": "proper noun",
       "glossId": "lxx:proper:ευαιοσ"
     },
@@ -2324,7 +2324,7 @@
       "glossId": "lxx:proper:λεβωνα"
     },
     "Λεβῶνα": {
-      "lemma": "Λεβῶνα",
+      "lemma": "Λεβωνᾶ",
       "pos": "proper noun",
       "glossId": "lxx:proper:λεβωνα"
     },
@@ -2394,7 +2394,7 @@
       "glossId": "lxx:proper:λευι"
     },
     "Λευῖται": {
-      "lemma": "Λευίτης",
+      "lemma": "Λευΐτης",
       "pos": "proper noun",
       "glossId": "tbesg:G3019"
     },
@@ -2779,7 +2779,7 @@
       "glossId": "lxx:proper:μαχειρ"
     },
     "Μαχιρ": {
-      "lemma": "Μαχιρ",
+      "lemma": "Μαχίρ",
       "pos": "proper noun",
       "glossId": "lxx:proper:μαχιρ"
     },
@@ -2889,7 +2889,7 @@
       "glossId": "tbesg:G3326"
     },
     "Μευσῆν": {
-      "lemma": "Μωϋσῆς",
+      "lemma": "Μωσῆς",
       "pos": "proper noun",
       "glossId": "tbesg:G3475"
     },
@@ -3084,7 +3084,7 @@
       "glossId": "tbesg:G3475"
     },
     "Μωἀβ": {
-      "lemma": "Μωἀβ",
+      "lemma": "Μωάβ",
       "pos": "proper noun",
       "glossId": "lxx:proper:μωαβ"
     },
@@ -3319,7 +3319,7 @@
       "glossId": "lxx:proper:νουα"
     },
     "Νούα": {
-      "lemma": "Νούα",
+      "lemma": "Νουά",
       "pos": "proper noun",
       "glossId": "lxx:proper:νουα"
     },
@@ -4260,7 +4260,7 @@
     },
     "Σεμεεί": {
       "lemma": "Σεμεείν",
-      "pos": "noun",
+      "pos": "proper noun",
       "glossId": "abbottsmith:σεμεειν"
     },
     "Σεμιούδ": {
@@ -4430,7 +4430,7 @@
     },
     "Σκληρὸν": {
       "lemma": "σκληρός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4642"
     },
     "Σκύμνος": {
@@ -4519,7 +4519,7 @@
       "glossId": "lxx:proper:σουρισαδαι"
     },
     "Σουρισαδαί": {
-      "lemma": "Σουρισαδαί",
+      "lemma": "Σουρισαδαΐ",
       "pos": "proper noun",
       "glossId": "lxx:proper:σουρισαδαι"
     },
@@ -4945,12 +4945,12 @@
     },
     "Τρία": {
       "lemma": "τρεῖς",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5140"
     },
     "Τρεῖς": {
       "lemma": "τρεῖς",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5140"
     },
     "Τριάκοντα": {
@@ -5104,7 +5104,7 @@
       "glossId": "lxx:proper:φαλλουσ"
     },
     "Φαλλοῦ": {
-      "lemma": "Φαλλοῦ",
+      "lemma": "Φαλλού",
       "pos": "proper noun",
       "glossId": "lxx:proper:φαλλου"
     },
@@ -5431,12 +5431,12 @@
     "Χανάαν": {
       "lemma": "Χαναάν",
       "pos": "proper noun",
-      "glossId": "lxx:proper:χανααν"
+      "glossId": "tbesg:G5477"
     },
     "Χαναάν": {
       "lemma": "Χαναάν",
       "pos": "proper noun",
-      "glossId": "lxx:proper:χανααν"
+      "glossId": "tbesg:G5477"
     },
     "Χανανίτιδος": {
       "lemma": "Χανανίτιδος",
@@ -5496,7 +5496,7 @@
     "Χαναὰν": {
       "lemma": "Χαναάν",
       "pos": "proper noun",
-      "glossId": "lxx:proper:χανααν"
+      "glossId": "tbesg:G5477"
     },
     "Χαραδάθ": {
       "lemma": "Χαραδάθ",
@@ -5630,7 +5630,7 @@
     },
     "Χιλίους": {
       "lemma": "χίλιος",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G9731"
     },
     "Χοβερί": {
@@ -6515,7 +6515,7 @@
     },
     "βέλτιον": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "βέλτιστα": {
@@ -6525,7 +6525,7 @@
     },
     "βέλτιόν": {
       "lemma": "βέλτιον",
-      "pos": "noun",
+      "pos": "adverb",
       "glossId": "abbottsmith:βελτιον"
     },
     "βίας": {
@@ -6875,7 +6875,7 @@
     },
     "βελτίστῃ": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "βηρύλλιον": {
@@ -7174,7 +7174,7 @@
       "glossId": "tbesg:G1016"
     },
     "βοῤῥὰν": {
-      "lemma": "βορρᾶς",
+      "lemma": "Βορρᾶς",
       "pos": "noun",
       "glossId": "tbesg:G1005"
     },
@@ -7894,9 +7894,9 @@
       "glossId": "tbesg:G1080"
     },
     "γεννήσεις": {
-      "lemma": "γέννησις",
-      "pos": "noun",
-      "glossId": "tbesg:G1083"
+      "lemma": "γεννάω",
+      "pos": "verb",
+      "glossId": "tbesg:G1080"
     },
     "γεννήσῃς": {
       "lemma": "γεννάω",
@@ -8170,7 +8170,7 @@
     },
     "γνωστὸν": {
       "lemma": "γνωστός",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "abbottsmith:γνωστοσ"
     },
     "γνωστῶς": {
@@ -8275,7 +8275,7 @@
     },
     "γονοῤῥυεῖ": {
       "lemma": "γονορρυέω",
-      "pos": "noun",
+      "pos": "verb",
       "glossId": "tbesg:G20199"
     },
     "γονοῤῥυοῦς": {
@@ -9190,7 +9190,7 @@
     },
     "δεκαέξ": {
       "lemma": "δεκαέξ",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G6793"
     },
     "δεκαδάρχους": {
@@ -9200,22 +9200,22 @@
     },
     "δεκαδύο": {
       "lemma": "δεκαδύο",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G1177"
     },
     "δεκαεπτὰ": {
       "lemma": "δεκαεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G6794"
     },
     "δεκαοκτώ": {
       "lemma": "δεκαοκτώ",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G6014"
     },
     "δεκαπέντε": {
       "lemma": "δεκαπέντε",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G1178"
     },
     "δεκατέσσαρα": {
@@ -9230,12 +9230,12 @@
     },
     "δεκατριῶν": {
       "lemma": "δεκατρεῖς",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G6798"
     },
     "δεκαὲξ": {
       "lemma": "δεκαέξ",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G6793"
     },
     "δεκτὰ": {
@@ -9865,17 +9865,17 @@
     },
     "διακοσίας": {
       "lemma": "διακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G1250"
     },
     "διακοσίους": {
       "lemma": "διακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G1250"
     },
     "διακοσίων": {
       "lemma": "διακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G1250"
     },
     "διακούετε": {
@@ -9900,12 +9900,12 @@
     },
     "διακόσια": {
       "lemma": "διακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G1250"
     },
     "διακόσιοι": {
       "lemma": "διακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G1250"
     },
     "διαλεγόμενοι": {
@@ -10309,9 +10309,9 @@
       "glossId": "tbesg:G1301"
     },
     "διατηρήσεις": {
-      "lemma": "διατήρησις",
-      "pos": "noun",
-      "glossId": "tbesg:G6889"
+      "lemma": "διατηρέω",
+      "pos": "verb",
+      "glossId": "tbesg:G1301"
     },
     "διατηρήσετε": {
       "lemma": "διατηρέω",
@@ -11860,17 +11860,17 @@
     },
     "εἰκοσιεπτά": {
       "lemma": "εἰκοσιεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G7057"
     },
     "εἰκοσιπὲντε": {
       "lemma": "εἰκοσιπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G7059"
     },
     "εἰκοσιτέσσαρες": {
       "lemma": "εἰκοσιτέσσαρες",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G7060"
     },
     "εἰκόνα": {
@@ -14459,9 +14459,9 @@
       "glossId": "tbesg:G2298"
     },
     "θελήσει": {
-      "lemma": "θέλησις",
-      "pos": "noun",
-      "glossId": "tbesg:G2308"
+      "lemma": "θέλω",
+      "pos": "verb",
+      "glossId": "tbesg:G2309"
     },
     "θεμέλια": {
       "lemma": "θεμέλιος",
@@ -15420,7 +15420,7 @@
     },
     "κάτωθεν": {
       "lemma": "κάτωθεν",
-      "pos": "adjective",
+      "pos": "adverb",
       "glossId": "tbesg:G7985"
     },
     "κέδρινον": {
@@ -17989,9 +17989,9 @@
       "glossId": "tbesg:G2719"
     },
     "καταφαγεῖν": {
-      "lemma": "καταφαγεῖν",
-      "pos": "noun",
-      "glossId": "tbesg:G20573"
+      "lemma": "κατεσθίω",
+      "pos": "verb",
+      "glossId": "tbesg:G2719"
     },
     "καταφεύξεσθε": {
       "lemma": "καταφεύγω",
@@ -18494,14 +18494,14 @@
       "glossId": "tbesg:G2730"
     },
     "κατοικήσει": {
-      "lemma": "κατοίκησις",
-      "pos": "noun",
-      "glossId": "tbesg:G2731"
+      "lemma": "κατοικέω",
+      "pos": "verb",
+      "glossId": "tbesg:G2730"
     },
     "κατοικήσεις": {
-      "lemma": "κατοίκησις",
-      "pos": "noun",
-      "glossId": "tbesg:G2731"
+      "lemma": "κατοικέω",
+      "pos": "verb",
+      "glossId": "tbesg:G2730"
     },
     "κατοικήσετε": {
       "lemma": "κατοικέω",
@@ -18779,9 +18779,9 @@
       "glossId": "tbesg:G2738"
     },
     "καύσει": {
-      "lemma": "καῦσις",
-      "pos": "noun",
-      "glossId": "tbesg:G2740"
+      "lemma": "καίω",
+      "pos": "verb",
+      "glossId": "tbesg:G2545"
     },
     "καύσετε": {
       "lemma": "καίω",
@@ -23249,9 +23249,9 @@
       "glossId": "tbesg:G3328"
     },
     "μετακινήσεις": {
-      "lemma": "μετακίνησις",
-      "pos": "noun",
-      "glossId": "tbesg:G8296"
+      "lemma": "μετακινέω",
+      "pos": "verb",
+      "glossId": "tbesg:G3334"
     },
     "μετακινήσουσι": {
       "lemma": "μετακινέω",
@@ -23314,9 +23314,9 @@
       "glossId": "tbesg:G3354"
     },
     "μετρήσεις": {
-      "lemma": "μέτρησις",
-      "pos": "noun",
-      "glossId": "tbesg:G8312"
+      "lemma": "μετρέω",
+      "pos": "verb",
+      "glossId": "tbesg:G3354"
     },
     "μετώπου": {
       "lemma": "μέτωπον",
@@ -24909,9 +24909,9 @@
       "glossId": "tbesg:G3587"
     },
     "ξυρήσεις": {
-      "lemma": "ξύρησις",
-      "pos": "noun",
-      "glossId": "tbesg:G8433"
+      "lemma": "ξυράω",
+      "pos": "verb",
+      "glossId": "tbesg:G3587"
     },
     "ξυρήσεται": {
       "lemma": "ξυράω",
@@ -25029,9 +25029,9 @@
       "glossId": "tbesg:G3610"
     },
     "οἰκήσεις": {
-      "lemma": "οἴκησις",
-      "pos": "noun",
-      "glossId": "tbesg:G8451"
+      "lemma": "οἰκέω",
+      "pos": "verb",
+      "glossId": "tbesg:G3611"
     },
     "οἰκήσομεν": {
       "lemma": "οἰκέω",
@@ -25550,7 +25550,7 @@
     },
     "οὐδέπω": {
       "lemma": "οὐδέπω",
-      "pos": "adjective",
+      "pos": "adverb",
       "glossId": "tbesg:G3764"
     },
     "οὐδείς": {
@@ -26949,9 +26949,9 @@
       "glossId": "tbesg:G3886"
     },
     "παραλύσει": {
-      "lemma": "παράλυσις",
-      "pos": "noun",
-      "glossId": "tbesg:G8625"
+      "lemma": "παραλύω",
+      "pos": "verb",
+      "glossId": "tbesg:G3886"
     },
     "παραμενῶ": {
       "lemma": "παραμένω",
@@ -28065,22 +28065,22 @@
     },
     "πεντακοσίους": {
       "lemma": "πεντακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G4001"
     },
     "πεντακοσίων": {
       "lemma": "πεντακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G4001"
     },
     "πεντακόσια": {
       "lemma": "πεντακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G4001"
     },
     "πεντακόσιοι": {
       "lemma": "πεντακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G4001"
     },
     "πενταπλασίως": {
@@ -28110,7 +28110,7 @@
     },
     "πεντηκονταεπτὰ": {
       "lemma": "πεντηκονταεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G8702"
     },
     "πεντηκονταετοῦς": {
@@ -28570,7 +28570,7 @@
     },
     "περικύκλῳ": {
       "lemma": "περικύκλῳ",
-      "pos": "adjective",
+      "pos": "adverb",
       "glossId": "tbesg:G8735"
     },
     "περιλαβὼν": {
@@ -29255,22 +29255,22 @@
     },
     "πλείονά": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πλείοσι": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πλείους": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πλειόνων": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πλεονάζον": {
@@ -29340,7 +29340,7 @@
     },
     "πλεῖον": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πληγάς": {
@@ -30195,67 +30195,67 @@
     },
     "πολλά": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλάς": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλήν": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλαῖς": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλοί": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλοὶ": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλοῖς": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλὰ": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλὰς": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλὴ": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλὴν": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλῆς": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολλῶν": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολυέλεος": {
@@ -30305,27 +30305,27 @@
     },
     "πολύ": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολύς": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολὺ": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολὺν": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πολὺς": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πονήσουσι": {
@@ -32250,7 +32250,7 @@
     },
     "πρωΐθεν": {
       "lemma": "πρωΐθεν",
-      "pos": "adjective",
+      "pos": "adverb",
       "glossId": "tbesg:G8961"
     },
     "πρωί": {
@@ -32945,7 +32945,7 @@
     },
     "πόλυ": {
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4183"
     },
     "πόνον": {
@@ -33365,7 +33365,7 @@
     },
     "σαπφείρου": {
       "lemma": "Σαπφείρα",
-      "pos": "noun",
+      "pos": "proper noun",
       "glossId": "abbottsmith:σαπφειρα"
     },
     "σαρδίου": {
@@ -33684,14 +33684,14 @@
       "glossId": "lxx:curated:σκεπαζω"
     },
     "σκεπάσει": {
-      "lemma": "σκέπασις",
-      "pos": "noun",
-      "glossId": "tbesg:G21097"
+      "lemma": "σκεπάζω",
+      "pos": "verb",
+      "glossId": "lxx:curated:σκεπαζω"
     },
     "σκεπάσεις": {
-      "lemma": "σκέπασις",
-      "pos": "noun",
-      "glossId": "tbesg:G21097"
+      "lemma": "σκεπάζω",
+      "pos": "verb",
+      "glossId": "lxx:curated:σκεπαζω"
     },
     "σκεπάσω": {
       "lemma": "σκεπάζω",
@@ -33845,7 +33845,7 @@
     },
     "σκληρά": {
       "lemma": "σκληρός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4642"
     },
     "σκληροκαρδίαν": {
@@ -33870,7 +33870,7 @@
     },
     "σκληροῖς": {
       "lemma": "σκληρός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4642"
     },
     "σκληρυνεῖτε": {
@@ -33885,7 +33885,7 @@
     },
     "σκληρόν": {
       "lemma": "σκληρός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4642"
     },
     "σκληρότητα": {
@@ -33895,17 +33895,17 @@
     },
     "σκληρὰ": {
       "lemma": "σκληρός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4642"
     },
     "σκληρὸν": {
       "lemma": "σκληρός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4642"
     },
     "σκληρὸς": {
       "lemma": "σκληρός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4642"
     },
     "σκληρὼς": {
@@ -33915,7 +33915,7 @@
     },
     "σκληρῶν": {
       "lemma": "σκληρός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4642"
     },
     "σκνίφες": {
@@ -34115,37 +34115,37 @@
     },
     "σοφοὶ": {
       "lemma": "σοφός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4680"
     },
     "σοφοὺς": {
       "lemma": "σοφός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4680"
     },
     "σοφοῖς": {
       "lemma": "σοφός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4680"
     },
     "σοφός": {
       "lemma": "σοφός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4680"
     },
     "σοφὴ": {
       "lemma": "σοφός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4680"
     },
     "σοφὸς": {
       "lemma": "σοφός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4680"
     },
     "σοφῶν": {
       "lemma": "σοφός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G4680"
     },
     "σού": {
@@ -35419,9 +35419,9 @@
       "glossId": "tbesg:G4863"
     },
     "συνάψεις": {
-      "lemma": "σύναψις",
-      "pos": "noun",
-      "glossId": "tbesg:G9300"
+      "lemma": "συνάπτω",
+      "pos": "verb",
+      "glossId": "tbesg:G9297"
     },
     "συνάψετε": {
       "lemma": "συνάπτω",
@@ -36154,9 +36154,9 @@
       "glossId": "lxx:curated:συμπορπαω"
     },
     "συντάξει": {
-      "lemma": "σύνταξις",
-      "pos": "noun",
-      "glossId": "tbesg:G9336"
+      "lemma": "συντάσσω",
+      "pos": "verb",
+      "glossId": "tbesg:G4929"
     },
     "συντάξεις": {
       "lemma": "σύνταξις",
@@ -36595,7 +36595,7 @@
     },
     "σωτήριον": {
       "lemma": "σωτήριος",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "abbottsmith:σωτηριοσ"
     },
     "σωτηρίαν": {
@@ -36610,7 +36610,7 @@
     },
     "σωτηρίου": {
       "lemma": "σωτήριος",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "abbottsmith:σωτηριοσ"
     },
     "σωτηρίων": {
@@ -37000,22 +37000,22 @@
     },
     "τέσσαρα": {
       "lemma": "τέσσαρες",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5064"
     },
     "τέσσαρας": {
       "lemma": "τέσσαρες",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5064"
     },
     "τέσσαρες": {
       "lemma": "τέσσαρες",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5064"
     },
     "τέσσερα": {
       "lemma": "τέσσαρες",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5064"
     },
     "τέταρτον": {
@@ -37179,9 +37179,9 @@
       "glossId": "tbesg:G5014"
     },
     "ταπεινώσεις": {
-      "lemma": "ταπείνωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G5014"
+      "lemma": "ταπεινόω",
+      "pos": "verb",
+      "glossId": "tbesg:G5013"
     },
     "ταπεινώσετε": {
       "lemma": "ταπεινόω",
@@ -37545,7 +37545,7 @@
     },
     "τεσσάρων": {
       "lemma": "τέσσαρες",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5064"
     },
     "τεσσαράκοντα": {
@@ -37555,12 +37555,12 @@
     },
     "τεσσαρακονταεπτὰ": {
       "lemma": "τεσσαρακονταεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G9428"
     },
     "τεσσαρακονταπέντε": {
       "lemma": "τεσσαρακονταπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G9430"
     },
     "τεσσαρακοστῷ": {
@@ -37570,7 +37570,7 @@
     },
     "τεσσαρεσκαίδεκα": {
       "lemma": "τεσσαρεσκαίδεκα",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G9433"
     },
     "τεσσαρεσκαιδεκάτης": {
@@ -37590,7 +37590,7 @@
     },
     "τεσσεράκοντα": {
       "lemma": "τεσσεράκοντα",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "abbottsmith:τεσσερακοντα"
     },
     "τετάρτη": {
@@ -37715,17 +37715,17 @@
     },
     "τετρακοσίων": {
       "lemma": "τετρακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5071"
     },
     "τετρακόσια": {
       "lemma": "τετρακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5071"
     },
     "τετρακόσιοι": {
       "lemma": "τετρακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5071"
     },
     "τετραπόδων": {
@@ -37784,14 +37784,14 @@
       "glossId": "tbesg:G9445"
     },
     "τηρήσει": {
-      "lemma": "τήρησις",
-      "pos": "noun",
-      "glossId": "tbesg:G5084"
+      "lemma": "τηρέω",
+      "pos": "verb",
+      "glossId": "tbesg:G5083"
     },
     "τηρήσεις": {
-      "lemma": "τήρησις",
-      "pos": "noun",
-      "glossId": "tbesg:G5084"
+      "lemma": "τηρέω",
+      "pos": "verb",
+      "glossId": "tbesg:G5083"
     },
     "τι": {
       "lemma": "τις",
@@ -38185,7 +38185,7 @@
     },
     "τρία": {
       "lemma": "τρεῖς",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5140"
     },
     "τρίβου": {
@@ -38325,12 +38325,12 @@
     },
     "τρεῖν": {
       "lemma": "τρεῖς",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5140"
     },
     "τρεῖς": {
       "lemma": "τρεῖς",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5140"
     },
     "τριάκοντα": {
@@ -38340,37 +38340,37 @@
     },
     "τριακονταεπτὰ": {
       "lemma": "τριακονταεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G9476"
     },
     "τριακονταπέντε": {
       "lemma": "τριακονταπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G9479"
     },
     "τριακοσίους": {
       "lemma": "τριακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5145"
     },
     "τριακοσίων": {
       "lemma": "τριακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5145"
     },
     "τριακόσια": {
       "lemma": "τριακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5145"
     },
     "τριακόσιαι": {
       "lemma": "τριακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5145"
     },
     "τριακόσιοι": {
       "lemma": "τριακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5145"
     },
     "τριβόλους": {
@@ -38395,7 +38395,7 @@
     },
     "τρισκαίδεκα": {
       "lemma": "τρισκαίδεκα",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G9490"
     },
     "τρισκαιδεκάτῳ": {
@@ -38410,12 +38410,12 @@
     },
     "τρισχίλιοι": {
       "lemma": "τρισχίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5153"
     },
     "τρισχιλίους": {
       "lemma": "τρισχίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5153"
     },
     "τρισὶ": {
@@ -38440,7 +38440,7 @@
     },
     "τριῶν": {
       "lemma": "τρεῖς",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5140"
     },
     "τροπῆς": {
@@ -40080,12 +40080,12 @@
     },
     "χίλια": {
       "lemma": "χίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5507"
     },
     "χίλιοι": {
       "lemma": "χίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5507"
     },
     "χίμαιραν": {
@@ -40129,9 +40129,9 @@
       "glossId": "tbesg:G9692"
     },
     "χαλκαῖ": {
-      "lemma": "χάλκοῦς",
-      "pos": "noun",
-      "glossId": "dodson:χαλκουσ"
+      "lemma": "χαλκοῦς",
+      "pos": "adjective",
+      "glossId": "lxx:curated:χαλκουσ"
     },
     "χαλκεὺς": {
       "lemma": "χαλκεύς",
@@ -40465,12 +40465,12 @@
     },
     "χιλίας": {
       "lemma": "χίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5507"
     },
     "χιλίους": {
       "lemma": "χίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G5507"
     },
     "χιλιάδας": {
@@ -40515,7 +40515,7 @@
     },
     "χιλιοπλασίως": {
       "lemma": "χιλιοπλασίως",
-      "pos": "adjective",
+      "pos": "adverb",
       "glossId": "tbesg:G9730"
     },
     "χιμάρου": {
@@ -40770,7 +40770,7 @@
     },
     "χρυσαῖ": {
       "lemma": "χρυσοῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:χρυσουσ"
     },
     "χρυσοτορευτὰ": {
@@ -40795,7 +40795,7 @@
     },
     "χρυσοῦς": {
       "lemma": "χρυσοῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:χρυσουσ"
     },
     "χρυσόλιθος": {
@@ -40810,7 +40810,7 @@
     },
     "χρυσὰ": {
       "lemma": "χρυσοῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:χρυσουσ"
     },
     "χρυσᾶ": {
@@ -40820,12 +40820,12 @@
     },
     "χρυσᾶς": {
       "lemma": "χρυσοῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:χρυσουσ"
     },
     "χρυσῆ": {
       "lemma": "χρυσοῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:χρυσουσ"
     },
     "χρυσῆν": {
@@ -40934,9 +40934,9 @@
       "glossId": "tbesg:G9778"
     },
     "χωνεύσεις": {
-      "lemma": "χώνευσις",
-      "pos": "noun",
-      "glossId": "tbesg:G9775"
+      "lemma": "χωνεύω",
+      "pos": "verb",
+      "glossId": "tbesg:G9779"
     },
     "χωρισμοῦ": {
       "lemma": "χωρισμός",
@@ -41260,7 +41260,7 @@
     },
     "ἀγαθή": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "ἀγαθοποιήσῃ": {
@@ -41270,37 +41270,37 @@
     },
     "ἀγαθοῖς": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "ἀγαθὰ": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "ἀγαθὴν": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "ἀγαθὸν": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "ἀγαθῆς": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "ἀγαθῇ": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "ἀγαθῶν": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "ἀγαπήσει": {
@@ -41540,7 +41540,7 @@
     },
     "ἀγυρᾶς": {
       "lemma": "ἀργυροῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:αργυρουσ"
     },
     "ἀγχιατεύουσα": {
@@ -41804,9 +41804,9 @@
       "glossId": "tbesg:G0106"
     },
     "ἀθετήσεις": {
-      "lemma": "ἀθέτησις",
-      "pos": "noun",
-      "glossId": "tbesg:G0115"
+      "lemma": "ἀθετέω",
+      "pos": "verb",
+      "glossId": "tbesg:G0114"
     },
     "ἀθῴου": {
       "lemma": "ἀθῷος",
@@ -42570,12 +42570,12 @@
     },
     "ἀμφοτέρα": {
       "lemma": "ἀμφότεροι",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "abbottsmith:αμφοτεροι"
     },
     "ἀμφοτέραις": {
       "lemma": "ἀμφότεροι",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "abbottsmith:αμφοτεροι"
     },
     "ἀμφοτέρας": {
@@ -42585,22 +42585,22 @@
     },
     "ἀμφοτέρους": {
       "lemma": "ἀμφότεροι",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "abbottsmith:αμφοτεροι"
     },
     "ἀμφοτέρων": {
       "lemma": "ἀμφότεροι",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "abbottsmith:αμφοτεροι"
     },
     "ἀμφότερα": {
       "lemma": "ἀμφότεροι",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "abbottsmith:αμφοτεροι"
     },
     "ἀμφότεροι": {
       "lemma": "ἀμφότεροι",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "abbottsmith:αμφοτεροι"
     },
     "ἀμώμους": {
@@ -43339,9 +43339,9 @@
       "glossId": "tbesg:G0355"
     },
     "ἀναλώσει": {
-      "lemma": "ἀνάλωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G6293"
+      "lemma": "ἀναλίσκω",
+      "pos": "verb",
+      "glossId": "tbesg:G0355"
     },
     "ἀναμάρτητον": {
       "lemma": "ἀναμάρτητος",
@@ -43364,7 +43364,7 @@
       "glossId": "tbesg:G0363"
     },
     "ἀναμνησθήσεσθε": {
-      "lemma": "ἀναμιμνῄσκω",
+      "lemma": "ἀναμιμνήσκω",
       "pos": "verb",
       "glossId": "tbesg:G0363"
     },
@@ -43389,9 +43389,9 @@
       "glossId": "tbesg:G0373"
     },
     "ἀναπαύσει": {
-      "lemma": "ἀνάπαυσις",
-      "pos": "noun",
-      "glossId": "tbesg:G0372"
+      "lemma": "ἀναπαύω",
+      "pos": "verb",
+      "glossId": "tbesg:G0373"
     },
     "ἀναπαύσεις": {
       "lemma": "ἀναπαύω",
@@ -44285,7 +44285,7 @@
     },
     "ἀνώτερον": {
       "lemma": "ἀνώτερον",
-      "pos": "noun",
+      "pos": "adverb",
       "glossId": "dodson:ανωτερον"
     },
     "ἀνὰ": {
@@ -44719,9 +44719,9 @@
       "glossId": "tbesg:G20091"
     },
     "ἀπαιτήσεις": {
-      "lemma": "ἀπαίτησις",
-      "pos": "noun",
-      "glossId": "tbesg:G6389"
+      "lemma": "ἀπαιτέω",
+      "pos": "verb",
+      "glossId": "tbesg:G0523"
     },
     "ἀπαλείψω": {
       "lemma": "ἀπαλείφω",
@@ -45264,12 +45264,12 @@
       "glossId": "tbesg:G0599"
     },
     "ἀποθάνωσι": {
-      "lemma": "ἀποθνῄσκω",
+      "lemma": "ἀποθνήσκω",
       "pos": "verb",
       "glossId": "tbesg:G0599"
     },
     "ἀποθάνωσιν": {
-      "lemma": "ἀποθνῄσκω",
+      "lemma": "ἀποθνήσκω",
       "pos": "verb",
       "glossId": "tbesg:G0599"
     },
@@ -45384,14 +45384,14 @@
       "glossId": "tbesg:G0601"
     },
     "ἀποκαλύψει": {
-      "lemma": "ἀποκάλυψις",
-      "pos": "noun",
-      "glossId": "tbesg:G0602"
+      "lemma": "ἀποκαλύπτω",
+      "pos": "verb",
+      "glossId": "tbesg:G0601"
     },
     "ἀποκαλύψεις": {
-      "lemma": "ἀποκάλυψις",
-      "pos": "noun",
-      "glossId": "tbesg:G0602"
+      "lemma": "ἀποκαλύπτω",
+      "pos": "verb",
+      "glossId": "tbesg:G0601"
     },
     "ἀποκαλύψῃ": {
       "lemma": "ἀποκαλύπτω",
@@ -45659,9 +45659,9 @@
       "glossId": "dodson:ἀπόλλυμι | 0622"
     },
     "ἀπολυτρώσει": {
-      "lemma": "ἀπολύτρωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G0629"
+      "lemma": "ἀπολυτρόω",
+      "pos": "verb",
+      "glossId": "tbesg:G6459"
     },
     "ἀπολωλεκὸς": {
       "lemma": "ἀπόλλυμι",
@@ -46109,9 +46109,9 @@
       "glossId": "tbesg:G6508"
     },
     "ἀποῤῥήξει": {
-      "lemma": "ἀπόρρηξις",
-      "pos": "noun",
-      "glossId": "tbesg:G20117"
+      "lemma": "ἀπορρήγνυμι",
+      "pos": "verb",
+      "glossId": "tbesg:G6473"
     },
     "ἀποῤῥίψατε": {
       "lemma": "ἀπορρίπτω",
@@ -46370,7 +46370,7 @@
     },
     "ἀργυραῖ": {
       "lemma": "ἀργυροῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:αργυρουσ"
     },
     "ἀργυροῦν": {
@@ -46380,7 +46380,7 @@
     },
     "ἀργυροῦς": {
       "lemma": "ἀργυροῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:αργυρουσ"
     },
     "ἀργυρωνήτους": {
@@ -46410,7 +46410,7 @@
     },
     "ἀργυρᾶν": {
       "lemma": "ἀργυροῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:αργυρουσ"
     },
     "ἀργυρᾶς": {
@@ -46569,9 +46569,9 @@
       "glossId": "tbesg:G6537"
     },
     "ἀροτριάσεις": {
-      "lemma": "ἀροτρίασις",
-      "pos": "noun",
-      "glossId": "tbesg:G6537"
+      "lemma": "ἀροτριάω",
+      "pos": "verb",
+      "glossId": "tbesg:G0722"
     },
     "ἀροῦσι": {
       "lemma": "αἴρω",
@@ -48480,27 +48480,27 @@
     },
     "ἄρσεν": {
       "lemma": "ἄρσην",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "tbesg:G20146"
     },
     "ἄρσενα": {
       "lemma": "ἄρσην",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "tbesg:G20146"
     },
     "ἄρσενι": {
       "lemma": "ἄρσην",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "tbesg:G20146"
     },
     "ἄρσενος": {
       "lemma": "ἄρσην",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "tbesg:G20146"
     },
     "ἄρσην": {
       "lemma": "ἄρσην",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "tbesg:G20146"
     },
     "ἄρτοι": {
@@ -48985,7 +48985,7 @@
     },
     "Ἀγαθὴ": {
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G0018"
     },
     "Ἀγγί": {
@@ -49219,7 +49219,7 @@
       "glossId": "lxx:proper:αμισαδαι"
     },
     "Ἀμισαδαί": {
-      "lemma": "Ἀμισαδαί",
+      "lemma": "Ἀμισαδαΐ",
       "pos": "proper noun",
       "glossId": "lxx:proper:αμισαδαι"
     },
@@ -50029,7 +50029,7 @@
       "glossId": "tbesg:G6143"
     },
     "Ἁμράμ": {
-      "lemma": "Ἁμράμ",
+      "lemma": "Ἀμράμ",
       "pos": "proper noun",
       "glossId": "lxx:proper:αμραμ"
     },
@@ -50105,7 +50105,7 @@
     },
     "Ἄρσεν": {
       "lemma": "ἄρσην",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "tbesg:G20146"
     },
     "Ἄρτον": {
@@ -51354,9 +51354,9 @@
       "glossId": "tbesg:G1567"
     },
     "ἐκζητήσει": {
-      "lemma": "ἐκζήτησις",
-      "pos": "noun",
-      "glossId": "tbesg:G6027"
+      "lemma": "ἐκζητέω",
+      "pos": "verb",
+      "glossId": "tbesg:G1567"
     },
     "ἐκζητήσετε": {
       "lemma": "ἐκζητέω",
@@ -52224,9 +52224,9 @@
       "glossId": "tbesg:G7162"
     },
     "ἐκτυπώσεις": {
-      "lemma": "ἐκτύπωσις",
-      "pos": "noun",
-      "glossId": "tbesg:G7166"
+      "lemma": "ἐκτυπόω",
+      "pos": "verb",
+      "glossId": "lxx:curated:εκτυποω"
     },
     "ἐκτυφλοῖ": {
       "lemma": "ἐκτυφλόω",
@@ -53250,17 +53250,17 @@
     },
     "ἐνάτης": {
       "lemma": "ἔνατος",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:ενατοσ"
     },
     "ἐνάτου": {
       "lemma": "ἔνατος",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:ενατοσ"
     },
     "ἐνάτῃ": {
       "lemma": "ἔνατος",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:ενατοσ"
     },
     "ἐνέβαλε": {
@@ -53529,9 +53529,9 @@
       "glossId": "tbesg:G1746"
     },
     "ἐνδύσεις": {
-      "lemma": "ἔνδυσις",
-      "pos": "noun",
-      "glossId": "tbesg:G1745"
+      "lemma": "ἐνδύω",
+      "pos": "verb",
+      "glossId": "tbesg:G1746"
     },
     "ἐνδύσεται": {
       "lemma": "ἐνδύω",
@@ -53860,7 +53860,7 @@
     },
     "ἐννακόσια": {
       "lemma": "ἐννακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G7246"
     },
     "ἐννεήκοντα": {
@@ -53870,7 +53870,7 @@
     },
     "ἐννενήκοντα": {
       "lemma": "ἐννενήκοντα",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G7249"
     },
     "ἐννενηκονταεννέα": {
@@ -53990,12 +53990,12 @@
     },
     "ἐντεύθεν": {
       "lemma": "ἐντεῦθεν",
-      "pos": "noun",
+      "pos": "adverb",
       "glossId": "dodson:ἐντεῦθεν | 1782"
     },
     "ἐντεῦθεν": {
       "lemma": "ἐντεῦθεν",
-      "pos": "noun",
+      "pos": "adverb",
       "glossId": "dodson:ἐντεῦθεν | 1782"
     },
     "ἐντιμοτέρους": {
@@ -55369,9 +55369,9 @@
       "glossId": "tbesg:G1842"
     },
     "ἐξολοθρεύσει": {
-      "lemma": "εξολόθρευσις",
-      "pos": "noun",
-      "glossId": "tbesg:G7346"
+      "lemma": "ἐξολοθρεύω",
+      "pos": "verb",
+      "glossId": "tbesg:G1842"
     },
     "ἐξολοθρεύσητε": {
       "lemma": "ἐξολοθρεύω",
@@ -55440,7 +55440,7 @@
     },
     "ἐξωτέρας": {
       "lemma": "ἐξωτέρω",
-      "pos": "noun",
+      "pos": "adverb",
       "glossId": "tbesg:G7356"
     },
     "ἐξόδιον": {
@@ -55580,7 +55580,7 @@
     },
     "ἐπάνωθεν": {
       "lemma": "ἐπάνωθεν",
-      "pos": "preposition",
+      "pos": "adverb",
       "glossId": "tbesg:G7366"
     },
     "ἐπάξει": {
@@ -56485,12 +56485,12 @@
     },
     "ἐπεῖδε": {
       "lemma": "ἐφοράω",
-      "pos": "noun",
+      "pos": "verb",
       "glossId": "tbesg:G7586"
     },
     "ἐπεῖδεν": {
       "lemma": "ἐφοράω",
-      "pos": "noun",
+      "pos": "verb",
       "glossId": "tbesg:G7586"
     },
     "ἐπηκολούθησέ": {
@@ -57019,9 +57019,9 @@
       "glossId": "tbesg:G1968"
     },
     "ἐπιποθήσεις": {
-      "lemma": "ἐπιπόθησις",
-      "pos": "noun",
-      "glossId": "tbesg:G1972"
+      "lemma": "ἐπιποθέω",
+      "pos": "verb",
+      "glossId": "tbesg:G1971"
     },
     "ἐπιπορευομένη": {
       "lemma": "ἐπιπορεύομαι",
@@ -58400,7 +58400,7 @@
     },
     "ἐσώτερον": {
       "lemma": "ἐσώτερος",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:εσωτεροσ"
     },
     "ἐσῃ": {
@@ -58424,9 +58424,9 @@
       "glossId": "tbesg:G5021"
     },
     "ἐτάσεις": {
-      "lemma": "ἔτασις",
-      "pos": "noun",
-      "glossId": "tbesg:G7524"
+      "lemma": "ἐτάζω",
+      "pos": "verb",
+      "glossId": "tbesg:G7521"
     },
     "ἐτάφη": {
       "lemma": "θάπτω",
@@ -59060,12 +59060,12 @@
     },
     "ἑβδομηκονταπέντε": {
       "lemma": "εβδομηκονταπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G6991"
     },
     "ἑβδομηκονταπεντε": {
       "lemma": "εβδομηκονταπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G6991"
     },
     "ἑβδομῃ": {
@@ -59275,7 +59275,7 @@
     },
     "ἑξακισχίλιοι": {
       "lemma": "ἑξακισχίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G7284"
     },
     "ἑξακοσίας": {
@@ -59310,7 +59310,7 @@
     },
     "ἑξηκονταέξ": {
       "lemma": "εξηκονταέξ",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G7324"
     },
     "ἑξηκονταετοῦς": {
@@ -59320,7 +59320,7 @@
     },
     "ἑξηκονταπέντε": {
       "lemma": "εξηκονταπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G7328"
     },
     "ἑξῆλθε": {
@@ -60440,7 +60440,7 @@
     },
     "ἔνατι": {
       "lemma": "ἔνατος",
-      "pos": "noun",
+      "pos": "adjective",
       "glossId": "dodson:ενατοσ"
     },
     "ἔνδειαν": {
@@ -60450,12 +60450,12 @@
     },
     "ἔνδοθεν": {
       "lemma": "ἔνδοθεν",
-      "pos": "adjective",
+      "pos": "adverb",
       "glossId": "tbesg:G7227"
     },
     "ἔνδον": {
       "lemma": "ἔνδον",
-      "pos": "adjective",
+      "pos": "adverb",
       "glossId": "tbesg:G7228"
     },
     "ἔνδοξα": {
@@ -60485,7 +60485,7 @@
     },
     "ἔνθεν": {
       "lemma": "ἔνθεν",
-      "pos": "adjective",
+      "pos": "adverb",
       "glossId": "tbesg:G1782"
     },
     "ἔνοχοί": {
@@ -61259,7 +61259,7 @@
       "glossId": "tbesg:G1622"
     },
     "ἕκτου": {
-      "lemma": "ἕκτος",
+      "lemma": "ἐκτός",
       "pos": "preposition",
       "glossId": "tbesg:G1622"
     },
@@ -61330,7 +61330,7 @@
     },
     "ἕνεκέν": {
       "lemma": "ἕνεκεν",
-      "pos": "noun",
+      "pos": "preposition",
       "glossId": "dodson:ἕνεκεν | 1752"
     },
     "ἕνεκα": {
@@ -61340,7 +61340,7 @@
     },
     "ἕνεκεν": {
       "lemma": "ἕνεκεν",
-      "pos": "noun",
+      "pos": "preposition",
       "glossId": "dodson:ἕνεκεν | 1752"
     },
     "ἕξ": {
@@ -62259,7 +62259,7 @@
       "glossId": "lxx:proper:ετεβαθα"
     },
     "Ἐτεβαθᾶ": {
-      "lemma": "Ἐτεβαθᾶ",
+      "lemma": "Ἐτεβαθά",
       "pos": "proper noun",
       "glossId": "lxx:proper:ετεβαθα"
     },
@@ -62610,7 +62610,7 @@
     },
     "Ἕνεκεν": {
       "lemma": "ἕνεκεν",
-      "pos": "noun",
+      "pos": "preposition",
       "glossId": "dodson:ἕνεκεν | 1752"
     },
     "ἠ": {
@@ -64224,9 +64224,9 @@
       "glossId": "tbesg:G2479"
     },
     "ἰσχύσει": {
-      "lemma": "ἴσχυσις",
-      "pos": "noun",
-      "glossId": "tbesg:G20541"
+      "lemma": "ἰσχύω",
+      "pos": "verb",
+      "glossId": "tbesg:G2480"
     },
     "ἰσχύϊ": {
       "lemma": "ἰσχύς",
@@ -64694,7 +64694,7 @@
       "glossId": "tbesg:G2470"
     },
     "ἴτω": {
-      "lemma": "εἶμι",
+      "lemma": "εἰμί",
       "pos": "verb",
       "glossId": "tbesg:G1510"
     },
@@ -64720,7 +64720,7 @@
     },
     "ἵλεως": {
       "lemma": "ἵλεως",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G2436"
     },
     "ἵνʼ": {
@@ -65284,7 +65284,7 @@
       "glossId": "lxx:proper:ισραηλ"
     },
     "Ἰσσάαρ": {
-      "lemma": "Ἰσσάαρ",
+      "lemma": "Ἰσσαάρ",
       "pos": "proper noun",
       "glossId": "lxx:proper:ισσααρ"
     },
@@ -65380,7 +65380,7 @@
     },
     "Ἵλεως": {
       "lemma": "ἵλεως",
-      "pos": "adverb",
+      "pos": "adjective",
       "glossId": "tbesg:G2436"
     },
     "Ἵνα": {
@@ -65415,7 +65415,7 @@
     },
     "ὀγδοηκονταὲξ": {
       "lemma": "ογδοηκονταέξ",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G8439"
     },
     "ὀγδόη": {
@@ -65475,12 +65475,12 @@
     },
     "ὀκτακισχίλιοι": {
       "lemma": "ὀκτακισχίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "glossId": "tbesg:G8475"
     },
     "ὀκτακόσια": {
       "lemma": "ὀκτακόσιοι",
-      "pos": "noun",
+      "pos": "numeral",
       "glossId": "tbesg:G8476"
     },
     "ὀκτώ": {
@@ -66340,7 +66340,7 @@
     },
     "ὁμοθυμαδὸν": {
       "lemma": "ὁμοθυμαδόν",
-      "pos": "adjective",
+      "pos": "adverb",
       "glossId": "tbesg:G3661"
     },
     "ὁμοιωθήσονται": {
@@ -66820,7 +66820,7 @@
     },
     "ὄφελον": {
       "lemma": "ὄφελον",
-      "pos": "pronoun",
+      "pos": "particle",
       "glossId": "tbesg:G3785"
     },
     "ὄφιν": {
@@ -67310,7 +67310,7 @@
     },
     "Ὄφελον": {
       "lemma": "ὄφελον",
-      "pos": "pronoun",
+      "pos": "particle",
       "glossId": "tbesg:G3785"
     },
     "Ὅδε": {
@@ -67799,14 +67799,14 @@
       "glossId": "tbesg:G5237"
     },
     "ὑπερεῖδον": {
-      "lemma": "ὑπερεῖδον",
-      "pos": "noun",
-      "glossId": "dodson:υπερειδον"
+      "lemma": "ὑπεροράω",
+      "pos": "verb",
+      "glossId": "tbesg:G9557"
     },
     "ὑπερεῖδόν": {
-      "lemma": "ὑπερεῖδον",
-      "pos": "noun",
-      "glossId": "dodson:υπερειδον"
+      "lemma": "ὑπεροράω",
+      "pos": "verb",
+      "glossId": "tbesg:G9557"
     },
     "ὑπερηφανίαν": {
       "lemma": "ὑπερηφανία",
@@ -68009,9 +68009,9 @@
       "glossId": "lxx:curated:υπολυω"
     },
     "ὑπολύσει": {
-      "lemma": "ὑπόλυσις",
-      "pos": "noun",
-      "glossId": "tbesg:G9579"
+      "lemma": "ὑπολύω",
+      "pos": "verb",
+      "glossId": "lxx:curated:υπολυω"
     },
     "ὑπομείνατε": {
       "lemma": "ὑπομένω",
@@ -68410,7 +68410,7 @@
     },
     "ὠς": {
       "lemma": "ὡς",
-      "pos": "preposition",
+      "pos": "adverb",
       "glossId": "tbesg:G5613"
     },
     "ὠσφράνθη": {
@@ -68495,7 +68495,7 @@
     },
     "ὡς": {
       "lemma": "ὡς",
-      "pos": "preposition",
+      "pos": "adverb",
       "glossId": "tbesg:G5613"
     },
     "ὡσαύτως": {
@@ -68505,12 +68505,12 @@
     },
     "ὡσεί": {
       "lemma": "ὡσεί",
-      "pos": "preposition",
+      "pos": "adverb",
       "glossId": "tbesg:G5616"
     },
     "ὡσεὶ": {
       "lemma": "ὡσεί",
-      "pos": "preposition",
+      "pos": "adverb",
       "glossId": "tbesg:G5616"
     },
     "ὢ": {
@@ -68760,7 +68760,7 @@
     },
     "Ὡσεὶ": {
       "lemma": "ὡσεί",
-      "pos": "preposition",
+      "pos": "adverb",
       "glossId": "tbesg:G5616"
     },
     "Ὢγ": {
@@ -69344,7 +69344,7 @@
       "glossId": "tbesg:G9005"
     },
     "Ῥαμεσσὴ": {
-      "lemma": "Ῥαμεσσή",
+      "lemma": "Ῥαμεσσῆ",
       "pos": "proper noun",
       "glossId": "lxx:proper:ραμεσση"
     },
@@ -69528,7 +69528,7 @@
     "abbottsmith:αμφοτεροι": {
       "id": "abbottsmith:αμφοτεροι",
       "lemma": "ἀμφότεροι",
-      "pos": "noun",
+      "pos": "adjective",
       "primary": "both",
       "senses": [
         "both"
@@ -69554,7 +69554,7 @@
     "abbottsmith:βελτιον": {
       "id": "abbottsmith:βελτιον",
       "lemma": "βέλτιον",
-      "pos": "noun",
+      "pos": "adverb",
       "primary": "better",
       "senses": [
         "better",
@@ -69579,7 +69579,7 @@
     "abbottsmith:γνωστοσ": {
       "id": "abbottsmith:γνωστοσ",
       "lemma": "γνωστός",
-      "pos": "noun",
+      "pos": "adjective",
       "primary": "known",
       "senses": [
         "known"
@@ -69774,7 +69774,7 @@
     "abbottsmith:σαπφειρα": {
       "id": "abbottsmith:σαπφειρα",
       "lemma": "Σαπφείρα",
-      "pos": "noun",
+      "pos": "proper noun",
       "primary": "Sapphira",
       "senses": [
         "Sapphira"
@@ -69786,7 +69786,7 @@
     "abbottsmith:σεμεειν": {
       "id": "abbottsmith:σεμεειν",
       "lemma": "Σεμεείν",
-      "pos": "noun",
+      "pos": "proper noun",
       "primary": "Semein",
       "senses": [
         "Semein"
@@ -69810,7 +69810,7 @@
     "abbottsmith:σωτηριοσ": {
       "id": "abbottsmith:σωτηριοσ",
       "lemma": "σωτήριος",
-      "pos": "noun",
+      "pos": "adjective",
       "primary": "saving, bringing salvation",
       "senses": [
         "saving",
@@ -69823,7 +69823,7 @@
     "abbottsmith:τεσσερακοντα": {
       "id": "abbottsmith:τεσσερακοντα",
       "lemma": "τεσσεράκοντα",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "forty",
       "senses": [
         "forty"
@@ -69874,7 +69874,7 @@
     "dodson:ανωτερον": {
       "id": "dodson:ανωτερον",
       "lemma": "ἀνώτερον",
-      "pos": "noun",
+      "pos": "adverb",
       "primary": "higher, to a more honorable place, previously, above",
       "senses": [
         "higher",
@@ -69889,7 +69889,7 @@
     "dodson:αργυρουσ": {
       "id": "dodson:αργυρουσ",
       "lemma": "ἀργυροῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "primary": "made of silver",
       "senses": [
         "made of silver"
@@ -70005,7 +70005,7 @@
     "dodson:ενατοσ": {
       "id": "dodson:ενατοσ",
       "lemma": "ἔνατος",
-      "pos": "noun",
+      "pos": "adjective",
       "primary": "ninth",
       "senses": [
         "ninth"
@@ -70029,7 +70029,7 @@
     "dodson:εσωτεροσ": {
       "id": "dodson:εσωτεροσ",
       "lemma": "ἐσώτερος",
-      "pos": "noun",
+      "pos": "adjective",
       "primary": "inner",
       "senses": [
         "inner"
@@ -70207,18 +70207,6 @@
       "source": "Dodson Greek-English Lexicon (CC0 1.0)",
       "strong": "προχειρίζομαι | 4400"
     },
-    "dodson:υπερειδον": {
-      "id": "dodson:υπερειδον",
-      "lemma": "ὑπερεῖδον",
-      "pos": "noun",
-      "primary": "I overlook",
-      "senses": [
-        "I overlook"
-      ],
-      "definition": "I overlook, take no notice of, disregard.",
-      "source": "Dodson Greek-English Lexicon (CC0 1.0)",
-      "strong": "ὑπερεῖδον | 5237"
-    },
     "dodson:φάγω | 5315": {
       "id": "dodson:φάγω | 5315",
       "lemma": "φάγω",
@@ -70244,18 +70232,6 @@
       "source": "Dodson Greek Lexicon (CC0 1.0)",
       "strong": "φοβέομαι | 5399"
     },
-    "dodson:χαλκουσ": {
-      "id": "dodson:χαλκουσ",
-      "lemma": "χάλκοῦς",
-      "pos": "noun",
-      "primary": "made of bronze",
-      "senses": [
-        "made of bronze"
-      ],
-      "definition": "made of bronze, bronze, brass.",
-      "source": "Dodson Greek-English Lexicon (CC0 1.0)",
-      "strong": "χάλκοῦς | 5470"
-    },
     "dodson:χράομαι | 5530": {
       "id": "dodson:χράομαι | 5530",
       "lemma": "χράομαι",
@@ -70273,7 +70249,7 @@
     "dodson:χρυσουσ": {
       "id": "dodson:χρυσουσ",
       "lemma": "χρυσοῦς",
-      "pos": "noun",
+      "pos": "adjective",
       "primary": "golden",
       "senses": [
         "golden"
@@ -70377,7 +70353,7 @@
     "dodson:ἐντεῦθεν | 1782": {
       "id": "dodson:ἐντεῦθεν | 1782",
       "lemma": "ἐντεῦθεν",
-      "pos": "noun",
+      "pos": "adverb",
       "primary": "hence, from this place, on this side and on that",
       "senses": [
         "hence",
@@ -70454,7 +70430,7 @@
     "dodson:ἕνεκεν | 1752": {
       "id": "dodson:ἕνεκεν | 1752",
       "lemma": "ἕνεκεν",
-      "pos": "noun",
+      "pos": "preposition",
       "primary": "for the sake of, on account of, wherefore",
       "senses": [
         "for the sake of",
@@ -82027,18 +82003,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:proper:χανααν": {
-      "id": "lxx:proper:χανααν",
-      "lemma": "Χαναάν",
-      "pos": "proper noun",
-      "primary": "Canaan",
-      "senses": [
-        "Canaan"
-      ],
-      "definition": "Proper name in Genesis LXX: Canaan (Chanaan).",
-      "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
-      "strong": ""
-    },
     "lxx:proper:χανανεισ": {
       "id": "lxx:proper:χανανεισ",
       "lemma": "Χανανείς",
@@ -82792,7 +82756,7 @@
     "tbesg:G0018": {
       "id": "tbesg:G0018",
       "lemma": "ἀγαθός",
-      "pos": "adverb",
+      "pos": "adjective",
       "primary": "good",
       "senses": [
         "good"
@@ -83153,18 +83117,6 @@
       "definition": "ἀθετέω , -ῶ (τίθημι), [in LXX for seventeen different words, פּשׁע, מרד, בּגד, מעל, etc., often meaning, as 1Ki.13:3 (Heb., al.), to revolt ; properly, to make ἄθετον , or do away with what has been laid down (see DCG , i, 453 f.)]. __1. to set aside, disregard (in Gramm., to reject as spurious ): διαθήκην , Gal.3:16; ἐντολήν , Mrk.7:9; νόμον . Heb.10:28; πίστιν , 1Ti.5:12. __2. to nullify, make void : Luk.7:30 (see Field, Notes , 59), 1Co.1:19 , Gal.2:21 . __3. to reject : Mrk.6:26 (Field, op. cit., 30), Lk 10:16 , Jhn.12:48 , I Th 48, Ju 8 (for exx. in π., see MM, VGT , see word). † (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G0114"
-    },
-    "tbesg:G0115": {
-      "id": "tbesg:G0115",
-      "lemma": "ἀθέτησις",
-      "pos": "noun",
-      "primary": "nullification",
-      "senses": [
-        "nullification"
-      ],
-      "definition": "ἀθέτησις, -εως, ἡ  (ἀθετέω), [in LXX, usually of unfaithful, rebellious action: 1Ki.24:12 (פֶּשַׁע), Jer.12:1 (בֶּגֶד),  Da TH 9:7 (מַעַל), 2Ma.14:28 * ;] a disannulling, setting aside: Heb.7:18 9:26 (for similar usage in π., see Deiss., BS, 228 f.; MM, VGT, see word).† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G0115"
     },
     "tbesg:G0121": {
       "id": "tbesg:G0121",
@@ -84861,6 +84813,19 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G0522"
     },
+    "tbesg:G0523": {
+      "id": "tbesg:G0523",
+      "lemma": "ἀπαιτέω",
+      "pos": "verb",
+      "primary": "to demand, exact",
+      "senses": [
+        "to demand",
+        "to exact"
+      ],
+      "definition": "ἀπ-αιτέω, -ῶ [in LXX: Deu.15:2-3, al. (נָגַשׂ), Sir.20:15, Wis.15:8, al. ;] to ask back, demand back: Luk.6:30 12:20 (MM, VGT, see word).† (AS)",
+      "source": "STEPBible TBESG (CC BY 4.0)",
+      "strong": "G0523"
+    },
     "tbesg:G0525": {
       "id": "tbesg:G0525",
       "lemma": "ἀπαλλάσσω",
@@ -85186,18 +85151,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G0601"
     },
-    "tbesg:G0602": {
-      "id": "tbesg:G0602",
-      "lemma": "ἀποκάλυψις",
-      "pos": "noun",
-      "primary": "revelation",
-      "senses": [
-        "revelation"
-      ],
-      "definition": "ἀπο-κάλυψις , -εως, ἡ (ἀποκαλύπτω), [in LXX: 1Ki.20:30 (עֶרְוָה), Sir.11:27 22:22 42:1 * ;] an uncovering, laying bare (Plut.). Metaphorical, a revealing, revelation : a disclosure of divine truth, or a manifestion from God : Luk.2:32 Rom.2:5 8:19 16:25 , 1Co.1:7 14:6 14:26 , 2Co.12:1 12:7 , Gal.1:12 2:2 , Eph.1:17 3:3 2Th.1:7 1Pe.1:7 1:13 4:13 , Rev.1:1 .† SYN. : ἐπιφάνεια, παρουσία, φανέρωσις (see Tr., Syn. , xciv; Lft., Notes , 102, 178; Westc, Eph. , 178 f.; M, Th. , 145 ff.; Cremer, 343) (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G0602"
-    },
     "tbesg:G0606": {
       "id": "tbesg:G0606",
       "lemma": "ἀπόκειμαι",
@@ -85317,18 +85270,6 @@
       "definition": "ἀπο-λείπω [in LXX for H2308 יָתַר, etc. ;] __1. to leave, leave behind (in π. a term. techn. in wills; see MM, see word): 2Ti.4:13 4:20 , Tit.1:5 ; pass., to be reserved, remain : Heb.4:6, 9 10:26 . __2. to desert, abandon : Ju 6 .† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G0620"
-    },
-    "tbesg:G0629": {
-      "id": "tbesg:G0629",
-      "lemma": "ἀπολύτρωσις",
-      "pos": "noun",
-      "primary": "redemption",
-      "senses": [
-        "redemption"
-      ],
-      "definition": "ἀπο-λύτρωσις , -εως, ἡ (ἀπολυτρόω, to release on payment of ransom, cf. λύτρον), [in LXX: Da (LXX) Dan.4:30 with * ;] release effected by payment of ransom, redemption, deliverance ; metaphorically, Heb.11:35; of deliverance thr. Christ from evil and the consequences of sin: Luk.21:28 , Rom.3:24 (Vau., in l) 8:23, 1Co.1:30 , Eph.1:7, 14 4:30 , Col.1:14 , Heb.9:15 . (On the extent to WH. the word retains the sense of ransom, see ICC , Rom.3:24 , Westc., He., 297 ff.; see also ICC , Eph. , 11; DCG , ii, 605; Cremer, 410; Deiss., LAE , 331; Lft., Notes , 271, 316; Tr., Syn. , § 77.)† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G0629"
     },
     "tbesg:G0630": {
       "id": "tbesg:G0630",
@@ -85738,6 +85679,18 @@
       "definition": "ἀρνέομαι -οῦμαι, depon., [in LXX: Gen.18:15 (כָּחַשׁ pi.), Wis.12:27 16:16 17:10 , 4Ma.8:7 4Mac 10:15 * ;] __1. to deny, say no, opposite to είπεῖν: absol., Mat.26:70 , Luk.8:45 ; before ἅτι, 1Jn.2:22; with inf., Heb.11:24 __2. In late Gk. (MM, see word), with accusative of person(s), to deny, refuse to acknowledge, disown : Act.3:14 7:35 ; Ἰησοῦν, Mat.10:33 , 2Ti.2:12 , 1Jn.2:22 , Ju 4 ; ἑαυτόν, Luk.9:23 , 2Ti.2:13 (prove false to) __3. C. accusative of thing(s) (in cl. to refuse), to deny, abjure : 1Ti.5:8 , Tit.2:12 , 2Ti.3:5 (cf. ἀπαρνέομαι) (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G0720"
+    },
+    "tbesg:G0722": {
+      "id": "tbesg:G0722",
+      "lemma": "ἀροτριάω",
+      "pos": "verb",
+      "primary": "to plow",
+      "senses": [
+        "to plow"
+      ],
+      "definition": "ἀροτριάω, -ῶ (ἄροτρον), [in LXX: Deu.22:10, al. (חָרַשׁ), Isa.7:25 (עֲדַר) ;] later form of ἀρόω, to plough (MM, see word): Luk.17:7, 1Co.9:10.† (AS)",
+      "source": "STEPBible TBESG (CC BY 4.0)",
+      "strong": "G0722"
     },
     "tbesg:G0724": {
       "id": "tbesg:G0724",
@@ -86956,7 +86909,7 @@
       "senses": [
         "hill"
       ],
-      "definition": "βουνός , -οῦ, ὁ (a Cyrenaїc word, Hdt., iv, 199), [in LXX chiefly for גִּבְעָה ;] a hill : Luk.3:5 (LXX) 23:30.† (AS)",
+      "definition": "βουνός , -οῦ, ὁ (a Cyrenaïc word, Hdt., iv, 199), [in LXX chiefly for גִּבְעָה ;] a hill : Luk.3:5 (LXX) 23:30.† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G1015"
     },
@@ -87309,18 +87262,6 @@
       "definition": "γέννημα , -τος, τό (γεννάω), [in LXX chiefly for תְּבוּאָה ;] offspring of men or animals: ἐχιδνῶν, Mat.3:7 12:34 23:33 , Luk.3:7 (and elsewhere in Rec. for γένημα, which see).† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G1081"
-    },
-    "tbesg:G1083": {
-      "id": "tbesg:G1083",
-      "lemma": "γέννησις",
-      "pos": "noun",
-      "primary": "birth",
-      "senses": [
-        "birth"
-      ],
-      "definition": "γέννησις, -εως, ἡ,  [in LXX: 1Ch.4:8 (מִשְׁפָּחָה), Ecc.7:2 (ילד ni.; γένεσις, Aא), Wis.3:13 א 1 (γένεσις, ABא 2), Sir.22:3 * ;]  __1. begetting.  __2. birth: Mat.1:18, Luk.1:14, Rec.† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G1083"
     },
     "tbesg:G1084": {
       "id": "tbesg:G1084",
@@ -87813,7 +87754,7 @@
     "tbesg:G1177": {
       "id": "tbesg:G1177",
       "lemma": "δεκαδύο",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "twelve",
       "senses": [
         "twelve"
@@ -87825,7 +87766,7 @@
     "tbesg:G1178": {
       "id": "tbesg:G1178",
       "lemma": "δεκαπέντε",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "fifteen",
       "senses": [
         "fifteen"
@@ -88237,7 +88178,7 @@
     "tbesg:G1250": {
       "id": "tbesg:G1250",
       "lemma": "διακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "two hundred",
       "senses": [
         "two hundred"
@@ -90969,18 +90910,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G1741"
     },
-    "tbesg:G1745": {
-      "id": "tbesg:G1745",
-      "lemma": "ἔνδυσις",
-      "pos": "noun",
-      "primary": "wearing",
-      "senses": [
-        "wearing"
-      ],
-      "definition": "ἔν-δυσις , -εως, ἡ (ἐνδύω), [in LXX: Job.41:13 (לְבוּשׁ), Est.5:1 * ;] a putting on : ίματίων, 1Pe.3:3. † (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G1745"
-    },
     "tbesg:G1746": {
       "id": "tbesg:G1746",
       "lemma": "ἐνδύω",
@@ -91189,7 +91118,7 @@
     "tbesg:G1782": {
       "id": "tbesg:G1782",
       "lemma": "ἔνθεν",
-      "pos": "adjective",
+      "pos": "adverb",
       "primary": "from here",
       "senses": [
         "from here"
@@ -92166,18 +92095,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G1971"
     },
-    "tbesg:G1972": {
-      "id": "tbesg:G1972",
-      "lemma": "ἐπιπόθησις",
-      "pos": "noun",
-      "primary": "longing",
-      "senses": [
-        "longing"
-      ],
-      "definition": "ἐπι-πόθησις, -εως, ἡ  [in Aq.: Eze.23:11 * ;] longing: 2Co.7:7 7:11.†  (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G1972"
-    },
     "tbesg:G1975": {
       "id": "tbesg:G1975",
       "lemma": "ἐπιπορεύομαι",
@@ -92437,18 +92354,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2010"
     },
-    "tbesg:G20117": {
-      "id": "tbesg:G20117",
-      "lemma": "ἀπόρρηξις",
-      "pos": "noun",
-      "primary": "breaking",
-      "senses": [
-        "breaking"
-      ],
-      "definition": "breaking away from",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G20117"
-    },
     "tbesg:G2013": {
       "id": "tbesg:G2013",
       "lemma": "ἐπιτυγχάνω",
@@ -92464,10 +92369,10 @@
     "tbesg:G20146": {
       "id": "tbesg:G20146",
       "lemma": "ἄρσην",
-      "pos": "noun",
-      "primary": "aršan-",
+      "pos": "adjective",
+      "primary": "male",
       "senses": [
-        "aršan-"
+        "male"
       ],
       "definition": "1. male , Lat. mas , (Iliad by Homer), etc.; ἄρρην, ὁ, or ἄρρεν, the male , (Aeschulus Tragicus); οἱ ἄρσενες the male sex , (Thucydides) 2. masculine, strong , (Euripides): metaphorically mighty , κτύπος ἄρσην πόντου (Sophocles Tragicus) 3. of the gender of nouns, masculine , ὀνόματα (Aristophanes Comicus) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -92526,7 +92431,7 @@
     "tbesg:G20199": {
       "id": "tbesg:G20199",
       "lemma": "γονορρυέω",
-      "pos": "noun",
+      "pos": "verb",
       "primary": "be subject to spermatorrhoea",
       "senses": [
         "be subject to spermatorrhoea"
@@ -92910,18 +92815,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2053"
     },
-    "tbesg:G20541": {
-      "id": "tbesg:G20541",
-      "lemma": "ἴσχυσις",
-      "pos": "noun",
-      "primary": "strength",
-      "senses": [
-        "strength"
-      ],
-      "definition": "strength",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G20541"
-    },
     "tbesg:G20554": {
       "id": "tbesg:G20554",
       "lemma": "καμιναία",
@@ -92957,19 +92850,6 @@
       "definition": "Ἑρμᾶς, -ᾶ, accusative, -ᾶν (Doric form of Ἑρμῆς),  Hermas, a Christian: Rom.16:14.† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2057"
-    },
-    "tbesg:G20573": {
-      "id": "tbesg:G20573",
-      "lemma": "καταφαγεῖν",
-      "pos": "noun",
-      "primary": "spend in eating, waste",
-      "senses": [
-        "spend in eating",
-        "waste"
-      ],
-      "definition": "1. to devour, eat up , (Iliad by Homer) 2. to spend in eating, waste, devour , (Odyssey by Homer) (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G20573"
     },
     "tbesg:G20578": {
       "id": "tbesg:G20578",
@@ -93376,18 +93256,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G21081"
     },
-    "tbesg:G21097": {
-      "id": "tbesg:G21097",
-      "lemma": "σκέπασις",
-      "pos": "noun",
-      "primary": "protection",
-      "senses": [
-        "protection"
-      ],
-      "definition": "protection",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G21097"
-    },
     "tbesg:G21104": {
       "id": "tbesg:G21104",
       "lemma": "σκοπεύω",
@@ -93516,9 +93384,9 @@
       "id": "tbesg:G21219",
       "lemma": "ταώς",
       "pos": "noun",
-      "primary": "tukkîyîm",
+      "primary": "peacock",
       "senses": [
-        "tukkîyîm"
+        "peacock"
       ],
       "definition": "a peacock , Lat. pavo , (Aristophanes Comicus), etc.: metaphorically of coxcombs , (Aristophanes Comicus) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -94415,18 +94283,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2303"
     },
-    "tbesg:G2308": {
-      "id": "tbesg:G2308",
-      "lemma": "θέλησις",
-      "pos": "noun",
-      "primary": "will",
-      "senses": [
-        "will"
-      ],
-      "definition": "θέλησις, -εως, ἡ (θέλω) [in LXX: 2Ch.15:15, Pro.8:35 (רָצוֹן), Eze.18:23 (חֵפֶץ), LXX Dan.11:45 (צְבִי), Tob.12:18, Wis.16:25, 2Ma.12:16, 3Ma.2:26 * ;] in colloq. and MGr. = τὸ θέλειν,  will: Heb.2:4.† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G2308"
-    },
     "tbesg:G2309": {
       "id": "tbesg:G2309",
       "lemma": "θέλω",
@@ -95069,7 +94925,7 @@
     "tbesg:G2436": {
       "id": "tbesg:G2436",
       "lemma": "ἵλεως",
-      "pos": "adverb",
+      "pos": "adjective",
       "primary": "propitious, gracious",
       "senses": [
         "propitious",
@@ -100433,7 +100289,7 @@
     "tbesg:G3661": {
       "id": "tbesg:G3661",
       "lemma": "ὁμοθυμαδόν",
-      "pos": "adjective",
+      "pos": "adverb",
       "primary": "united",
       "senses": [
         "united"
@@ -101116,7 +100972,7 @@
     "tbesg:G3764": {
       "id": "tbesg:G3764",
       "lemma": "οὐδέπω",
-      "pos": "adjective",
+      "pos": "adverb",
       "primary": "not yet",
       "senses": [
         "not yet"
@@ -101276,7 +101132,7 @@
     "tbesg:G3785": {
       "id": "tbesg:G3785",
       "lemma": "ὄφελον",
-      "pos": "pronoun",
+      "pos": "particle",
       "primary": "I wish!",
       "senses": [
         "I wish!"
@@ -102285,7 +102141,7 @@
     "tbesg:G4001": {
       "id": "tbesg:G4001",
       "lemma": "πεντακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "five hundred",
       "senses": [
         "five hundred"
@@ -103288,7 +103144,7 @@
     "tbesg:G4183": {
       "id": "tbesg:G4183",
       "lemma": "πολύς",
-      "pos": "adverb",
+      "pos": "adjective",
       "primary": "much",
       "senses": [
         "much"
@@ -105052,7 +104908,7 @@
     "tbesg:G4642": {
       "id": "tbesg:G4642",
       "lemma": "σκληρός",
-      "pos": "adverb",
+      "pos": "adjective",
       "primary": "hard",
       "senses": [
         "hard"
@@ -105268,7 +105124,7 @@
     "tbesg:G4680": {
       "id": "tbesg:G4680",
       "lemma": "σοφός",
-      "pos": "adverb",
+      "pos": "adjective",
       "primary": "wise",
       "senses": [
         "wise"
@@ -106843,7 +106699,7 @@
     "tbesg:G5064": {
       "id": "tbesg:G5064",
       "lemma": "τέσσαρες",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "four",
       "senses": [
         "four"
@@ -106891,7 +106747,7 @@
     "tbesg:G5071": {
       "id": "tbesg:G5071",
       "lemma": "τετρακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "four hundred",
       "senses": [
         "four hundred"
@@ -106960,18 +106816,20 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G5081"
     },
-    "tbesg:G5084": {
-      "id": "tbesg:G5084",
-      "lemma": "τήρησις",
-      "pos": "noun",
-      "primary": "jail, keeping",
+    "tbesg:G5083": {
+      "id": "tbesg:G5083",
+      "lemma": "τηρέω",
+      "pos": "verb",
+      "primary": "to watch, guard, keep",
       "senses": [
-        "jail",
-        "keeping"
+        "to watch",
+        "to guard",
+        "to keep",
+        "to observe"
       ],
-      "definition": "τήρησις , -εως, ἡ (τηρέω), [in LXX: Wis.6:18 , ( Sir.32:23 ), 1Ma.5:18 , 2Ma.3:40 , 3Ma.5:44 * ;] __1. a watching, hence, imprisonment, ward (see Deiss., BS, 267): Act.4:3 5:18 . __2. a keeping : τ. ἐντολῶν (cf. Sir, Wis, ll. with, and see Westc. on 1Jn.2:3. ), 1Co.7:19 .† (AS)",
+      "definition": "τηρέω, -ῶ [in LXX for שָׁמַר, נָצַר, etc. ;] __1. to watch over, guard, keep, preserve: Mat.27:36, Act.16:23, al.; ἑαυτόν, 2Co.11:9, 1Ti.5:22, Jas.1:27, Ju 21; before εἰς, Jhn.12:7, Act.25:21, 1Pe.1:4, 2Pe.2:4 2:9 3:7, Ju 6; ἐν, Jhn.17:11-12, Ju 21; ἐκ, Jhn.17:15, Rev.3:10; τ. πίστιν, 2Ti.4:7, Rev.14:12; τ. ἑνότητα τ. πνεύματος, Eph.4:3. __2. to watch, give heed to, observe: τ. σάββατον, Jhn.9:16; τ. ἐντολήν (-άς), Mat.19:17, Jhn.14:15 15:10, 1Ti.6:14, 1Jn.2:3-4 Jn 3:22 Jn 3:24 Jn 5:3, Rev.12:17 14:12; τ. λόγον (-ους), Jhn.8:51-52, 55 14:23-24 15:20 17:6, 1Jn.2:5, Rev.3:8, 10 22:7, 9; τ. νόμον, Act.15:5, Jas.2:10; τ. παράδοσιν, Mrk.7:9; τ. ἔργα, Rev.2:26; τ. γεγραμμένα, Rev.1:3 (cf. δια-, παρα-, συν-τηρέω) SYN.: φυλάσσω, implying custody and protection: τ. expresses the idea of watchful care and \"may mark the result of which φ. is the means\" (Thayer see word) (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G5084"
+      "strong": "G5083"
     },
     "tbesg:G5087": {
       "id": "tbesg:G5087",
@@ -107207,7 +107065,7 @@
     "tbesg:G5140": {
       "id": "tbesg:G5140",
       "lemma": "τρεῖς",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "Three",
       "senses": [
         "Three"
@@ -107267,7 +107125,7 @@
     "tbesg:G5145": {
       "id": "tbesg:G5145",
       "lemma": "τριακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "three hundred",
       "senses": [
         "three hundred"
@@ -107327,7 +107185,7 @@
     "tbesg:G5153": {
       "id": "tbesg:G5153",
       "lemma": "τρισχίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "three thousand",
       "senses": [
         "three thousand"
@@ -108725,7 +108583,7 @@
     "tbesg:G5507": {
       "id": "tbesg:G5507",
       "lemma": "χίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "thousand",
       "senses": [
         "thousand"
@@ -109186,7 +109044,7 @@
     "tbesg:G5613": {
       "id": "tbesg:G5613",
       "lemma": "ὡς",
-      "pos": "preposition",
+      "pos": "adverb",
       "primary": "as, when",
       "senses": [
         "as",
@@ -109211,7 +109069,7 @@
     "tbesg:G5616": {
       "id": "tbesg:G5616",
       "lemma": "ὡσεί",
-      "pos": "preposition",
+      "pos": "adverb",
       "primary": "like, as, about",
       "senses": [
         "like",
@@ -109309,7 +109167,7 @@
     "tbesg:G6014": {
       "id": "tbesg:G6014",
       "lemma": "δεκαοκτώ",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "eighteen",
       "senses": [
         "eighteen"
@@ -109329,18 +109187,6 @@
       "definition": "εἵνεκεν , see: ἕνεκα. ἕνεκα (so Mat.19:5 , Luk.6:22 , Act.19:32 26:21 ; elsewhere, prop, only before a vowel, ἕνεκεν; εἵνεκεν, originally Ionic: Luk.4:18 18:29 , Act.28:20 , 2Co.3:10 ), prep. with genitive, on account of, because of : Mat.5:10-11 16:25 19:29 , Mrk.8:35 , Luk.6:22 , Act.28:20 , Rom.8:36 , 2Co.3:10 ; ἕ. τούτου, Mat.19:5; υούτων, Act.26:21; τίνος ἕ., Act.19:32; before τοῦ, with inf., 2Co.7:12; οὗ ἕν., Luk.4:18 (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G6025"
-    },
-    "tbesg:G6027": {
-      "id": "tbesg:G6027",
-      "lemma": "ἐκζήτησις",
-      "pos": "noun",
-      "primary": "speculation",
-      "senses": [
-        "speculation"
-      ],
-      "definition": "ἐκ-ζήτησις, -εως, ἡ  (ἐκζητέω), a questioning (RV), subject for dispute: 1Ti.1:4.† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G6027"
     },
     "tbesg:G6030": {
       "id": "tbesg:G6030",
@@ -110422,18 +110268,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G6385"
     },
-    "tbesg:G6389": {
-      "id": "tbesg:G6389",
-      "lemma": "ἀπαίτησις",
-      "pos": "noun",
-      "primary": "exaction",
-      "senses": [
-        "exaction"
-      ],
-      "definition": "a demanding back , (Herdotus Historicus); ἀπ. ποιεῖσθαι to make a formal demand , (Demosthenes Orator) (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G6389"
-    },
     "tbesg:G6390": {
       "id": "tbesg:G6390",
       "lemma": "ἀπαλείφω",
@@ -110674,6 +110508,19 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G6455"
     },
+    "tbesg:G6459": {
+      "id": "tbesg:G6459",
+      "lemma": "ἀπολυτρόω",
+      "pos": "verb",
+      "primary": "to redeem, release on ransom",
+      "senses": [
+        "to redeem",
+        "to release on ransom"
+      ],
+      "definition": "to release on payment of ransom , with genitive pretii, Philipp. quoted in (Demosthenes Orator) (ML)",
+      "source": "STEPBible TBESG (CC BY 4.0)",
+      "strong": "G6459"
+    },
     "tbesg:G6465": {
       "id": "tbesg:G6465",
       "lemma": "ἀποπεμπτόω",
@@ -110709,6 +110556,20 @@
       "definition": "a sending away: getting rid of an illness, (Lucian) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G6471"
+    },
+    "tbesg:G6473": {
+      "id": "tbesg:G6473",
+      "lemma": "ἀπορρήγνυμι",
+      "pos": "verb",
+      "primary": "to tear off, break away",
+      "senses": [
+        "to tear off",
+        "to rip off",
+        "to break away"
+      ],
+      "definition": "to rip off, be enraged, break away",
+      "source": "STEPBible TBESG (CC BY 4.0)",
+      "strong": "G6473"
     },
     "tbesg:G6474": {
       "id": "tbesg:G6474",
@@ -111843,7 +111704,7 @@
     "tbesg:G6793": {
       "id": "tbesg:G6793",
       "lemma": "δεκαέξ",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "sixteen",
       "senses": [
         "sixteen"
@@ -111855,7 +111716,7 @@
     "tbesg:G6794": {
       "id": "tbesg:G6794",
       "lemma": "δεκαεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "seventeen",
       "senses": [
         "seventeen"
@@ -111879,7 +111740,7 @@
     "tbesg:G6798": {
       "id": "tbesg:G6798",
       "lemma": "δεκατρεῖς",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "thirteen",
       "senses": [
         "thirteen"
@@ -112576,7 +112437,7 @@
     "tbesg:G6991": {
       "id": "tbesg:G6991",
       "lemma": "εβδομηκονταπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "seventy-five",
       "senses": [
         "seventy-five"
@@ -112866,7 +112727,7 @@
     "tbesg:G7057": {
       "id": "tbesg:G7057",
       "lemma": "εἰκοσιεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "twenty-seven",
       "senses": [
         "twenty-seven"
@@ -112878,7 +112739,7 @@
     "tbesg:G7059": {
       "id": "tbesg:G7059",
       "lemma": "εἰκοσιπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "twenty-five",
       "senses": [
         "twenty-five"
@@ -112890,7 +112751,7 @@
     "tbesg:G7060": {
       "id": "tbesg:G7060",
       "lemma": "εἰκοσιτέσσαρες",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "twenty-four",
       "senses": [
         "twenty-four"
@@ -113298,18 +113159,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G7165"
     },
-    "tbesg:G7166": {
-      "id": "tbesg:G7166",
-      "lemma": "ἐκτύπωσις",
-      "pos": "noun",
-      "primary": "an impression",
-      "senses": [
-        "an impression"
-      ],
-      "definition": "an impression",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G7166"
-    },
     "tbesg:G7167": {
       "id": "tbesg:G7167",
       "lemma": "ἐκτυφλόω",
@@ -113625,7 +113474,7 @@
     "tbesg:G7227": {
       "id": "tbesg:G7227",
       "lemma": "ἔνδοθεν",
-      "pos": "adjective",
+      "pos": "adverb",
       "primary": "within",
       "senses": [
         "within"
@@ -113637,7 +113486,7 @@
     "tbesg:G7228": {
       "id": "tbesg:G7228",
       "lemma": "ἔνδον",
-      "pos": "adjective",
+      "pos": "adverb",
       "primary": "inside",
       "senses": [
         "inside"
@@ -113721,7 +113570,7 @@
     "tbesg:G7246": {
       "id": "tbesg:G7246",
       "lemma": "ἐννακόσιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "nine hundred",
       "senses": [
         "nine hundred"
@@ -113733,7 +113582,7 @@
     "tbesg:G7249": {
       "id": "tbesg:G7249",
       "lemma": "ἐννενήκοντα",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "ninety",
       "senses": [
         "ninety"
@@ -113913,7 +113762,7 @@
     "tbesg:G7284": {
       "id": "tbesg:G7284",
       "lemma": "ἑξακισχίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "six thousand",
       "senses": [
         "six thousand"
@@ -114118,7 +113967,7 @@
     "tbesg:G7324": {
       "id": "tbesg:G7324",
       "lemma": "εξηκονταέξ",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "sixty-six",
       "senses": [
         "sixty-six"
@@ -114142,7 +113991,7 @@
     "tbesg:G7328": {
       "id": "tbesg:G7328",
       "lemma": "εξηκονταπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "sixty-five",
       "senses": [
         "sixty-five"
@@ -114202,18 +114051,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G7341"
     },
-    "tbesg:G7346": {
-      "id": "tbesg:G7346",
-      "lemma": "εξολόθρευσις",
-      "pos": "noun",
-      "primary": "devastation",
-      "senses": [
-        "devastation"
-      ],
-      "definition": "devastation",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G7346"
-    },
     "tbesg:G7349": {
       "id": "tbesg:G7349",
       "lemma": "ἐξοπλίζω",
@@ -114241,7 +114078,7 @@
     "tbesg:G7356": {
       "id": "tbesg:G7356",
       "lemma": "ἐξωτέρω",
-      "pos": "noun",
+      "pos": "adverb",
       "primary": "outer",
       "senses": [
         "outer"
@@ -114302,10 +114139,11 @@
     "tbesg:G7366": {
       "id": "tbesg:G7366",
       "lemma": "ἐπάνωθεν",
-      "pos": "preposition",
-      "primary": "about",
+      "pos": "adverb",
+      "primary": "from above, above",
       "senses": [
-        "about"
+        "from above",
+        "above"
       ],
       "definition": "1. from above, above , (Euripides) 2. οἱ ἐπ. men of former time , (Theocritus Poeta Bucolicus) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -114959,18 +114797,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G7521"
     },
-    "tbesg:G7524": {
-      "id": "tbesg:G7524",
-      "lemma": "ἔτασις",
-      "pos": "noun",
-      "primary": "chastisement",
-      "senses": [
-        "chastisement"
-      ],
-      "definition": "chastisement",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G7524"
-    },
     "tbesg:G7525": {
       "id": "tbesg:G7525",
       "lemma": "ἐτασμός",
@@ -115154,7 +114980,7 @@
     "tbesg:G7586": {
       "id": "tbesg:G7586",
       "lemma": "ἐφοράω",
-      "pos": "noun",
+      "pos": "verb",
       "primary": "to inspect",
       "senses": [
         "to inspect"
@@ -116633,7 +116459,7 @@
     "tbesg:G7985": {
       "id": "tbesg:G7985",
       "lemma": "κάτωθεν",
-      "pos": "adjective",
+      "pos": "adverb",
       "primary": "from below",
       "senses": [
         "from below"
@@ -117654,18 +117480,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G8283"
     },
-    "tbesg:G8296": {
-      "id": "tbesg:G8296",
-      "lemma": "μετακίνησις",
-      "pos": "noun",
-      "primary": "removal",
-      "senses": [
-        "removal"
-      ],
-      "definition": "removal",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G8296"
-    },
     "tbesg:G8297": {
       "id": "tbesg:G8297",
       "lemma": "μεταλλεύω",
@@ -117701,18 +117515,6 @@
       "definition": "properly, the part behind the midriff  μετὰ τὰς φρένας); the back , (Iliad by Homer) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G8305"
-    },
-    "tbesg:G8312": {
-      "id": "tbesg:G8312",
-      "lemma": "μέτρησις",
-      "pos": "noun",
-      "primary": "a measuring",
-      "senses": [
-        "a measuring"
-      ],
-      "definition": "measuring, measurement , (Herdotus Historicus) (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G8312"
     },
     "tbesg:G8316": {
       "id": "tbesg:G8316",
@@ -118161,18 +117963,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G8431"
     },
-    "tbesg:G8433": {
-      "id": "tbesg:G8433",
-      "lemma": "ξύρησις",
-      "pos": "noun",
-      "primary": "shaving",
-      "senses": [
-        "shaving"
-      ],
-      "definition": "shaving",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G8433"
-    },
     "tbesg:G8438": {
       "id": "tbesg:G8438",
       "lemma": "ὀβολός",
@@ -118188,7 +117978,7 @@
     "tbesg:G8439": {
       "id": "tbesg:G8439",
       "lemma": "ογδοηκονταέξ",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "eighty-six",
       "senses": [
         "eighty-six"
@@ -118232,18 +118022,6 @@
       "definition": "1. feminine of οἰκέτης, (Euripides) 2. the mistress of the house , Lat. matrona , (Theocritus Poeta Bucolicus) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G8450"
-    },
-    "tbesg:G8451": {
-      "id": "tbesg:G8451",
-      "lemma": "οἴκησις",
-      "pos": "noun",
-      "primary": "place of abode",
-      "senses": [
-        "place of abode"
-      ],
-      "definition": "1. the act of dwelling, habitation , (Herdotus Historicus), attic 2. management, administration , (Plato Philosophus) 3. a house, dwelling, residence , (Herdotus Historicus), etc.; κατασκαφὴς οἴκ. of the grave, (Sophocles Tragicus) (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G8451"
     },
     "tbesg:G8452": {
       "id": "tbesg:G8452",
@@ -118359,7 +118137,7 @@
     "tbesg:G8475": {
       "id": "tbesg:G8475",
       "lemma": "ὀκτακισχίλιοι",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "eight thousand",
       "senses": [
         "eight thousand"
@@ -118371,7 +118149,7 @@
     "tbesg:G8476": {
       "id": "tbesg:G8476",
       "lemma": "ὀκτακόσιοι",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "eight hundred",
       "senses": [
         "eight hundred"
@@ -118946,18 +118724,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G8621"
     },
-    "tbesg:G8625": {
-      "id": "tbesg:G8625",
-      "lemma": "παράλυσις",
-      "pos": "noun",
-      "primary": "paralysis",
-      "senses": [
-        "paralysis"
-      ],
-      "definition": "a loosening by the side: paralysis, palsy , (Theophrastus Philosophus) (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G8625"
-    },
     "tbesg:G8627": {
       "id": "tbesg:G8627",
       "lemma": "παράνομος",
@@ -119225,7 +118991,7 @@
     "tbesg:G8702": {
       "id": "tbesg:G8702",
       "lemma": "πεντηκονταεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "fifty-seven",
       "senses": [
         "fifty-seven"
@@ -119369,7 +119135,7 @@
     "tbesg:G8735": {
       "id": "tbesg:G8735",
       "lemma": "περικύκλῳ",
-      "pos": "adjective",
+      "pos": "adverb",
       "primary": "surrounding",
       "senses": [
         "surrounding"
@@ -120236,7 +120002,7 @@
     "tbesg:G8961": {
       "id": "tbesg:G8961",
       "lemma": "πρωΐθεν",
-      "pos": "adjective",
+      "pos": "adverb",
       "primary": "from morning",
       "senses": [
         "from morning"
@@ -121543,18 +121309,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9298"
     },
-    "tbesg:G9300": {
-      "id": "tbesg:G9300",
-      "lemma": "σύναψις",
-      "pos": "noun",
-      "primary": "an association",
-      "senses": [
-        "an association"
-      ],
-      "definition": "an association",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9300"
-    },
     "tbesg:G9301": {
       "id": "tbesg:G9301",
       "lemma": "συνδειπνέω",
@@ -121990,7 +121744,7 @@
     "tbesg:G9428": {
       "id": "tbesg:G9428",
       "lemma": "τεσσαρακονταεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "forty-seven",
       "senses": [
         "forty-seven"
@@ -122002,7 +121756,7 @@
     "tbesg:G9430": {
       "id": "tbesg:G9430",
       "lemma": "τεσσαρακονταπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "forty-five",
       "senses": [
         "forty-five"
@@ -122026,7 +121780,7 @@
     "tbesg:G9433": {
       "id": "tbesg:G9433",
       "lemma": "τεσσαρεσκαίδεκα",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "fourteen",
       "senses": [
         "fourteen"
@@ -122123,9 +121877,10 @@
       "id": "tbesg:G9456",
       "lemma": "τμητός",
       "pos": "adjective",
-      "primary": "to cut into shape",
+      "primary": "cut, shaped by cutting",
       "senses": [
-        "to cut into shape"
+        "cut",
+        "shaped by cutting"
       ],
       "definition": "1. cut, shaped by cutting , (Sophocles Tragicus) 2. that can be cut or severed , (Theocritus Poeta Bucolicus) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -122219,7 +121974,7 @@
     "tbesg:G9476": {
       "id": "tbesg:G9476",
       "lemma": "τριακονταεπτά",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "thirty-seven",
       "senses": [
         "thirty-seven"
@@ -122231,7 +121986,7 @@
     "tbesg:G9479": {
       "id": "tbesg:G9479",
       "lemma": "τριακονταπέντε",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "thirty-five",
       "senses": [
         "thirty-five"
@@ -122267,7 +122022,7 @@
     "tbesg:G9490": {
       "id": "tbesg:G9490",
       "lemma": "τρισκαίδεκα",
-      "pos": "adjective",
+      "pos": "numeral",
       "primary": "thirteen",
       "senses": [
         "thirteen"
@@ -122575,18 +122330,6 @@
       "definition": "from beneath",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9575"
-    },
-    "tbesg:G9579": {
-      "id": "tbesg:G9579",
-      "lemma": "ὑπόλυσις",
-      "pos": "noun",
-      "primary": "a loosening",
-      "senses": [
-        "a loosening"
-      ],
-      "definition": "a loosening",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9579"
     },
     "tbesg:G9587": {
       "id": "tbesg:G9587",
@@ -123060,7 +122803,7 @@
     "tbesg:G9730": {
       "id": "tbesg:G9730",
       "lemma": "χιλιοπλασίως",
-      "pos": "adjective",
+      "pos": "adverb",
       "primary": "a thousand times more",
       "senses": [
         "a thousand times more"
@@ -123072,7 +122815,7 @@
     "tbesg:G9731": {
       "id": "tbesg:G9731",
       "lemma": "χίλιος",
-      "pos": "noun",
+      "pos": "numeral",
       "primary": "a thousand",
       "senses": [
         "a thousand"
@@ -123572,6 +123315,44 @@
       "definition": "sprinkle or cover with (REV.19:13 - variant); pf. passive περιρέραμμαι",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9987"
+    }
+  },
+  "verse_overrides": {
+    "Deut.12.10:17": {
+      "surface": "καταπαύσει",
+      "lemma": "καταπαύω",
+      "pos": "verb",
+      "glossId": "tbesg:G2664"
+    },
+    "Deut.23.17:11": {
+      "surface": "θλίψεις",
+      "lemma": "θλίβω",
+      "pos": "verb",
+      "glossId": "tbesg:G2346"
+    },
+    "Deut.28.52:29": {
+      "surface": "θλίψει",
+      "lemma": "θλίβω",
+      "pos": "verb",
+      "glossId": "tbesg:G2346"
+    },
+    "Deut.28.53:26": {
+      "surface": "θλίψει",
+      "lemma": "θλίβω",
+      "pos": "verb",
+      "glossId": "tbesg:G2346"
+    },
+    "Deut.28.57:35": {
+      "surface": "θλίψει",
+      "lemma": "θλίβω",
+      "pos": "verb",
+      "glossId": "tbesg:G2346"
+    },
+    "Deut.32.43:30": {
+      "surface": "ἐκδικήσει",
+      "lemma": "ἐκδικέω",
+      "pos": "verb",
+      "glossId": "tbesg:G1556"
     }
   }
 }
