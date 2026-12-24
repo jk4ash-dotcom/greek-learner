@@ -11,8 +11,8 @@ from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.15-poc"
-PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Full Major Prophets (Isa-Dan) + Full Minor Prophets (Hos-Mal): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) + Ezekiel + Daniel (all 14 Catholic chapters: Theodotion ch. 1-12 incl. Prayer of Azariah & Song of the Three in ch. 3, Susanna ch. 13, Bel & the Dragon ch. 14) + Hosea + Joel + Amos + Obadiah + Jonah + Micah + Nahum + Habakkuk + Zephaniah + Haggai + Zechariah + Malachi + 1 Maccabees + 2 Maccabees — Full 46-book Catholic Old Testament (LXX grcbrent + englxxup)"
+PACK_VERSION = "0.1.16-poc"
+PACK_SCOPE = "Full 46-book Catholic Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + New Testament Batch 1: the Four Gospels (Matt, Mark, Luke, John, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 50 of 73 Catholic canon books"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 HTML_BLOCK_TAG_RE = re.compile(r"</?(?:br|lb|date|author)\b[^>]*>", re.IGNORECASE)
@@ -84,7 +84,12 @@ BOOKS = [
     ("Mal", "Malachi", "Prophetic Books", 44, "mal.json"),
     ("1Macc", "1 Maccabees", "Historical Books", 45, "1macc.json"),
     ("2Macc", "2 Maccabees", "Historical Books", 46, "2macc.json"),
+    ("Matt", "Matthew", "Gospels", 47, "matt.json"),
+    ("Mark", "Mark", "Gospels", 48, "mark.json"),
+    ("Luke", "Luke", "Gospels", 49, "luke.json"),
+    ("John", "John", "Gospels", 50, "john.json"),
 ]
+NT_BOOKS = frozenset({"Matt", "Mark", "Luke", "John"})
 
 
 def nfc(text: str) -> str:
@@ -141,8 +146,17 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
     shas: dict[str, str] = {}
 
     for osis, title, division, order, filename in BOOKS:
-        grc_rows = json.loads((repo_root / "vendor/grcbrent" / filename).read_text(encoding="utf-8"))
-        en_rows = json.loads((repo_root / "vendor/englxxup" / filename).read_text(encoding="utf-8"))
+        is_nt = osis in NT_BOOKS
+        grc_dir = "vendor/sblgnt_macula" if is_nt else "vendor/grcbrent"
+        en_dir = "vendor/drbo" if is_nt else "vendor/englxxup"
+        en_source_label = "Douay-Rheims Challoner (drbo.org)" if is_nt else "eBible englxxup (Updated Brenton)"
+        grc_source_meta = (
+            {"source": "Faithlife SBLGNT + stripped Clear-Bible/macula-greek", "license": "CC BY 4.0"}
+            if is_nt
+            else {"source": "eBible grcbrent (Brenton LXX)", "license": "Public Domain"}
+        )
+        grc_rows = json.loads((repo_root / grc_dir / filename).read_text(encoding="utf-8"))
+        en_rows = json.loads((repo_root / en_dir / filename).read_text(encoding="utf-8"))
         en_by_key = {(int(r["chapter"]), int(r["verse"])): nfc(r["text"]) for r in en_rows}
 
         verses = []
@@ -158,7 +172,11 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 raise ValueError(f"Missing englxxup companion for {verse_id}")
 
             words = []
-            for token_index, match in enumerate(GREEK_TOKEN_RE.finditer(greek_text)):
+            nt_tokens = row.get("tokens") if is_nt else None
+            matches = list(GREEK_TOKEN_RE.finditer(greek_text))
+            if is_nt and (not isinstance(nt_tokens, list) or len(nt_tokens) != len(matches)):
+                raise ValueError(f"NT token alignment mismatch in {verse_id}: {len(matches)} vs {len(nt_tokens or [])}")
+            for token_index, match in enumerate(matches):
                 surface = nfc(match.group(0))
                 override_key = f"{verse_id}:{token_index}"
                 override = verse_overrides.get(override_key)
@@ -172,6 +190,11 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                         )
                     analysis = override
                     used_override_keys.add(override_key)
+                elif is_nt:
+                    nt_tok = nt_tokens[token_index]
+                    if nfc(nt_tok["surface"]) != surface:
+                        raise ValueError(f"NT surface mismatch at {override_key}: {nt_tok['surface']!r} != {surface!r}")
+                    analysis = nt_tok
                 else:
                     analysis = token_analyses.get(surface)
                 if analysis is None:
@@ -214,7 +237,7 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                     "greek": greek_text,
                     "english": {
                         "text": english_text,
-                        "source": "eBible englxxup (Updated Brenton)",
+                        "source": en_source_label,
                         "license": "Public Domain",
                     },
                     "words": words,
@@ -238,16 +261,13 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 "book": osis,
                 "title": title,
                 "division": division,
-                "greek": {
-                    "source": "eBible grcbrent (Brenton LXX)",
-                    "license": "Public Domain",
-                },
+                "greek": grc_source_meta,
                 "english": {
-                    "source": "eBible englxxup (Updated Brenton)",
+                    "source": en_source_label,
                     "license": "Public Domain",
                 },
                 "glosses": {
-                    "source": "STEPBible TBESG (CC BY 4.0) + Dodson (CC0 1.0) + Abbott-Smith (PD) + Curated Pentateuch LXX (PD)",
+                    "source": "STEPBible TBESG (CC BY 4.0) + Dodson (CC0 1.0) + Abbott-Smith (PD) + Curated LXX/NT (PD)",
                     "license": "CC BY 4.0 / CC0 1.0 / Public Domain",
                 },
             },

@@ -29,8 +29,8 @@ class ShippedCatalogPinTest {
     @Test
     fun buildConfigMatchesScaffoldPin() {
         assertEquals("com.greekpoc.learner", BuildConfig.APPLICATION_ID)
-        assertEquals(16, BuildConfig.VERSION_CODE)
-        assertEquals("0.1.15-poc", BuildConfig.VERSION_NAME)
+        assertEquals(17, BuildConfig.VERSION_CODE)
+        assertEquals("0.1.16-poc", BuildConfig.VERSION_NAME)
     }
 
     @Test
@@ -86,16 +86,19 @@ class ShippedCatalogPinTest {
         assertEquals("1 Maccabees", BookTitles.title("1Macc"))
         assertEquals("2 Maccabees", BookTitles.title("2Macc"))
         assertEquals("Matthew", BookTitles.title("Matt"))
+        assertEquals("Mark", BookTitles.title("Mark"))
+        assertEquals("Luke", BookTitles.title("Luke"))
+        assertEquals("John", BookTitles.title("John"))
         assertEquals("Revelation", BookTitles.title("Rev"))
     }
 
     @Test
     fun shippedCatalogAndPentateuchBooksHaveZeroStubs() = runBlocking {
         val repo = openShippedRepo()
-        assertEquals("0.1.15-poc", repo.metaVersion)
-        assertEquals(46, repo.catalog.totals.books)
-        assertEquals(27126, repo.catalog.totals.verses)
-        assertEquals(555097, repo.catalog.totals.tokens)
+        assertEquals("0.1.16-poc", repo.metaVersion)
+        assertEquals(50, repo.catalog.totals.books)
+        assertEquals(30894, repo.catalog.totals.verses)
+        assertEquals(619783, repo.catalog.totals.tokens)
         assertEquals(0, repo.catalog.totals.glossStubs)
 
         val expected = listOf(
@@ -144,7 +147,11 @@ class ShippedCatalogPinTest {
             Triple("Zech", 14, 211),
             Triple("Mal", 3, 55),
             Triple("1Macc", 16, 924),
-            Triple("2Macc", 15, 555)
+            Triple("2Macc", 15, 555),
+            Triple("Matt", 28, 1068),
+            Triple("Mark", 16, 673),
+            Triple("Luke", 24, 1149),
+            Triple("John", 21, 878)
         )
         val glosses = repo.ensureGlosses()
         assertEquals(repo.catalog.totals.glosses, glosses.size)
@@ -165,6 +172,6 @@ class ShippedCatalogPinTest {
                 }
             }
         }
-        assertEquals(555097, tokens)
+        assertEquals(619783, tokens)
     }
 }

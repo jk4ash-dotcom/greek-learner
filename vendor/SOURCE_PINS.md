@@ -113,5 +113,27 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/1macc.json` | `6b4d67630f61c3abb072b4168f27be34bfe124b38158a36eaa9168a2bc65ab47` | 1 Maccabees 1–16 English companion (924 verses; 100% Greek↔English parity) |
 | `vendor/grcbrent/2macc.json` | `96b41aee98049391cf64ef83ffc883e979adcdf700d0f6886f3471ea75758d0e` | 2 Maccabees 1–15 Greek text (555 verses, 11,979 tokens; 0 lettered sub-verses) |
 | `vendor/englxxup/2macc.json` | `dd2ca97db6f76c9dc49b8481809be74fc5b295277d93a3740d324cb9ef81a1b6` | 2 Maccabees 1–15 English companion (555 verses; 100% Greek↔English parity) |
-| `vendor/lexicon/lexicon.json` | `b3254a2539482ca0b66dd835f3b1b45f6af05858a2c14af4f57b2ef160ed3be3` | Full curated 46-book Catholic OT Gen–2Macc lexicon (50,517 token analyses, 493 verse overrides, 13,118 shipped glosses) |
+| `vendor/lexicon/lexicon.json` | `267dbf62c2cec6d3250826dffce960f575a48b27f0c0ee87984666f3363e2d15` | Curated 50-book Catholic OT + 4 Gospels lexicon (50,517 OT token analyses, 493 OT verse overrides, 13,589 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |
+
+## New Testament Batch 1 — Four Gospels (`0.1.16-poc`, 50/73 Books)
+- **Greek text:** `Faithlife/SBLGNT` (CC BY 4.0)
+- **Morphology & lemmas:** stripped `Clear-Bible/macula-greek` (CC BY 4.0; `@ln`/`@domain`/MARBLE columns and Macula English glosses strictly stripped; upstream `tokens.tsv` SHA-256 `ecac8ae9512a952c91a23426edf48d4021bd76c58fb296d460c7b2d891e79a94`)
+- **English companion:** Douay-Rheims Challoner NT (`drbo.org`, Public Domain), aligned 1-to-1 to SBLGNT verse keys:
+  - `Matt 17:14–27`: DR `17:14` split into SBLGNT `17:14–15`; DR `17:15–19` → `17:16–20`; DR `17:20` (Byzantine/Vulgate `17:21`) omitted; DR `17:21–26` → `17:22–27`.
+  - `Mark 4:40–41`: DR `4:40` split into SBLGNT `4:40–41`.
+  - `Mark 8:39–9:50`: DR `8:39` → SBLGNT `9:1`; DR `9:1–42` → `9:2–43`; DR `9:43` (`9:44`) & `9:45` (`9:46`) omitted; DR `9:44` → `9:45`; DR `9:46–49` → `9:47–50`.
+  - `John 6:51–71`: DR `6:51–52` merged into SBLGNT `6:51`; DR `6:53–72` → `6:52–71`.
+  - `John 11:56–57`: DR `11:56` split into SBLGNT `11:56–57`.
+  - 11 Byzantine/Vulgate verses absent from SBLGNT (`Matt 17:21`, `18:11`, `23:14`; `Mark 7:16`, `9:44`, `9:46`, `11:26`, `15:28`; `Luke 17:36`, `23:17`; `John 5:4`) omitted; `Mark 16:9–20` and `John 7:53–8:11` included.
+
+| Vendored File | SHA-256 | Notes |
+| --- | --- | --- |
+| `vendor/sblgnt_macula/matt.json` | `ef9d51b16ac74d28476b888d32694e6b6700ee8d0b78da944dfd3909c45ba43b` | Matthew 1–28 SBLGNT + stripped Macula morphology (1,068 verses, 18,329 tokens) |
+| `vendor/drbo/matt.json` | `9261aff38f4c2b1659f24dd7c7b466aa948972e6a1fb11a65eb9aea8709819a7` | Matthew 1–28 Douay-Rheims Challoner English companion (1,068 verses) |
+| `vendor/sblgnt_macula/mark.json` | `dd6469fb2b633803a8401ce04200b879d21ed1e43425ab7a4ef5256c4e92389a` | Mark 1–16 SBLGNT + stripped Macula morphology (673 verses, 11,286 tokens) |
+| `vendor/drbo/mark.json` | `457fc8d1e49b361979456cb40b89b3a56b8cf79b41f6181d9e78813c01537dc9` | Mark 1–16 Douay-Rheims Challoner English companion (673 verses) |
+| `vendor/sblgnt_macula/luke.json` | `91610334b1b0f16b5f092b06b83f439d76e15ee434a62e9447c4876e2eae8fc1` | Luke 1–24 SBLGNT + stripped Macula morphology (1,149 verses, 19,446 tokens) |
+| `vendor/drbo/luke.json` | `07c7a7ff5414167854887536d246bffde57f4b78ff2422d7807a13cdd4cd5904` | Luke 1–24 Douay-Rheims Challoner English companion (1,149 verses) |
+| `vendor/sblgnt_macula/john.json` | `255682885dd561a8053fc8ac669c9a2f66d6491b8b9477227ce4177a7b122f4b` | John 1–21 SBLGNT + stripped Macula morphology (878 verses, 15,625 tokens; incl. John 7:53–8:11) |
+| `vendor/drbo/john.json` | `1324a74a74240b4b9e96ebf151233d1ba6c67d468d840effeb0442939bcbbc0a` | John 1–21 Douay-Rheims Challoner English companion (878 verses) |

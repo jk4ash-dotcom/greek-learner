@@ -11,6 +11,7 @@ from pathlib import Path
 from build_greek_pack import (
     ALLOWED_POS,
     BOOKS,
+    NT_BOOKS,
     GREEK_TOKEN_RE,
     HTML_TAG_RE,
     INVISIBLE_FORMAT_RE,
@@ -352,6 +353,10 @@ EXPECTED_BOOKS = [
     ("Mal", "mal.json", 3, 55, 1409),
     ("1Macc", "1macc.json", 16, 924, 18393),
     ("2Macc", "2macc.json", 15, 555, 11979),
+    ("Matt", "matt.json", 28, 1068, 18329),
+    ("Mark", "mark.json", 16, 673, 11286),
+    ("Luke", "luke.json", 24, 1149, 19446),
+    ("John", "john.json", 21, 878, 15625),
 ]
 
 
@@ -394,10 +399,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.15-poc")
-        self.assertEqual(catalog["totals"]["books"], 46)
-        self.assertEqual(catalog["totals"]["verses"], 27126)
-        self.assertEqual(catalog["totals"]["tokens"], 555097)
+        self.assertEqual(catalog["version"], "0.1.16-poc")
+        self.assertEqual(catalog["totals"]["books"], 50)
+        self.assertEqual(catalog["totals"]["verses"], 30894)
+        self.assertEqual(catalog["totals"]["tokens"], 619783)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -410,8 +415,10 @@ class GreekPackPipelineTest(unittest.TestCase):
             self.assertEqual(catalog["books"][idx_book]["verses"], exp_vs)
 
             pack = json.loads(gzip.decompress((ASSETS_DATA / f"books/{osis}.json.gz").read_bytes()).decode("utf-8"))
-            grc_src = json.loads((REPO / "vendor/grcbrent" / filename).read_text(encoding="utf-8"))
-            en_src = json.loads((REPO / "vendor/englxxup" / filename).read_text(encoding="utf-8"))
+            grc_dir = "vendor/sblgnt_macula" if osis in NT_BOOKS else "vendor/grcbrent"
+            en_dir = "vendor/drbo" if osis in NT_BOOKS else "vendor/englxxup"
+            grc_src = json.loads((REPO / grc_dir / filename).read_text(encoding="utf-8"))
+            en_src = json.loads((REPO / en_dir / filename).read_text(encoding="utf-8"))
 
             self.assertEqual(len(pack["verses"]), exp_vs)
             self.assertEqual(len(pack["chapters"]), exp_ch)
@@ -488,7 +495,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 555097)
+        self.assertEqual(total_tokens, 619783)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -1442,6 +1449,29 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("2Macc", "2Macc.4.19", 7, "Ἀντιοχεῖς", "Ἀντιοχεύς", "proper noun", "antiochian"),
             ("1Macc", "1Macc.12.48", 8, "Πτολεμαεῖς", "Πτολεμαεύς", "proper noun", "citizen of ptolemais"),
             ("2Macc", "2Macc.13.25", 8, "Πτολεμαεῖς", "Πτολεμαεύς", "proper noun", "citizen of ptolemais"),
+            ("Matt", "Matt.1.1", 3, "χριστοῦ", "χριστός", "adjective", "anointed"),
+            ("Matt", "Matt.2.23", 15, "Ναζωραῖος", "Ναζωραῖος", "proper noun", "nazorean"),
+            ("Matt", "Matt.3.7", 4, "Φαρισαίων", "Φαρισαῖος", "proper noun", "pharisee"),
+            ("Matt", "Matt.3.7", 6, "Σαδδουκαίων", "Σαδδουκαῖος", "proper noun", "sadducee"),
+            ("Matt", "Matt.6.11", 4, "ἐπιούσιον", "ἐπιούσιος", "adjective", "supersubstantial"),
+            ("Matt", "Matt.16.18", 7, "Πέτρος", "Πέτρος", "proper noun", "peter"),
+            ("Matt", "Matt.17.20", 6, "ὀλιγοπιστίαν", "ὀλιγοπιστία", "noun", "little faith"),
+            ("Matt", "Matt.22.16", 8, "Ἡρῳδιανῶν", "Ἡρῳδιανοί", "proper noun", "herodians"),
+            ("Matt", "Matt.27.46", 12, "ἠλὶ", "ἠλί", "interjection", "my god"),
+            ("Mark", "Mark.1.24", 6, "Ναζαρηνέ", "Ναζαρηνός", "proper noun", "nazarene"),
+            ("Mark", "Mark.7.11", 11, "Κορβᾶν", "Κορβᾶν", "noun", "corban"),
+            ("Mark", "Mark.12.14", 32, "Καίσαρι", "Καῖσαρ", "proper noun", "caesar"),
+            ("Mark", "Mark.15.1", 22, "Πιλάτῳ", "Πιλᾶτος", "proper noun", "pilate"),
+            ("Luke", "Luke.1.28", 6, "κεχαριτωμένη", "χαριτόω", "verb", "grace"),
+            ("Luke", "Luke.10.33", 0, "Σαμαρίτης", "Σαμαρίτης", "proper noun", "samaritan"),
+            ("Luke", "Luke.11.3", 4, "ἐπιούσιον", "ἐπιούσιος", "adjective", "supersubstantial"),
+            ("Luke", "Luke.13.1", 11, "Γαλιλαίων", "Γαλιλαῖος", "proper noun", "galilean"),
+            ("Luke", "Luke.18.25", 6, "βελόνης", "βελόνη", "noun", "needle"),
+            ("John", "John.1.1", 4, "λόγος", "λόγος", "noun", "word"),
+            ("John", "John.4.9", 16, "Σαμαρίτιδος", "Σαμαρῖτις", "proper noun", "samaritan woman"),
+            ("John", "John.11.48", 11, "Ῥωμαῖοι", "Ῥωμαῖος", "proper noun", "roman"),
+            ("John", "John.14.16", 6, "παράκλητον", "παράκλητος", "noun", "advocate"),
+            ("John", "John.18.33", 20, "Ἰουδαίων", "Ἰουδαῖος", "proper noun", "jew, judean"),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]
@@ -1507,6 +1537,8 @@ class GreekPackPipelineTest(unittest.TestCase):
         books = {osis: load_book_verses(osis) for osis, *_ in BOOKS}
         unexpected = []
         for osis, verses in books.items():
+            if osis in NT_BOOKS:
+                continue
             for vid, verse in verses.items():
                 greek_text = verse["greek"]
                 matches = list(GREEK_TOKEN_RE.finditer(greek_text))
@@ -1622,6 +1654,8 @@ class GreekPackPipelineTest(unittest.TestCase):
         self.assertTrue(any(l.startswith("vendor/grcbrent/") for l in scanned_labels))
         self.assertTrue(any(l.startswith("vendor/englxxup/") for l in scanned_labels))
         self.assertTrue(any(l.startswith("vendor/lexicon/") for l in scanned_labels))
+        self.assertTrue(any(l.startswith("vendor/sblgnt_macula/") for l in scanned_labels))
+        self.assertTrue(any(l.startswith("vendor/drbo/") for l in scanned_labels))
 
         for label, payload in json_payloads:
             keys = set(walk_keys(payload))

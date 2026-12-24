@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.15-poc",
-  "scope": "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Full Major Prophets (Isa-Dan) + Full Minor Prophets (Hos-Mal): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) + Ezekiel + Daniel (all 14 Catholic chapters: Theodotion ch. 1-12 incl. Prayer of Azariah & Song of the Three in ch. 3, Susanna ch. 13, Bel & the Dragon ch. 14) + Hosea + Joel + Amos + Obadiah + Jonah + Micah + Nahum + Habakkuk + Zephaniah + Haggai + Zechariah + Malachi + 1 Maccabees + 2 Maccabees — Full 46-book Catholic Old Testament (LXX grcbrent + englxxup)",
+  "version": "0.1.16-poc",
+  "scope": "Full 46-book Catholic Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + New Testament Batch 1: the Four Gospels (Matt, Mark, Luke, John, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 50 of 73 Catholic canon books",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -463,15 +463,55 @@
       "verses": 555,
       "asset": "books/2Macc.json",
       "assetGz": "books/2Macc.json.gz"
+    },
+    {
+      "osis": "Matt",
+      "title": "Matthew",
+      "division": "Gospels",
+      "order": 47,
+      "chapters": 28,
+      "verses": 1068,
+      "asset": "books/Matt.json",
+      "assetGz": "books/Matt.json.gz"
+    },
+    {
+      "osis": "Mark",
+      "title": "Mark",
+      "division": "Gospels",
+      "order": 48,
+      "chapters": 16,
+      "verses": 673,
+      "asset": "books/Mark.json",
+      "assetGz": "books/Mark.json.gz"
+    },
+    {
+      "osis": "Luke",
+      "title": "Luke",
+      "division": "Gospels",
+      "order": 49,
+      "chapters": 24,
+      "verses": 1149,
+      "asset": "books/Luke.json",
+      "assetGz": "books/Luke.json.gz"
+    },
+    {
+      "osis": "John",
+      "title": "John",
+      "division": "Gospels",
+      "order": 50,
+      "chapters": 21,
+      "verses": 878,
+      "asset": "books/John.json",
+      "assetGz": "books/John.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 46,
-    "verses": 27126,
-    "tokens": 555097,
-    "glosses": 13118,
+    "books": 50,
+    "verses": 30894,
+    "tokens": 619783,
+    "glosses": 13589,
     "glossStubs": 0
   }
 }
