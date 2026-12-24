@@ -20,7 +20,7 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 
 | File | SHA-256 |
 |---|---|
-| `vendor/grcbrent/gen_ch1.json` | `e8d948babcd4bcde0c63cfede5c150184cadace5f53e141792af9f7878e9ec4a` |
-| `vendor/englxxup/gen_ch1.json` | `db0d45ad1a95db7acce00d078097da725f2d77120e22dce93aceb2614735f17b` |
-| `vendor/lexicon/gen_ch1_lexicon.json` | `80f9f0fc41c4ab0be7fc37cd4423cb724410a854fe24793a97cf2da1b36280ca` |
+| `vendor/grcbrent/gen.json` | `9d8e1c5c56b865f547cfe3c25a51d7e2ca8b942e04a22679148d43b3e3d26b7a` |
+| `vendor/englxxup/gen.json` | `a3f412898f7e20f56cea0870b129bb0df1678f6f912f7baaace192ed2cc2f5fe` |
+| `vendor/lexicon/gen_lexicon.json` | `4e8dd50e2bb15c5167bcfca18e8731e3d24c52a1afd64a528aa415d4663780cd` |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` |

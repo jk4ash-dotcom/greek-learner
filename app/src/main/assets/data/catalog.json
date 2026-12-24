@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.0-poc",
-  "scope": "Genesis chapter 1 (LXX grcbrent + englxxup)",
+  "version": "0.1.1-poc",
+  "scope": "Genesis chapters 1-50 (LXX grcbrent + englxxup)",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -9,8 +9,8 @@
       "title": "Genesis",
       "division": "Pentateuch",
       "order": 1,
-      "chapters": 1,
-      "verses": 31,
+      "chapters": 50,
+      "verses": 1532,
       "asset": "books/Gen.json",
       "assetGz": "books/Gen.json.gz"
     }
@@ -19,9 +19,9 @@
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
     "books": 1,
-    "verses": 31,
-    "tokens": 742,
-    "glosses": 112,
+    "verses": 1532,
+    "tokens": 32789,
+    "glosses": 2170,
     "glossStubs": 0
   }
 }

@@ -29,8 +29,8 @@ class ShippedCatalogPinTest {
     @Test
     fun buildConfigMatchesScaffoldPin() {
         assertEquals("com.greekpoc.learner", BuildConfig.APPLICATION_ID)
-        assertEquals(1, BuildConfig.VERSION_CODE)
-        assertEquals("0.1.0-poc", BuildConfig.VERSION_NAME)
+        assertEquals(2, BuildConfig.VERSION_CODE)
+        assertEquals("0.1.1-poc", BuildConfig.VERSION_NAME)
     }
 
     @Test
@@ -47,17 +47,18 @@ class ShippedCatalogPinTest {
     }
 
     @Test
-    fun shippedCatalogAndGenesisCh1HaveZeroStubs() = runBlocking {
+    fun shippedCatalogAndGenesisHaveZeroStubs() = runBlocking {
         val repo = openShippedRepo()
-        assertEquals("0.1.0-poc", repo.metaVersion)
+        assertEquals("0.1.1-poc", repo.metaVersion)
         assertEquals(1, repo.catalog.totals.books)
-        assertEquals(31, repo.catalog.totals.verses)
-        assertEquals(742, repo.catalog.totals.tokens)
+        assertEquals(1532, repo.catalog.totals.verses)
+        assertEquals(32789, repo.catalog.totals.tokens)
         assertEquals(0, repo.catalog.totals.glossStubs)
 
         val gen = repo.ensureBook("Gen")
         val glosses = repo.ensureGlosses()
-        assertEquals(31, gen.verses.size)
+        assertEquals(50, gen.chapters.size)
+        assertEquals(1532, gen.verses.size)
         assertEquals(repo.catalog.totals.glosses, glosses.size)
 
         var tokens = 0
@@ -71,6 +72,6 @@ class ShippedCatalogPinTest {
                 assertTrue("Blank primary gloss for ${g.id}", g.primary.isNotBlank())
             }
         }
-        assertEquals(742, tokens)
+        assertEquals(32789, tokens)
     }
 }

@@ -6,15 +6,33 @@ import io
 import json
 import re
 import unicodedata
+from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.0-poc"
+PACK_VERSION = "0.1.1-poc"
+PACK_SCOPE = "Genesis chapters 1-50 (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
+ALLOWED_POS = frozenset(
+    {
+        "noun",
+        "verb",
+        "adjective",
+        "adverb",
+        "pronoun",
+        "article",
+        "preposition",
+        "conjunction",
+        "particle",
+        "numeral",
+        "interjection",
+        "proper noun",
+    }
+)
 
 
 def nfc(text: str) -> str:
-    return unicodedata.normalize("NFC", text)
+    return unicodedata.normalize("NFC", text).replace("\u00ad", "")
 
 
 def deterministic_gzip_bytes(payload: bytes) -> bytes:
@@ -29,15 +47,16 @@ def canonical_json_bytes(obj: object) -> bytes:
 
 
 def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
-    grc_rows = json.loads((repo_root / "vendor/grcbrent/gen_ch1.json").read_text(encoding="utf-8"))
-    en_rows = json.loads((repo_root / "vendor/englxxup/gen_ch1.json").read_text(encoding="utf-8"))
-    lex_bundle = json.loads((repo_root / "vendor/lexicon/gen_ch1_lexicon.json").read_text(encoding="utf-8"))
+    grc_rows = json.loads((repo_root / "vendor/grcbrent/gen.json").read_text(encoding="utf-8"))
+    en_rows = json.loads((repo_root / "vendor/englxxup/gen.json").read_text(encoding="utf-8"))
+    lex_bundle = json.loads((repo_root / "vendor/lexicon/gen_lexicon.json").read_text(encoding="utf-8"))
 
     en_by_key = {(int(r["chapter"]), int(r["verse"])): nfc(r["text"]) for r in en_rows}
     token_analyses = lex_bundle["token_analyses"]
     raw_glosses = lex_bundle["glosses"]
 
     verses = []
+    chapter_verse_ids: dict[int, list[str]] = defaultdict(list)
     used_gloss_ids: set[str] = set()
     total_tokens = 0
 
@@ -59,17 +78,21 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
             gloss_id = analysis["glossId"]
             if gloss_id not in raw_glosses or gloss_id.startswith("stub:"):
                 raise ValueError(f"Missing or stub gloss {gloss_id!r} for {surface!r} in {verse_id}")
+            pos = analysis["pos"]
+            if pos not in ALLOWED_POS:
+                raise ValueError(f"Invalid POS {pos!r} for {surface!r} in {verse_id}")
             used_gloss_ids.add(gloss_id)
             words.append(
                 {
                     "grc": surface,
                     "lemma": nfc(analysis["lemma"]),
-                    "pos": analysis["pos"],
+                    "pos": pos,
                     "glossId": gloss_id,
                 }
             )
             total_tokens += 1
 
+        chapter_verse_ids[ch].append(verse_id)
         verses.append(
             {
                 "id": verse_id,
@@ -86,25 +109,37 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
             }
         )
 
-    glosses = {
-        gid: {
+    glosses = {}
+    for gid in sorted(used_gloss_ids):
+        rg = raw_glosses[gid]
+        g_pos = rg["pos"]
+        if g_pos not in ALLOWED_POS:
+            raise ValueError(f"Invalid gloss POS {g_pos!r} for {gid}")
+        glosses[gid] = {
             "id": gid,
-            "lemma": nfc(raw_glosses[gid]["lemma"]),
-            "pos": raw_glosses[gid]["pos"],
-            "primary": nfc(raw_glosses[gid]["primary"]),
-            "senses": [nfc(s) for s in raw_glosses[gid]["senses"]],
-            "definition": nfc(raw_glosses[gid]["definition"]),
-            "source": raw_glosses[gid]["source"],
-            "strong": raw_glosses[gid].get("strong", ""),
+            "lemma": nfc(rg["lemma"]),
+            "pos": g_pos,
+            "primary": nfc(rg["primary"]),
+            "senses": [nfc(s) for s in rg["senses"]],
+            "definition": nfc(rg["definition"]),
+            "source": nfc(rg["source"]),
+            "strong": nfc(rg.get("strong", "")),
         }
-        for gid in sorted(used_gloss_ids)
-    }
+
+    chapters = [
+        {
+            "book": "Gen",
+            "chapter": ch,
+            "verseIds": chapter_verse_ids[ch],
+        }
+        for ch in sorted(chapter_verse_ids)
+    ]
 
     gen_pack = {
         "meta": {
             "name": PACK_NAME,
             "version": PACK_VERSION,
-            "scope": "Genesis chapter 1 (LXX grcbrent + englxxup)",
+            "scope": PACK_SCOPE,
             "book": "Gen",
             "title": "Genesis",
             "division": "Pentateuch",
@@ -117,24 +152,18 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 "license": "Public Domain",
             },
             "glosses": {
-                "source": "STEPBible TBESG (CC BY 4.0) + Dodson (CC0 1.0) + Abbott-Smith (PD)",
+                "source": "STEPBible TBESG (CC BY 4.0) + Dodson (CC0 1.0) + Abbott-Smith (PD) + Curated Genesis LXX (PD)",
                 "license": "CC BY 4.0 / CC0 1.0 / Public Domain",
             },
         },
-        "chapters": [
-            {
-                "book": "Gen",
-                "chapter": 1,
-                "verseIds": [v["id"] for v in verses],
-            }
-        ],
+        "chapters": chapters,
         "verses": verses,
     }
 
     catalog = {
         "name": PACK_NAME,
         "version": PACK_VERSION,
-        "scope": "Genesis chapter 1 (LXX grcbrent + englxxup)",
+        "scope": PACK_SCOPE,
         "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
         "books": [
             {
@@ -142,7 +171,7 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 "title": "Genesis",
                 "division": "Pentateuch",
                 "order": 1,
-                "chapters": 1,
+                "chapters": len(chapters),
                 "verses": len(verses),
                 "asset": "books/Gen.json",
                 "assetGz": "books/Gen.json.gz",
@@ -193,7 +222,7 @@ def main() -> int:
     repo_root = Path(__file__).resolve().parents[2]
     out_dir = args.out if args.out is not None else repo_root / "app/src/main/assets/data"
     shas = build_pack(repo_root, out_dir)
-    print(json.dumps(shas, indent=2))
+    print(json.dumps(shas, indent=2, sort_keys=True))
     return 0
 
 
