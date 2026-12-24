@@ -13,6 +13,8 @@ PACK_NAME = "Greek Learner (POC)"
 PACK_VERSION = "0.1.3-poc"
 PACK_SCOPE = "Full Pentateuch: Genesis 1-50 + Exodus 1-40 + Leviticus 1-27 + Numbers 1-36 + Deuteronomy 1-34 (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
+INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
+SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({"Gen.46.31:27"})
 ALLOWED_POS = frozenset(
     {
         "noun",
@@ -39,7 +41,14 @@ BOOKS = [
 
 
 def nfc(text: str) -> str:
-    return unicodedata.normalize("NFC", text).replace("\u00ad", "")
+    return INVISIBLE_FORMAT_RE.sub("", unicodedata.normalize("NFC", text))
+
+
+def is_capitalized(text: str) -> bool:
+    for ch in text:
+        if ch.isalpha():
+            return ch.isupper()
+    return False
 
 
 def deterministic_gzip_bytes(payload: bytes) -> bytes:
@@ -58,6 +67,11 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
     token_analyses = lex_bundle["token_analyses"]
     verse_overrides = lex_bundle.get("verse_overrides", {})
     raw_glosses = lex_bundle["glosses"]
+
+    for override_key, override in verse_overrides.items():
+        expected_surface = override.get("surface")
+        if not isinstance(expected_surface, str) or not expected_surface.strip():
+            raise ValueError(f"Verse override at {override_key} must specify non-empty 'surface'")
 
     books_dir = out_data_dir / "books"
     books_dir.mkdir(parents=True, exist_ok=True)
@@ -93,7 +107,9 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 override = verse_overrides.get(override_key)
                 if override is not None:
                     expected_surface = override.get("surface")
-                    if expected_surface is not None and nfc(expected_surface) != surface:
+                    if not isinstance(expected_surface, str) or not expected_surface.strip():
+                        raise ValueError(f"Verse override at {override_key} must specify non-empty 'surface'")
+                    if nfc(expected_surface) != surface:
                         raise ValueError(
                             f"Verse override surface mismatch at {override_key}: expected {expected_surface!r}, got {surface!r}"
                         )
@@ -109,6 +125,12 @@ def build_pack(repo_root: Path, out_data_dir: Path) -> dict[str, str]:
                 pos = analysis["pos"]
                 if pos not in ALLOWED_POS:
                     raise ValueError(f"Invalid POS {pos!r} for {surface!r} in {verse_id}")
+                if (
+                    pos == "proper noun"
+                    and not is_capitalized(surface)
+                    and override_key not in SOURCE_LOWERCASE_PROPER_OVERRIDES
+                ):
+                    raise ValueError(f"Lowercase token {surface!r} resolved to proper noun in {override_key}")
                 gloss_pos = raw_glosses[gloss_id]["pos"]
                 if pos != gloss_pos:
                     raise ValueError(

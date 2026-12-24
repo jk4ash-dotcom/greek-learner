@@ -2,16 +2,25 @@ import gzip
 import hashlib
 import json
 import re
+import shutil
 import tempfile
 import unicodedata
 import unittest
 from pathlib import Path
 
-from build_greek_pack import ALLOWED_POS, BOOKS, build_pack
+from build_greek_pack import (
+    ALLOWED_POS,
+    BOOKS,
+    INVISIBLE_FORMAT_RE,
+    SOURCE_LOWERCASE_PROPER_OVERRIDES,
+    build_pack,
+    is_capitalized,
+)
 
 REPO = Path(__file__).resolve().parents[2]
 ASSETS_DATA = REPO / "app/src/main/assets/data"
 VERSE_MAP = REPO / "vendor/verse_map_mt_lxx_vulgate.json"
+README_PATH = REPO / "README.md"
 FORBIDDEN_KEYS = {"@ln", "@domain", "ln", "domain", "marble_domain", "semantic_domain"}
 FORBIDDEN_PROVENANCE = re.compile(
     r"\b(?:CC-BY-SA|CC BY-SA|CC-BY-NC|CC BY-NC|CATSS|CCAT|MorphGNT|lxx-morph|lxx-swete)\b",
@@ -23,6 +32,7 @@ FORBIDDEN_AGENT_LEAKS = re.compile(
 )
 CYRILLIC_RE = re.compile(r"[\u0400-\u04FF]")
 TRAILING_HYPHEN_RE = re.compile(r"\w-\s*$")
+README_GLOSSES_RE = re.compile(r"([0-9,]+)\s+glosses")
 NON_VERB_EIN_LEMMAS = frozenset({"ἵν", "εἰς", "τρεῖς"})
 EXPECTED_BOOKS = [
     ("Gen", "gen.json", 50, 1532, 32789),
@@ -94,7 +104,11 @@ class GreekPackPipelineTest(unittest.TestCase):
             self.assertEqual(len(pack["verses"]), exp_vs)
             self.assertEqual(len(pack["chapters"]), exp_ch)
             self.assertEqual([c["chapter"] for c in pack["chapters"]], list(range(1, exp_ch + 1)))
-            self.assertEqual(sum(len(c["verseIds"]) for c in pack["chapters"]), exp_vs)
+
+            grc_src = sorted(grc_src, key=lambda r: (int(r["chapter"]), int(r["verse"])))
+            en_src = sorted(en_src, key=lambda r: (int(r["chapter"]), int(r["verse"])))
+            self.assertEqual(len(grc_src), exp_vs)
+            self.assertEqual(len(en_src), exp_vs)
 
             book_tokens = 0
             for idx, verse in enumerate(pack["verses"]):
@@ -131,6 +145,16 @@ class GreekPackPipelineTest(unittest.TestCase):
         self.assertEqual(total_tokens, 124640)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
+
+        readme_text = README_PATH.read_text(encoding="utf-8")
+        m_gl = README_GLOSSES_RE.search(readme_text)
+        self.assertIsNotNone(m_gl, "README.md must state shipped gloss count")
+        readme_glosses = int(m_gl.group(1).replace(",", ""))
+        self.assertEqual(
+            readme_glosses,
+            len(glosses),
+            f"README.md gloss count ({readme_glosses}) != shipped gloss count ({len(glosses)})",
+        )
 
     def test_no_duplicate_lemmas_and_curated_gloss_guards(self):
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -209,7 +233,10 @@ class GreekPackPipelineTest(unittest.TestCase):
             "κρέας": "flesh",
             "κανοῦν": "basket",
             "ἄρσην": "male",
-            "ταώς": "peacock",
+            "σάπφειρος": "sapphire",
+            "κέδρος": "cedar",
+            "δορκάς": "gazelle",
+            "πόντος": "sea",
         }
         for lemma, substr in expected_substrs.items():
             self.assertIn(lemma, by_lemma, f"Missing curated lemma {lemma}")
@@ -235,22 +262,71 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("Gen", "Gen.17.9", 11, "διατηρήσεις", "διατηρέω", "verb", "keep"),
             ("Gen", "Gen.17.10", 5, "διατηρήσεις", "διατηρέω", "verb", "keep"),
             ("Gen", "Gen.18.19", 3, "συντάξει", "συντάσσω", "verb", "direct"),
+            ("Gen", "Gen.18.24", 10, "ἀνήσεις", "ἀνίημι", "verb", "leave"),
+            ("Gen", "Gen.22.21", 12, "Σύρων", "Σύρος", "proper noun", "syrian"),
+            ("Gen", "Gen.24.16", 6, "ὄψει", "ὄψις", "noun", "appearance"),
+            ("Gen", "Gen.24.57", 3, "Καλέσωμεν", "καλέω", "verb", "call"),
+            ("Gen", "Gen.26.7", 36, "ὄψει", "ὄψις", "noun", "appearance"),
+            ("Gen", "Gen.29.17", 3, "Λείας", "Λεία", "proper noun", "leah"),
+            ("Gen", "Gen.29.17", 14, "ὄψει", "ὄψις", "noun", "appearance"),
+            ("Gen", "Gen.29.29", 6, "Βαλλὰν", "Βαλλά", "proper noun", "bilhah"),
+            ("Gen", "Gen.30.4", 3, "Βαλλὰν", "Βαλλά", "proper noun", "bilhah"),
             ("Gen", "Gen.31.50", 1, "ταπεινώσεις", "ταπεινόω", "verb", "humble"),
+            ("Gen", "Gen.35.22", 14, "Βαλλὰς", "Βαλλά", "proper noun", "bilhah"),
+            ("Gen", "Gen.35.25", 2, "Βαλλᾶς", "Βαλλά", "proper noun", "bilhah"),
+            ("Gen", "Gen.36.2", 21, "Ἀνὰ", "Ἀνά", "proper noun", "anah"),
+            ("Gen", "Gen.36.10", 9, "Ἀδὰς", "Ἀδά", "proper noun", "adah"),
+            ("Gen", "Gen.36.28", 4, "Ὧς", "Ὧς", "proper noun", "uz"),
+            ("Gen", "Gen.37.2", 22, "Βαλλᾶς", "Βαλλά", "proper noun", "bilhah"),
+            ("Gen", "Gen.38.29", 0, "Ὡς", "ὡς", "adverb", "as"),
+            ("Gen", "Gen.39.6", 31, "ὄψει", "ὄψις", "noun", "appearance"),
+            ("Gen", "Gen.41.21", 18, "ὄψεις", "ὄψις", "noun", "appearance"),
             ("Gen", "Gen.41.30", 17, "ἀναλώσει", "ἀναλίσκω", "verb", "consume"),
             ("Gen", "Gen.43.2", 4, "καταφαγεῖν", "κατεσθίω", "verb", "devour"),
             ("Gen", "Gen.45.10", 1, "κατοικήσεις", "κατοικέω", "verb", "dwell"),
+            ("Gen", "Gen.46.25", 2, "Βαλλὰς", "Βαλλά", "proper noun", "bilhah"),
             ("Gen", "Gen.49.13", 2, "κατοικήσει", "κατοικέω", "verb", "dwell"),
+            ("Exo", "Exo.1.11", 20, "Πειθὼ", "Πειθώ", "proper noun", "pithom"),
+            ("Exo", "Exo.1.11", 24, "Ὢν", "Ὤν", "proper noun", "on"),
+            ("Exo", "Exo.3.14", 19, "Ὢν", "εἰμί", "verb", "be"),
+            ("Exo", "Exo.6.1", 6, "ὄψει", "ὁράω", "verb", "see"),
             ("Exo", "Exo.7.4", 27, "ἐκδικήσει", "ἐκδίκησις", "noun", "vengeance"),
+            ("Exo", "Exo.15.5", 0, "Πόντῳ", "πόντος", "noun", "sea"),
+            ("Exo", "Exo.23.11", 6, "ἀνήσεις", "ἀνίημι", "verb", "leave"),
+            ("Exo", "Exo.24.10", 19, "σαπφείρου", "σάπφειρος", "noun", "sapphire"),
+            ("Exo", "Exo.33.11", 24, "Ναυὴ", "Ναυή", "proper noun", "nun"),
+            ("Exo", "Exo.33.23", 6, "ὄψει", "ὁράω", "verb", "see"),
+            ("Exo", "Exo.34.13", 11, "ἄλση", "ἄλσος", "noun", "grove"),
+            ("Lev", "Lev.13.45", 26, "κεκλήσεται", "καλέω", "verb", "call"),
+            ("Lev", "Lev.16.27", 27, "ταὶ", "καί", "conjunction", "and"),
             ("Num", "Num.10.35", 3, "καταπαύσει", "κατάπαυσις", "noun", "rest"),
+            ("Num", "Num.11.8", 18, "ἥψουν", "ἕψω", "verb", "boil"),
+            ("Num", "Num.12.5", 25, "ἐκλήθησαν", "καλέω", "verb", "call"),
+            ("Num", "Num.23.13", 15, "ὄψει", "ὁράω", "verb", "see"),
+            ("Num", "Num.23.13", 23, "ὄψει", "ὁράω", "verb", "see"),
+            ("Num", "Num.24.6", 16, "κέδροι", "κέδρος", "noun", "cedar"),
+            ("Num", "Num.26.42", 6, "Βαλὲ", "Βαλέ", "proper noun", "bela"),
+            ("Num", "Num.26.44", 4, "Βαλὲ", "Βαλέ", "proper noun", "bela"),
+            ("Num", "Num.30.17", 20, "ἐ", "ἐν", "preposition", "in"),
+            ("Deut", "Deut.1.33", 10, "ὁδηγῶν", "ὁδηγέω", "verb", "guide"),
+            ("Deut", "Deut.7.5", 15, "ἄλση", "ἄλσος", "noun", "grove"),
+            ("Deut", "Deut.12.3", 12, "ἄλση", "ἄλσος", "noun", "grove"),
             ("Deut", "Deut.12.10", 17, "καταπαύσει", "καταπαύω", "verb", "keep"),
+            ("Deut", "Deut.12.22", 3, "δορκὰς", "δορκάς", "noun", "gazelle"),
+            ("Deut", "Deut.17.6", 5, "τρισὶ", "τρεῖς", "numeral", "three"),
+            ("Deut", "Deut.17.11", 9, "εἴπωσί", "λέγω", "verb", "say"),
+            ("Deut", "Deut.18.20", 5, "ἀσεβήσῃ", "ἀσεβέω", "verb", "impiously"),
             ("Deut", "Deut.23.17", 11, "θλίψεις", "θλίβω", "verb", "press"),
             ("Deut", "Deut.28.52", 29, "θλίψει", "θλίβω", "verb", "press"),
             ("Deut", "Deut.28.53", 23, "θλίψει", "θλῖψις", "noun", "pressure"),
             ("Deut", "Deut.28.53", 26, "θλίψει", "θλίβω", "verb", "press"),
             ("Deut", "Deut.28.57", 32, "θλίψει", "θλῖψις", "noun", "pressure"),
             ("Deut", "Deut.28.57", 35, "θλίψει", "θλίβω", "verb", "press"),
+            ("Deut", "Deut.31.8", 7, "ἀνήσει", "ἀνίημι", "verb", "leave"),
             ("Deut", "Deut.31.17", 28, "θλίψεις", "θλῖψις", "noun", "pressure"),
             ("Deut", "Deut.32.43", 30, "ἐκδικήσει", "ἐκδικέω", "verb", "avenge"),
+            ("Deut", "Deut.32.52", 1, "ὄψει", "ὁράω", "verb", "see"),
+            ("Deut", "Deut.34.7", 17, "ἐφθάρησαν", "φθείρω", "verb", "destroy"),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]
@@ -288,24 +364,55 @@ class GreekPackPipelineTest(unittest.TestCase):
             if g["primary"].strip().lower().startswith("to "):
                 self.assertEqual(g["pos"], "verb", f"Verb gloss {gid} ({g['lemma']}) tagged {g['pos']!r}")
 
+        lex = json.loads((REPO / "vendor/lexicon/lexicon.json").read_text(encoding="utf-8"))
+        for surf, entry in lex["token_analyses"].items():
+            if not is_capitalized(surf):
+                self.assertNotEqual(
+                    entry["pos"],
+                    "proper noun",
+                    f"Lowercase token_analyses key {surf!r} tagged proper noun",
+                )
+
         for osis, verses in books.items():
             for vid, verse in verses.items():
-                for w in verse["words"]:
+                for idx, w in enumerate(verse["words"]):
+                    override_key = f"{vid}:{idx}"
+                    if not is_capitalized(w["grc"]) and override_key not in SOURCE_LOWERCASE_PROPER_OVERRIDES:
+                        self.assertNotEqual(
+                            w["pos"],
+                            "proper noun",
+                            f"Lowercase token {w['grc']!r} in {override_key} tagged proper noun",
+                        )
                     sp = strip_diacritics(w["grc"])
                     if sp.endswith(("ειν", "σθαι")) and w["pos"] != "proper noun" and w["lemma"] not in NON_VERB_EIN_LEMMAS:
                         self.assertEqual(w["pos"], "verb", f"Infinitive-like token {w['grc']} in {vid} tagged {w['pos']!r}")
 
-    def test_zero_cyrillic_and_zero_soft_hyphens_in_assets_and_vendor(self):
+    def test_verse_override_requires_non_empty_surface(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            scratch_repo = Path(tmp) / "repo"
+            shutil.copytree(REPO / "vendor", scratch_repo / "vendor")
+            lex_path = scratch_repo / "vendor/lexicon/lexicon.json"
+            lex = json.loads(lex_path.read_text(encoding="utf-8"))
+            first_key = next(iter(lex["verse_overrides"]))
+            del lex["verse_overrides"][first_key]["surface"]
+            lex_path.write_text(json.dumps(lex, ensure_ascii=False), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                build_pack(scratch_repo, Path(tmp) / "out")
+
+    def test_zero_cyrillic_and_zero_invisible_format_chars_in_assets_and_vendor(self):
         raw_cat = (ASSETS_DATA / "catalog.json").read_text(encoding="utf-8")
-        self.assertNotIn("\u00ad", raw_cat, "Soft hyphen U+00AD found in catalog.json")
+        self.assertIsNone(INVISIBLE_FORMAT_RE.search(raw_cat), "Invisible format char found in catalog.json")
         self.assertIsNone(CYRILLIC_RE.search(raw_cat), "Cyrillic character found in catalog.json")
         for rel in [f"books/{osis}.json.gz" for osis, *_ in BOOKS] + ["glosses.json.gz"]:
             raw = gzip.decompress((ASSETS_DATA / rel).read_bytes()).decode("utf-8")
-            self.assertNotIn("\u00ad", raw, f"Soft hyphen U+00AD found in {rel}")
+            self.assertIsNone(INVISIBLE_FORMAT_RE.search(raw), f"Invisible format char found in {rel}")
             self.assertIsNone(CYRILLIC_RE.search(raw), f"Cyrillic character found in {rel}")
         for vendor_json in sorted((REPO / "vendor").rglob("*.json")):
             raw = vendor_json.read_text(encoding="utf-8")
-            self.assertNotIn("\u00ad", raw, f"Soft hyphen U+00AD found in {vendor_json.relative_to(REPO)}")
+            self.assertIsNone(
+                INVISIBLE_FORMAT_RE.search(raw),
+                f"Invisible format char found in {vendor_json.relative_to(REPO)}",
+            )
             self.assertIsNone(CYRILLIC_RE.search(raw), f"Cyrillic character found in {vendor_json.relative_to(REPO)}")
 
     def test_polytonic_greek_nfc_preserved(self):

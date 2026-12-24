@@ -30,5 +30,5 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/lev.json` | `01e9e378cef20273198b5b12f152374e544c973debf25e94df81ba05aaaeaeb2` | Leviticus 1–27 English companion |
 | `vendor/englxxup/num.json` | `ecde67597434ffb192ef24a639c249714491b65b653fc07692b5f45d5e9ac1e3` | Numbers 1–36 English companion |
 | `vendor/englxxup/deut.json` | `58be2ecc113097ea8bf099fdcfa6beca73a6be15eca462718969b61ba0c3fd50` | Deuteronomy 1–34 English companion |
-| `vendor/lexicon/lexicon.json` | `e876c33a6419238ee566add0c2d5e623feaf3db4bcb189671cd8bc87ed4c0341` | Full curated Pentateuch lexicon (13,903 token analyses, 6 verse overrides, 4,418 glosses) |
+| `vendor/lexicon/lexicon.json` | `341092a8b6b285e90f9dcbdab7a402e3af8d71be711a9c63ed5a1a5b06cc751e` | Full curated Pentateuch lexicon (13,900 token analyses, 19 verse overrides, 4,415 glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |

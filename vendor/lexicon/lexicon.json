@@ -9,9 +9,9 @@
   ],
   "token_analyses": {
     "Αδαρί": {
-      "lemma": "Ἄδαρ",
-      "pos": "noun",
-      "glossId": "tbesg:G6135"
+      "lemma": "Ἀδαρί",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αδαρι"
     },
     "Αδὰμ": {
       "lemma": "Ἀδάμ",
@@ -379,19 +379,19 @@
       "glossId": "lxx:proper:βαλλα"
     },
     "Βαλλὰν": {
-      "lemma": "βάλλω",
-      "pos": "verb",
-      "glossId": "tbesg:G0906"
+      "lemma": "Βαλλά",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:βαλλα"
     },
     "Βαλλὰς": {
-      "lemma": "βάλλω",
-      "pos": "verb",
-      "glossId": "tbesg:G0906"
+      "lemma": "Βαλλά",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:βαλλα"
     },
     "Βαλλᾶς": {
-      "lemma": "βάλλω",
-      "pos": "verb",
-      "glossId": "tbesg:G0906"
+      "lemma": "Βαλλά",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:βαλλα"
     },
     "Βαλὰ": {
       "lemma": "Βαλά",
@@ -404,9 +404,9 @@
       "glossId": "tbesg:G0904"
     },
     "Βαλὲ": {
-      "lemma": "βάλλω",
-      "pos": "verb",
-      "glossId": "tbesg:G0906"
+      "lemma": "Βαλέ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:βαλε"
     },
     "Βαμὼθ": {
       "lemma": "Βαμώθ",
@@ -629,9 +629,9 @@
       "glossId": "lxx:proper:γαδ"
     },
     "Γάζης": {
-      "lemma": "γάζα",
-      "pos": "noun",
-      "glossId": "tbesg:G1047"
+      "lemma": "Γάζα",
+      "pos": "proper noun",
+      "glossId": "tbesg:G1048"
     },
     "Γέραρα": {
       "lemma": "Γέραρα",
@@ -1014,14 +1014,14 @@
       "glossId": "lxx:proper:δαν"
     },
     "Δασά": {
-      "lemma": "δάσος",
-      "pos": "noun",
-      "glossId": "tbesg:G6782"
+      "lemma": "Δασά",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:δασα"
     },
     "Δασὴ": {
-      "lemma": "δάσος",
-      "pos": "noun",
-      "glossId": "tbesg:G6782"
+      "lemma": "Δασή",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:δαση"
     },
     "Δείνα": {
       "lemma": "Δεῖνα",
@@ -1249,14 +1249,14 @@
       "glossId": "tbesg:G1487"
     },
     "Εἰράς": {
-      "lemma": "εἰρ",
-      "pos": "noun",
-      "glossId": "tbesg:G7064"
+      "lemma": "Εἰράς",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ειρασ"
     },
     "Εἰρὰς": {
-      "lemma": "εἰρ",
-      "pos": "noun",
-      "glossId": "tbesg:G7064"
+      "lemma": "Εἰράς",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ειρασ"
     },
     "Εἰρὼθ": {
       "lemma": "Εἰρώθ",
@@ -1664,9 +1664,9 @@
       "glossId": "lxx:proper:θαμαρ"
     },
     "Θάρσεις": {
-      "lemma": "θαρσείς",
-      "pos": "noun",
-      "glossId": "tbesg:G7642"
+      "lemma": "Θαρσίς",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:θαρσισ"
     },
     "Θάῤῥα": {
       "lemma": "Θάρρα",
@@ -1934,9 +1934,9 @@
       "glossId": "tbesg:G2564"
     },
     "Καλέσωμεν": {
-      "lemma": "Καλέσωμεν",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:καλεσωμεν"
+      "lemma": "καλέω",
+      "pos": "verb",
+      "glossId": "tbesg:G2564"
     },
     "Καμουὴλ": {
       "lemma": "Καμουήλ",
@@ -2299,24 +2299,24 @@
       "glossId": "lxx:proper:λαωμειμ"
     },
     "Λεία": {
-      "lemma": "λεῖος",
-      "pos": "adjective",
-      "glossId": "tbesg:G3006"
+      "lemma": "Λεία",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:λεια"
     },
     "Λείαν": {
-      "lemma": "Λείαν",
+      "lemma": "Λεία",
       "pos": "proper noun",
-      "glossId": "lxx:proper:λειαν"
+      "glossId": "lxx:proper:λεια"
     },
     "Λείας": {
-      "lemma": "λεῖος",
-      "pos": "adjective",
-      "glossId": "tbesg:G3006"
+      "lemma": "Λεία",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:λεια"
     },
     "Λείᾳ": {
-      "lemma": "λεῖος",
-      "pos": "adjective",
-      "glossId": "tbesg:G3006"
+      "lemma": "Λεία",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:λεια"
     },
     "Λεβωνᾶ": {
       "lemma": "Λεβωνᾶ",
@@ -2499,9 +2499,9 @@
       "glossId": "lxx:proper:μααλα"
     },
     "Μαγδώλου": {
-      "lemma": "μάγδωλος",
-      "pos": "noun",
-      "glossId": "tbesg:G20648"
+      "lemma": "Μάγδωλος",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:μαγδωλοσ"
     },
     "Μαγεδιὴλ": {
       "lemma": "Μαγεδιήλ",
@@ -2579,9 +2579,9 @@
       "glossId": "lxx:proper:μαδαλ"
     },
     "Μαελὲθ": {
-      "lemma": "μαελέθ",
+      "lemma": "Μαελέθ",
       "pos": "proper noun",
-      "glossId": "tbesg:G8225"
+      "glossId": "lxx:proper:μαελεθ"
     },
     "Μαζὰρ": {
       "lemma": "Μαζάρ",
@@ -3204,14 +3204,14 @@
       "glossId": "lxx:proper:ναμραμ"
     },
     "Ναυή": {
-      "lemma": "ναῦς",
-      "pos": "noun",
-      "glossId": "tbesg:G3491"
+      "lemma": "Ναυή",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ναυη"
     },
     "Ναυὴ": {
-      "lemma": "ναῦς",
-      "pos": "noun",
-      "glossId": "tbesg:G3491"
+      "lemma": "Ναυή",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ναυη"
     },
     "Ναυῆ": {
       "lemma": "Ναυή",
@@ -3579,9 +3579,9 @@
       "glossId": "lxx:proper:πατροσωνιειμ"
     },
     "Πειθὼ": {
-      "lemma": "πείθω",
-      "pos": "verb",
-      "glossId": "tbesg:G3982"
+      "lemma": "Πειθώ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:πειθω"
     },
     "Πειρασμὸς": {
       "lemma": "πειρασμός",
@@ -3814,9 +3814,9 @@
       "glossId": "tbesg:G4159"
     },
     "Πόντῳ": {
-      "lemma": "Πόντος",
-      "pos": "proper noun",
-      "glossId": "tbesg:G4195"
+      "lemma": "πόντος",
+      "pos": "noun",
+      "glossId": "lxx:curated:ποντοσ"
     },
     "Πότισόν": {
       "lemma": "Πότισόν",
@@ -3934,9 +3934,9 @@
       "glossId": "tbesg:G4604"
     },
     "Σίκιμα": {
-      "lemma": "σίκιμα",
+      "lemma": "Σίκιμα",
       "pos": "proper noun",
-      "glossId": "tbesg:G9078"
+      "glossId": "lxx:proper:σικιμα"
     },
     "Σίν": {
       "lemma": "Σίν",
@@ -3985,8 +3985,8 @@
     },
     "Σαβὲκ": {
       "lemma": "σαβέκ",
-      "pos": "proper noun",
-      "glossId": "tbesg:G9045"
+      "pos": "noun",
+      "glossId": "lxx:curated:σαβεκ"
     },
     "Σαθοὺρ": {
       "lemma": "Σαθούρ",
@@ -4734,9 +4734,9 @@
       "glossId": "lxx:proper:σωφαν"
     },
     "Σωφὰρ": {
-      "lemma": "σωφάρ",
+      "lemma": "Σωφάρ",
       "pos": "proper noun",
-      "glossId": "tbesg:G9392"
+      "glossId": "lxx:proper:σωφαρ"
     },
     "Σόδομα": {
       "lemma": "Σόδομα",
@@ -4769,9 +4769,9 @@
       "glossId": "lxx:proper:συροσ"
     },
     "Σύρων": {
-      "lemma": "σύρω",
-      "pos": "verb",
-      "glossId": "tbesg:G4951"
+      "lemma": "Σύρος",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:συροσ"
     },
     "Σύρῳ": {
       "lemma": "Σύρος",
@@ -5274,9 +5274,9 @@
       "glossId": "lxx:proper:φιχωλ"
     },
     "Φοίνικες": {
-      "lemma": "φοῖνιξ",
-      "pos": "noun",
-      "glossId": "tbesg:G5404"
+      "lemma": "Φοῖνιξ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:φοινιξ"
     },
     "Φογώρ": {
       "lemma": "Φογώρ",
@@ -5669,14 +5669,14 @@
       "glossId": "lxx:proper:χοδολλογομορ"
     },
     "Χοὺς": {
-      "lemma": "χοῦς",
-      "pos": "noun",
-      "glossId": "tbesg:G9753"
+      "lemma": "Χούς",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:χουσ"
     },
     "Χοῤῥί": {
-      "lemma": "χορρί",
+      "lemma": "Χορρί",
       "pos": "proper noun",
-      "glossId": "tbesg:G9750"
+      "glossId": "lxx:proper:χορρι"
     },
     "Χοῤῥαίου": {
       "lemma": "Χοῤῥαίου",
@@ -5699,9 +5699,9 @@
       "glossId": "lxx:proper:χορραιοσ"
     },
     "Χοῤῥὶ": {
-      "lemma": "χορρί",
+      "lemma": "Χορρί",
       "pos": "proper noun",
-      "glossId": "tbesg:G9750"
+      "glossId": "lxx:proper:χορρι"
     },
     "Χωρήβ": {
       "lemma": "Χωρήβ",
@@ -11104,9 +11104,9 @@
       "glossId": "lxx:curated:δορκασ"
     },
     "δορκὰς": {
-      "lemma": "Δορκάς",
-      "pos": "proper noun",
-      "glossId": "tbesg:G1393"
+      "lemma": "δορκάς",
+      "pos": "noun",
+      "glossId": "lxx:curated:δορκασ"
     },
     "δορὰ": {
       "lemma": "δορά",
@@ -12724,9 +12724,9 @@
       "glossId": "tbesg:G3004"
     },
     "εἴπωσί": {
-      "lemma": "εἴπως",
-      "pos": "particle",
-      "glossId": "tbesg:G1513"
+      "lemma": "λέγω",
+      "pos": "verb",
+      "glossId": "tbesg:G3004"
     },
     "εἴπωσιν": {
       "lemma": "λέγω",
@@ -15430,8 +15430,8 @@
     },
     "κέδροι": {
       "lemma": "κέδρος",
-      "pos": "proper noun",
-      "glossId": "tbesg:G2748"
+      "pos": "noun",
+      "glossId": "lxx:curated:κεδροσ"
     },
     "κέκληκά": {
       "lemma": "καλέω",
@@ -18869,9 +18869,9 @@
       "glossId": "tbesg:G2672"
     },
     "κεκλήσεται": {
-      "lemma": "κλάω",
+      "lemma": "καλέω",
       "pos": "verb",
-      "glossId": "tbesg:G2806"
+      "glossId": "tbesg:G2564"
     },
     "κεκλεμμένον": {
       "lemma": "κλέπτω",
@@ -33364,9 +33364,9 @@
       "glossId": "tbesg:G4537"
     },
     "σαπφείρου": {
-      "lemma": "Σαπφείρα",
-      "pos": "proper noun",
-      "glossId": "abbottsmith:σαπφειρα"
+      "lemma": "σάπφειρος",
+      "pos": "noun",
+      "glossId": "tbesg:G4552"
     },
     "σαρδίου": {
       "lemma": "σάρδιος",
@@ -37303,11 +37303,6 @@
       "pos": "pronoun",
       "glossId": "tbesg:G3778"
     },
-    "ταὶ": {
-      "lemma": "ταώς",
-      "pos": "noun",
-      "glossId": "tbesg:G21219"
-    },
     "ταῖς": {
       "lemma": "ὁ",
       "pos": "article",
@@ -38419,9 +38414,9 @@
       "glossId": "tbesg:G5153"
     },
     "τρισὶ": {
-      "lemma": "τρίς",
-      "pos": "adverb",
-      "glossId": "tbesg:G5151"
+      "lemma": "τρεῖς",
+      "pos": "numeral",
+      "glossId": "tbesg:G5140"
     },
     "τριχίνας": {
       "lemma": "τρίχινος",
@@ -40207,11 +40202,6 @@
       "lemma": "χαμαιλέων",
       "pos": "noun",
       "glossId": "tbesg:G9697"
-    },
-    "χαναὰν": {
-      "lemma": "Χαναάν",
-      "pos": "proper noun",
-      "glossId": "tbesg:G5477"
     },
     "χαράδριον": {
       "lemma": "χαραδριός",
@@ -42924,14 +42914,14 @@
       "glossId": "tbesg:G0435"
     },
     "ἀνήσει": {
-      "lemma": "ἄνω",
-      "pos": "adverb",
-      "glossId": "tbesg:G0507"
+      "lemma": "ἀνίημι",
+      "pos": "verb",
+      "glossId": "tbesg:G0447"
     },
     "ἀνήσεις": {
-      "lemma": "ἄνω",
-      "pos": "adverb",
-      "glossId": "tbesg:G0507"
+      "lemma": "ἀνίημι",
+      "pos": "verb",
+      "glossId": "tbesg:G0447"
     },
     "ἀνίατος": {
       "lemma": "ἀνίατος",
@@ -46869,9 +46859,9 @@
       "glossId": "tbesg:G0764"
     },
     "ἀσεβήσῃ": {
-      "lemma": "ἀσεβής",
-      "pos": "adjective",
-      "glossId": "tbesg:G0765"
+      "lemma": "ἀσεβέω",
+      "pos": "verb",
+      "glossId": "tbesg:G0764"
     },
     "ἀσεβείᾳ": {
       "lemma": "ἀσέβεια",
@@ -48219,9 +48209,9 @@
       "glossId": "tbesg:G0249"
     },
     "ἄλση": {
-      "lemma": "ἅλς",
+      "lemma": "ἄλσος",
       "pos": "noun",
-      "glossId": "tbesg:G0251"
+      "glossId": "tbesg:G6242"
     },
     "ἄλσος": {
       "lemma": "ἄλσος",
@@ -49034,9 +49024,9 @@
       "glossId": "lxx:proper:αδαμ"
     },
     "Ἀδάς": {
-      "lemma": "ᾍδης",
-      "pos": "noun",
-      "glossId": "tbesg:G0086"
+      "lemma": "Ἀδά",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αδα"
     },
     "Ἀδαμὰ": {
       "lemma": "Ἀδαμά",
@@ -49079,14 +49069,14 @@
       "glossId": "lxx:proper:αδαμ"
     },
     "Ἀδὰρ": {
-      "lemma": "Ἄδαρ",
-      "pos": "noun",
-      "glossId": "tbesg:G6135"
+      "lemma": "Ἀδάρ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αδαρ"
     },
     "Ἀδὰς": {
-      "lemma": "ᾍδης",
-      "pos": "noun",
-      "glossId": "tbesg:G0086"
+      "lemma": "Ἀδά",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αδα"
     },
     "Ἀερμών": {
       "lemma": "Ἀερμών",
@@ -49299,9 +49289,9 @@
       "glossId": "lxx:proper:αμραμ"
     },
     "Ἀνά": {
-      "lemma": "ἀνά",
-      "pos": "preposition",
-      "glossId": "tbesg:G0303"
+      "lemma": "Ἀνά",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ανα"
     },
     "Ἀνάβηθι": {
       "lemma": "ἀναβαίνω",
@@ -49429,9 +49419,9 @@
       "glossId": "tbesg:G0485"
     },
     "Ἀνὰ": {
-      "lemma": "ἀνά",
-      "pos": "preposition",
-      "glossId": "tbesg:G0303"
+      "lemma": "Ἀνά",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ανα"
     },
     "Ἀπάραντες": {
       "lemma": "ἀπαίρω",
@@ -49630,8 +49620,8 @@
     },
     "Ἀραβὼθ": {
       "lemma": "Ἀραβώθ",
-      "pos": "noun",
-      "glossId": "tbesg:G6521"
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αραβωθ"
     },
     "Ἀραράτ": {
       "lemma": "Ἀραράτ",
@@ -49669,9 +49659,9 @@
       "glossId": "lxx:proper:αριηλι"
     },
     "Ἀριὴλ": {
-      "lemma": "αριήλ",
-      "pos": "noun",
-      "glossId": "tbesg:G6529"
+      "lemma": "Ἀριήλ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:αριηλ"
     },
     "Ἀριὼχ": {
       "lemma": "Ἀριώχ",
@@ -50120,8 +50110,8 @@
     },
     "Ἄχει": {
       "lemma": "ἄχει",
-      "pos": "proper noun",
-      "glossId": "tbesg:G6636"
+      "pos": "noun",
+      "glossId": "lxx:curated:αχει"
     },
     "Ἄχυρον": {
       "lemma": "ἄχυρον",
@@ -50142,11 +50132,6 @@
       "lemma": "ἅρμα",
       "pos": "noun",
       "glossId": "tbesg:G0716"
-    },
-    "ἐ": {
-      "lemma": "Ἐ",
-      "pos": "proper noun",
-      "glossId": "abbottsmith:ε"
     },
     "ἐάν": {
       "lemma": "ἐάν",
@@ -51614,9 +51599,9 @@
       "glossId": "tbesg:G2564"
     },
     "ἐκλήθησαν": {
-      "lemma": "κλάω",
+      "lemma": "καλέω",
       "pos": "verb",
-      "glossId": "tbesg:G2806"
+      "glossId": "tbesg:G2564"
     },
     "ἐκλήθν": {
       "lemma": "καλέω",
@@ -58659,9 +58644,9 @@
       "glossId": "tbesg:G5351"
     },
     "ἐφθάρησαν": {
-      "lemma": "ἕψω",
+      "lemma": "φθείρω",
       "pos": "verb",
-      "glossId": "tbesg:G7594"
+      "glossId": "tbesg:G5351"
     },
     "ἐφθὸν": {
       "lemma": "ἑφθός",
@@ -62424,9 +62409,9 @@
       "glossId": "lxx:proper:ελχα"
     },
     "Ἑλὼν": {
-      "lemma": "ἕλος",
-      "pos": "noun",
-      "glossId": "tbesg:G7186"
+      "lemma": "Ἑλών",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ελων"
     },
     "Ἑνώς": {
       "lemma": "Ἐνώς",
@@ -63769,9 +63754,9 @@
       "glossId": "tbesg:G0680"
     },
     "ἥψουν": {
-      "lemma": "ἅπτω",
+      "lemma": "ἕψω",
       "pos": "verb",
-      "glossId": "tbesg:G0680"
+      "glossId": "tbesg:G7594"
     },
     "ἦ": {
       "lemma": "ὁ",
@@ -63889,9 +63874,9 @@
       "glossId": "tbesg:G2246"
     },
     "Ἡλὰς": {
-      "lemma": "ἧλος",
-      "pos": "noun",
-      "glossId": "tbesg:G2247"
+      "lemma": "Ἡλάς",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ηλασ"
     },
     "Ἡμάρτοσαν": {
       "lemma": "ἁμαρτάνω",
@@ -64864,9 +64849,9 @@
       "glossId": "lxx:proper:ιαμουν"
     },
     "Ἰαμὶν": {
-      "lemma": "ιαμίν",
-      "pos": "noun",
-      "glossId": "tbesg:G7703"
+      "lemma": "Ἰαμείν",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ιαμειν"
     },
     "Ἰανὴν": {
       "lemma": "Ιανήν",
@@ -65311,7 +65296,7 @@
     "Ἰωβήλ": {
       "lemma": "Ἰωβήλ",
       "pos": "proper noun",
-      "glossId": "tbesg:G7745"
+      "glossId": "lxx:proper:ιωβηλ"
     },
     "Ἰωβὰβ": {
       "lemma": "Ἰωβάβ",
@@ -66169,9 +66154,9 @@
       "glossId": "tbesg:G3594"
     },
     "ὁδηγῶν": {
-      "lemma": "ὁδηγός",
-      "pos": "noun",
-      "glossId": "tbesg:G3595"
+      "lemma": "ὁδηγέω",
+      "pos": "verb",
+      "glossId": "tbesg:G3594"
     },
     "ὁδοιπόροι": {
       "lemma": "ὁδοιπόρος",
@@ -66839,14 +66824,14 @@
       "glossId": "tbesg:G3793"
     },
     "ὄψει": {
-      "lemma": "ὀψέ",
-      "pos": "adverb",
-      "glossId": "tbesg:G3796"
+      "lemma": "ὁράω",
+      "pos": "verb",
+      "glossId": "tbesg:G3708"
     },
     "ὄψεις": {
-      "lemma": "ὀψέ",
-      "pos": "adverb",
-      "glossId": "tbesg:G3796"
+      "lemma": "ὄψις",
+      "pos": "noun",
+      "glossId": "tbesg:G3799"
     },
     "ὄψεσθέ": {
       "lemma": "ὁράω",
@@ -68754,9 +68739,9 @@
       "glossId": "tbesg:G3594"
     },
     "Ὡς": {
-      "lemma": "Ὧς",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:ωσ"
+      "lemma": "ὡς",
+      "pos": "adverb",
+      "glossId": "tbesg:G5613"
     },
     "Ὡσεὶ": {
       "lemma": "ὡσεί",
@@ -69335,13 +69320,13 @@
     },
     "Ῥαθαμᾶ": {
       "lemma": "Ῥαθαμά",
-      "pos": "noun",
-      "glossId": "tbesg:G9005"
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ραθαμα"
     },
     "Ῥαθαμᾷ": {
       "lemma": "Ῥαθαμά",
-      "pos": "noun",
-      "glossId": "tbesg:G9005"
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ραθαμα"
     },
     "Ῥαμεσσὴ": {
       "lemma": "Ῥαμεσσῆ",
@@ -69588,18 +69573,6 @@
       "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
       "strong": "γνωστός|G1110"
     },
-    "abbottsmith:ε": {
-      "id": "abbottsmith:ε",
-      "lemma": "Ἐ",
-      "pos": "proper noun",
-      "primary": "epsilon",
-      "senses": [
-        "epsilon"
-      ],
-      "definition": "epsilon",
-      "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
-      "strong": "Ἐ"
-    },
     "abbottsmith:εκατονταρχησ": {
       "id": "abbottsmith:εκατονταρχησ",
       "lemma": "ἑκατοντάρχης",
@@ -69770,18 +69743,6 @@
       "definition": "to fill; to complete; fulfil",
       "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
       "strong": "πίμπλημι|G4130"
-    },
-    "abbottsmith:σαπφειρα": {
-      "id": "abbottsmith:σαπφειρα",
-      "lemma": "Σαπφείρα",
-      "pos": "proper noun",
-      "primary": "Sapphira",
-      "senses": [
-        "Sapphira"
-      ],
-      "definition": "Sapphira",
-      "source": "Abbott-Smith Manual Greek Lexicon (Public Domain)",
-      "strong": "Σαπφείρα|G4551"
     },
     "abbottsmith:σεμεειν": {
       "id": "abbottsmith:σεμεειν",
@@ -70883,6 +70844,20 @@
       "definition": "lead out or go at the head of a people (Exod 11:8)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": "G6622"
+    },
+    "lxx:curated:αχει": {
+      "id": "lxx:curated:αχει",
+      "lemma": "ἄχει",
+      "pos": "noun",
+      "primary": "reed-grass, sedge",
+      "senses": [
+        "reed-grass",
+        "sedge",
+        "Nile marsh-grass"
+      ],
+      "definition": "reed-grass, sedge along the Nile (Egyptian loanword, Gen 41:2, 18)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
     },
     "lxx:curated:βασκαινω": {
       "id": "lxx:curated:βασκαινω",
@@ -72052,6 +72027,19 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:curated:κεδροσ": {
+      "id": "lxx:curated:κεδροσ",
+      "lemma": "κέδρος",
+      "pos": "noun",
+      "primary": "cedar",
+      "senses": [
+        "cedar",
+        "cedar tree"
+      ],
+      "definition": "cedar tree (LXX Hebrew erez; Num 24:6)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:curated:κεφαλισ": {
       "id": "lxx:curated:κεφαλισ",
       "lemma": "κεφαλίς",
@@ -72861,6 +72849,20 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:curated:ποντοσ": {
+      "id": "lxx:curated:ποντοσ",
+      "lemma": "πόντος",
+      "pos": "noun",
+      "primary": "sea, deep",
+      "senses": [
+        "sea",
+        "deep",
+        "open sea"
+      ],
+      "definition": "the sea, the deep (Exod 15:5)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:curated:πορφυρουσ": {
       "id": "lxx:curated:πορφυρουσ",
       "lemma": "πορφυροῦς",
@@ -73057,6 +73059,19 @@
       "definition": "the seventh-day Sabbath of sacred rest consecrated to the Lord, or a sabbatical year (Hebrew shabbat)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": "G4521"
+    },
+    "lxx:curated:σαβεκ": {
+      "id": "lxx:curated:σαβεκ",
+      "lemma": "σαβέκ",
+      "pos": "noun",
+      "primary": "thicket (Hebrew loanword: sabek)",
+      "senses": [
+        "thicket",
+        "bush"
+      ],
+      "definition": "thicket, tangled bush (transliteration of Hebrew sebak, Gen 22:13)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
     },
     "lxx:curated:σανιδωτοσ": {
       "id": "lxx:curated:σανιδωτοσ",
@@ -73828,6 +73843,32 @@
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
       "strong": ""
     },
+    "lxx:proper:αδαρ": {
+      "id": "lxx:proper:αδαρ",
+      "lemma": "Ἀδάρ",
+      "pos": "proper noun",
+      "primary": "Ard (LXX Adar)",
+      "senses": [
+        "Ard",
+        "Adar"
+      ],
+      "definition": "Ard (LXX Adar), son of Bela (Num 26:44)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
+    "lxx:proper:αδαρι": {
+      "id": "lxx:proper:αδαρι",
+      "lemma": "Ἀδαρί",
+      "pos": "proper noun",
+      "primary": "Ardites (LXX Adari)",
+      "senses": [
+        "Ardites",
+        "Adari"
+      ],
+      "definition": "Ardites (LXX Adari), clan descended from Ard (Num 26:44)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:αερμων": {
       "id": "lxx:proper:αερμων",
       "lemma": "Ἀερμών",
@@ -74368,6 +74409,18 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:proper:ανα": {
+      "id": "lxx:proper:ανα",
+      "lemma": "Ἀνά",
+      "pos": "proper noun",
+      "primary": "Anah",
+      "senses": [
+        "Anah"
+      ],
+      "definition": "Anah, Horite chief in Edom (Gen 36)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:ανιηλ": {
       "id": "lxx:proper:ανιηλ",
       "lemma": "Ἀνιήλ",
@@ -74414,6 +74467,19 @@
       ],
       "definition": "Arabah (biblical proper name in LXX)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
+    "lxx:proper:αραβωθ": {
+      "id": "lxx:proper:αραβωθ",
+      "lemma": "Ἀραβώθ",
+      "pos": "proper noun",
+      "primary": "Araboth (plains of Moab)",
+      "senses": [
+        "Araboth",
+        "plains of Moab"
+      ],
+      "definition": "Araboth, the plains of Moab east of the Jordan (Num 26:3; Deut 34:1)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:αραδ": {
@@ -74498,6 +74564,18 @@
       ],
       "definition": "Proper name in Genesis LXX: Areli (Erasmian: Areeleis).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
+      "strong": ""
+    },
+    "lxx:proper:αριηλ": {
+      "id": "lxx:proper:αριηλ",
+      "lemma": "Ἀριήλ",
+      "pos": "proper noun",
+      "primary": "Areli",
+      "senses": [
+        "Areli"
+      ],
+      "definition": "Areli, son of Gad (Num 26:26)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:αριηλι": {
@@ -75218,6 +75296,18 @@
       ],
       "definition": "Proper name in Genesis LXX: Bela (Erasmian: Bala).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
+      "strong": ""
+    },
+    "lxx:proper:βαλε": {
+      "id": "lxx:proper:βαλε",
+      "lemma": "Βαλέ",
+      "pos": "proper noun",
+      "primary": "Bela",
+      "senses": [
+        "Bela"
+      ],
+      "definition": "Bela, son of Benjamin (Num 26:42, 44)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:βαλι": {
@@ -76072,6 +76162,32 @@
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
       "strong": ""
     },
+    "lxx:proper:δασα": {
+      "id": "lxx:proper:δασα",
+      "lemma": "Δασά",
+      "pos": "proper noun",
+      "primary": "Lasha (LXX Dasa)",
+      "senses": [
+        "Lasha",
+        "Dasa"
+      ],
+      "definition": "Lasha (LXX Dasa), border town of Canaan (Gen 10:19)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
+    "lxx:proper:δαση": {
+      "id": "lxx:proper:δαση",
+      "lemma": "Δασή",
+      "pos": "proper noun",
+      "primary": "Resen (LXX Dase)",
+      "senses": [
+        "Resen",
+        "Dase"
+      ],
+      "definition": "Resen (LXX Dase), Assyrian city between Nineveh and Calah (Gen 10:12)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:δεβλαθαιμ": {
       "id": "lxx:proper:δεβλαθαιμ",
       "lemma": "Δεβλαθαίμ",
@@ -76300,6 +76416,18 @@
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
       "strong": ""
     },
+    "lxx:proper:ειρασ": {
+      "id": "lxx:proper:ειρασ",
+      "lemma": "Εἰράς",
+      "pos": "proper noun",
+      "primary": "Hirah",
+      "senses": [
+        "Hirah"
+      ],
+      "definition": "Hirah the Adullamite, friend of Judah (Gen 38:1, 12)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:ειρωθ": {
       "id": "lxx:proper:ειρωθ",
       "lemma": "Εἰρώθ",
@@ -76490,6 +76618,18 @@
       ],
       "definition": "Helkah / Elcha (biblical proper name in LXX)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
+    "lxx:proper:ελων": {
+      "id": "lxx:proper:ελων",
+      "lemma": "Ἑλών",
+      "pos": "proper noun",
+      "primary": "Elon",
+      "senses": [
+        "Elon"
+      ],
+      "definition": "Elon the Hittite (Gen 26:34)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:εμαθ": {
@@ -77056,6 +77196,18 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:proper:ηλασ": {
+      "id": "lxx:proper:ηλασ",
+      "lemma": "Ἡλάς",
+      "pos": "proper noun",
+      "primary": "Elah",
+      "senses": [
+        "Elah"
+      ],
+      "definition": "Elah, chief of Edom (Gen 36:41)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:ηρωων": {
       "id": "lxx:proper:ηρωων",
       "lemma": "Ἡρώων",
@@ -77162,6 +77314,18 @@
       ],
       "definition": "Proper name in Genesis LXX: Terah (Tharra).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
+      "strong": ""
+    },
+    "lxx:proper:θαρσισ": {
+      "id": "lxx:proper:θαρσισ",
+      "lemma": "Θαρσίς",
+      "pos": "proper noun",
+      "primary": "Tarshish",
+      "senses": [
+        "Tarshish"
+      ],
+      "definition": "Tarshish, son of Javan (Gen 10:4)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:θασοβαν": {
@@ -78052,6 +78216,18 @@
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
       "strong": ""
     },
+    "lxx:proper:ιωβηλ": {
+      "id": "lxx:proper:ιωβηλ",
+      "lemma": "Ἰωβήλ",
+      "pos": "proper noun",
+      "primary": "Jabal",
+      "senses": [
+        "Jabal"
+      ],
+      "definition": "Jabal, son of Lamech and Adah (Gen 4:20)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:ιωσηφ": {
       "id": "lxx:proper:ιωσηφ",
       "lemma": "Ἰωσήφ",
@@ -78157,18 +78333,6 @@
         "Cainan"
       ],
       "definition": "Proper name in Genesis LXX: Cainan (Kainan).",
-      "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
-      "strong": ""
-    },
-    "lxx:proper:καλεσωμεν": {
-      "id": "lxx:proper:καλεσωμεν",
-      "lemma": "Καλέσωμεν",
-      "pos": "proper noun",
-      "primary": "Kalesomen",
-      "senses": [
-        "Kalesomen"
-      ],
-      "definition": "Proper name in Genesis LXX: Kalesomen (Erasmian: Kalesomen).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
       "strong": ""
     },
@@ -78448,16 +78612,16 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:proper:λειαν": {
-      "id": "lxx:proper:λειαν",
-      "lemma": "Λείαν",
+    "lxx:proper:λεια": {
+      "id": "lxx:proper:λεια",
+      "lemma": "Λεία",
       "pos": "proper noun",
       "primary": "Leah",
       "senses": [
         "Leah"
       ],
-      "definition": "Proper name in Genesis LXX: Leah (Erasmian: Leian).",
-      "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
+      "definition": "Leah, elder daughter of Laban and wife of Jacob",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:λενιταισ": {
@@ -78616,6 +78780,18 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:proper:μαγδωλοσ": {
+      "id": "lxx:proper:μαγδωλοσ",
+      "lemma": "Μάγδωλος",
+      "pos": "proper noun",
+      "primary": "Migdol",
+      "senses": [
+        "Migdol"
+      ],
+      "definition": "Migdol, fortress town on the Egyptian frontier (Exod 14:2; Num 33:7)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:μαγεδιηλ": {
       "id": "lxx:proper:μαγεδιηλ",
       "lemma": "Μαγεδιήλ",
@@ -78734,6 +78910,18 @@
       ],
       "definition": "Proper name in Genesis LXX: Madai (Erasmian: Madoi).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
+      "strong": ""
+    },
+    "lxx:proper:μαελεθ": {
+      "id": "lxx:proper:μαελεθ",
+      "lemma": "Μαελέθ",
+      "pos": "proper noun",
+      "primary": "Mahalath",
+      "senses": [
+        "Mahalath"
+      ],
+      "definition": "Mahalath, daughter of Ishmael and wife of Esau (Gen 28:9)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:μαζαρ": {
@@ -79973,6 +80161,18 @@
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
       "strong": ""
     },
+    "lxx:proper:πειθω": {
+      "id": "lxx:proper:πειθω",
+      "lemma": "Πειθώ",
+      "pos": "proper noun",
+      "primary": "Pithom",
+      "senses": [
+        "Pithom"
+      ],
+      "definition": "Pithom, Egyptian store-city built by the Israelites (Exod 1:11)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:πετεφρη": {
       "id": "lxx:proper:πετεφρη",
       "lemma": "Πετεφρῆ",
@@ -80019,6 +80219,18 @@
       ],
       "definition": "Proper name in Genesis LXX: Reuel (Erasmian: Rhagouel).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
+      "strong": ""
+    },
+    "lxx:proper:ραθαμα": {
+      "id": "lxx:proper:ραθαμα",
+      "lemma": "Ῥαθαμά",
+      "pos": "proper noun",
+      "primary": "Rithmah",
+      "senses": [
+        "Rithmah"
+      ],
+      "definition": "Rithmah, Israelite wilderness encampment (Num 33:18-19)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:ραμεσση": {
@@ -81078,6 +81290,18 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:proper:σικιμα": {
+      "id": "lxx:proper:σικιμα",
+      "lemma": "Σίκιμα",
+      "pos": "proper noun",
+      "primary": "Shechem",
+      "senses": [
+        "Shechem"
+      ],
+      "definition": "Shechem, city and territory in Canaan (Gen 48:22)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:σιν": {
       "id": "lxx:proper:σιν",
       "lemma": "Σίν",
@@ -81388,6 +81612,19 @@
       ],
       "definition": "Shuphamites (biblical proper name in LXX)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
+    "lxx:proper:σωφαρ": {
+      "id": "lxx:proper:σωφαρ",
+      "lemma": "Σωφάρ",
+      "pos": "proper noun",
+      "primary": "Zepho (LXX Sophar)",
+      "senses": [
+        "Zepho",
+        "Sophar"
+      ],
+      "definition": "Zepho (LXX Sophar), son of Eliphaz (Gen 36:11, 15, 23)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:ταβεκ": {
@@ -81832,6 +82069,19 @@
       ],
       "definition": "Proper name in Genesis LXX: Phogor (Erasmian: Phogor).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
+      "strong": ""
+    },
+    "lxx:proper:φοινιξ": {
+      "id": "lxx:proper:φοινιξ",
+      "lemma": "Φοῖνιξ",
+      "pos": "proper noun",
+      "primary": "Phoenician",
+      "senses": [
+        "Phoenician",
+        "Sidonian"
+      ],
+      "definition": "Phoenician, inhabitant of Phoenicia (Deut 3:9)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:φοινισσα": {
@@ -82363,6 +82613,30 @@
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
       "strong": ""
     },
+    "lxx:proper:χορρι": {
+      "id": "lxx:proper:χορρι",
+      "lemma": "Χορρί",
+      "pos": "proper noun",
+      "primary": "Hori",
+      "senses": [
+        "Hori"
+      ],
+      "definition": "Hori, son of Lotan (Gen 36:22, 29, 30)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
+    "lxx:proper:χουσ": {
+      "id": "lxx:proper:χουσ",
+      "lemma": "Χούς",
+      "pos": "proper noun",
+      "primary": "Cush",
+      "senses": [
+        "Cush"
+      ],
+      "definition": "Cush, son of Ham (Gen 10:7)",
+      "source": "Curated Pentateuch LXX (PD)",
+      "strong": ""
+    },
     "lxx:proper:χωρηβ": {
       "id": "lxx:proper:χωρηβ",
       "lemma": "Χωρήβ",
@@ -82421,6 +82695,19 @@
       ],
       "definition": "Proper name in Genesis LXX: Omar (Erasmian: Omar).",
       "source": "Curated Genesis LXX (grcbrent / englxxup PD)",
+      "strong": ""
+    },
+    "lxx:proper:ων": {
+      "id": "lxx:proper:ων",
+      "lemma": "Ὤν",
+      "pos": "proper noun",
+      "primary": "On (Heliopolis)",
+      "senses": [
+        "On",
+        "Heliopolis"
+      ],
+      "definition": "On (Heliopolis), Egyptian city (Exod 1:11)",
+      "source": "Curated Pentateuch LXX (PD)",
       "strong": ""
     },
     "lxx:proper:ωρ": {
@@ -84476,7 +84763,7 @@
       "id": "tbesg:G0447",
       "lemma": "ἀνίημι",
       "pos": "verb",
-      "primary": "to loosen/leave",
+      "primary": "to leave, let go, spare, forsake",
       "senses": [
         "to loosen/leave"
       ],
@@ -85861,7 +86148,7 @@
       "id": "tbesg:G0764",
       "lemma": "ἀσεβέω",
       "pos": "verb",
-      "primary": "be ungodly",
+      "primary": "to act impiously, be ungodly",
       "senses": [
         "be ungodly"
       ],
@@ -87046,18 +87333,6 @@
       "definition": "βωμός , -οῦ, ὁ (βαίνω), [in LXX (Hex.) for מִזְבֵּחַ, in Proph., chiefly for בָּמָה ;] __1. any raised place, a platform . __2. an altar : Act.17:23 (cf. θυσιαστήριον and see DB , i, 75). † (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G1041"
-    },
-    "tbesg:G1047": {
-      "id": "tbesg:G1047",
-      "lemma": "γάζα",
-      "pos": "noun",
-      "primary": "treasury",
-      "senses": [
-        "treasury"
-      ],
-      "definition": "γάζα, -ης, ἡ (a Persian word),  [in LXX for גִּנְזִין, II Est.5:17 6:1 7:20, 21, Est.4:7; גִּזְבָּר, II Est.7:21; Isa.39:2 * ;] treasure: Act.8:27.† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G1047"
     },
     "tbesg:G1048": {
       "id": "tbesg:G1048",
@@ -88951,18 +89226,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G1392"
     },
-    "tbesg:G1393": {
-      "id": "tbesg:G1393",
-      "lemma": "Δορκάς",
-      "pos": "proper noun",
-      "primary": "Dorcas",
-      "senses": [
-        "Dorcas"
-      ],
-      "definition": "Δορκάς, -άδος, ἡ (δορκάς, a gazelle), Dorcas, also called Ταβειθά, which see: Act.9:36, 39.† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G1393"
-    },
     "tbesg:G1394": {
       "id": "tbesg:G1394",
       "lemma": "δόσις",
@@ -89546,18 +89809,6 @@
       "definition": "verb of being and existence; in Exod 3:14 ἐγώ εἰμι ὁ ὤν reveals the divine name as 'I AM WHO I AM / the One Who Is'",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": "G1510"
-    },
-    "tbesg:G1513": {
-      "id": "tbesg:G1513",
-      "lemma": "εἴπως",
-      "pos": "particle",
-      "primary": "if somehow",
-      "senses": [
-        "if somehow"
-      ],
-      "definition": "εἴ-πως, see: εἰ.  εἰ,  conjunctive particle, used in conditions and in indirect   questions.   __I. Conditional, if; __1. with indic, expressing a general assumption; __(a) pres.: before indic, pres., Mat.11:14, Rom.8:25, al.; before imperat., Mrk.4:23  9:22, Jhn.15:18, 1Co.7:9, al.; before fut. indic., Luk.16:31, Rom.8:11, al.; before pf. or aor., with negation in apodosis, Mat.12:26, Rom.4:14, al.; similarly, before impf., Luk.17:6, Jhn.8:39; before quæst., Mat.6:23, Jhn.5:47  7:23 8:46, 1Pe.2:20;  __(b) fut.: Mat.26:33, 1Pe.2:20;  __(with) pf.: Jhn.11:12, Rom.6:5, al.;  __(d) aor.: Luk.16:11  19:8, Jhn.13:32, 18:23, Rev.20:15, al.    __2. Where the assumption is certain = ἐπεί: Mat.12:28, Jhn.7:4, Rom.5:17, al.  __3. Of an unfulfilled condition, with indic, impf., aor. or plpf., before ἄν, with imp. or aor. (see: ἄν, I, i).  __4. C. indic., after verbs denoting wonder, etc., sometimes, but not always, coupled with an element of doubt: Mrk.15:44, 1Jn.3:13, al.  __5. C. indic., as in LXX (Num.14:3o, 1Ki.14:45, al. = Heb. אִם), in oaths, with the formula of imprecation understood in a suppressed apodosis (WM, 627; Burton, §272): Mrk.8:12, Heb.3:11\" (LXX)  4:3 (LXX).  __6. Rarely (cl.) with optative, to express a merely possible condition: Act.24:19 27:39, 1Co.14:10 15:37, I Pe3:14, 17.  __II. Interrogative, if, whether. __1. As in cl., in indir. questions after verbs of seeing, asking, knowing, saying, etc.: with indic. pres., Mat.26:63, Mrk.15:36, Act.19:2, 2Co.13:5, al.; fut., Mrk.3:2, Act.8:22, al.; aor., Mrk.15:44, 1Co.1:16, al.; with subjc. aor. (M, Pr., 194), Php.3:12.  __2. As in LXX (= Heb. אִם and interrog. הֲ, Gen.17:17, al.; see WM, 639f.; Viteau, i, 22), in direct questions: Mrk.8:23 (Tr., WH, txt.), Luk.13:23, 22:49, Act.19:2, al. __III. With other particles. __1. εἰ ἄρα, εἴγε, εἰ δὲ μήγε, see: ἄρα, γε.  __2. εἰ δὲ καί, but if also: Luk.11:18; but even if, 1Co.4:7, 2Co.4:3 11:16.  __3. εἰ δὲ μή, but if not, but if otherwise: Mrk.2:21, 22 Jhn.14:2, Rev.2:5, al.  __4. εἰ καί, if even, if also, although: Mrk.14:29, Luk.11:8, 1Co.7:21, 2Co.4:16, Php.2:17, al.  __5. καὶ εἰ, even if, see: καί  __6. εἰ μή, if not, unless, except, but only: Mat.24:22, Mrk.2:26 6:5, Jhn.9:33, 1Co.7:17 (only), Gal.1:19 (cf. ἐὰν μή, 2:16; see Hort., Ja., xvi); ἐκτὸς εἰ μή, pleonastic (Bl., §65, 6), 1Co.14:5 15:2, 1Ti.5:19.  __7. εἰ μήν = cl. ἦ μήν (M, Pr., 46), in oaths, surely (Eze.33:27, al.): Heb.6:14.  __8. εἴ πως, if haply: Act.27:12, Rom.1:10.  __9. εἴτε . . . εἴτε, whether . . . or; Rom.12:6-8, 1Co.3:22 13:8, al.  (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G1513"
     },
     "tbesg:G1515": {
       "id": "tbesg:G1515",
@@ -92940,18 +93191,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2064"
     },
-    "tbesg:G20648": {
-      "id": "tbesg:G20648",
-      "lemma": "μάγδωλος",
-      "pos": "noun",
-      "primary": "migdol",
-      "senses": [
-        "migdol"
-      ],
-      "definition": "migdol",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G20648"
-    },
     "tbesg:G2065": {
       "id": "tbesg:G2065",
       "lemma": "ἐρωτάω",
@@ -93379,18 +93618,6 @@
       "definition": "1. a treasury , (Thucydides), etc. 2. a magazine , (Xenophon Historicus) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G21213"
-    },
-    "tbesg:G21219": {
-      "id": "tbesg:G21219",
-      "lemma": "ταώς",
-      "pos": "noun",
-      "primary": "peacock",
-      "senses": [
-        "peacock"
-      ],
-      "definition": "a peacock , Lat. pavo , (Aristophanes Comicus), etc.: metaphorically of coxcombs , (Aristophanes Comicus) (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G21219"
     },
     "tbesg:G21222": {
       "id": "tbesg:G21222",
@@ -94041,18 +94268,6 @@
       "definition": "ἥλιος , -ου, ὁ [in LXX chiefly for שֶׁמֶשׁ ;] the sun : with art. (El., § 46, 5), Mat.5:45 13:43 17:2 24:29 , Mrk.1:32 4:6 13:24 16:2 , Luk.4:40 , Act.2:20 \" (LXX) Act.26:13 , Eph.4:26 , Jas.1:11 , Rev.1:16 6:12 8:12 9:2 10:1 12:1 16:8 19:17 21:23 ; βλέπειν τὸν ἥ., Act.13:11; οὐδὲ μὴ πέσῃ ἐπ᾽ αὐτοὺς ὁ ἥ., Rev.7:16; without art., Mat.13:6 , Luk.21:25 23:45 , Act.27:20 , 1Co.15:41 , Rev.7:2 16:12 22:5 .† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2246"
-    },
-    "tbesg:G2247": {
-      "id": "tbesg:G2247",
-      "lemma": "ἧλος",
-      "pos": "noun",
-      "primary": "nail",
-      "senses": [
-        "nail"
-      ],
-      "definition": "ἧλος , -ου, ὁ [in LXX: Isa.41:7 מַסְמֵר etc. ;] a nail : Jhn.20:25. † (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G2247"
     },
     "tbesg:G2250": {
       "id": "tbesg:G2250",
@@ -96571,18 +96786,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2745"
     },
-    "tbesg:G2748": {
-      "id": "tbesg:G2748",
-      "lemma": "κέδρος",
-      "pos": "proper noun",
-      "primary": "Kidron",
-      "senses": [
-        "Kidron"
-      ],
-      "definition": "κέδρος, -ου, ἡ  [in LXX chiefly for אֶרֶז, Num.24:6, al.; χειμάρρους τῶν Κέδρων, 2Ki.15:23, 3Ki.15:13 (קִדְרוֹן) ;] a cedar: χείμαρρος τῶν Κ. (as in 2Sam, 1Ki, ll. with), Jhn.18:1 (Rec. Tr., WH, R, mg.; τοῦ Κέδρου, T, WH, mg., see: Κεδρών, and cf. Westc., in l; WH, App., 89 f.; Abbott, JG, 513 ff).† Κεδρών  (see: κέδρος), ὁ, indecl.  (in FlJ, genitive -ῶνος; Heb. קִדְרוֹן), [in LXX: 2Ki.15:23, 4Ki.23:6, al. ;] Cedron (OT, Kidron): χείμαρρος τοῦ Κ., Jhn.18:1 (L, Tr., mg., R, txt.; cf. Bl., 10, 5; Lft., Essays, 172 ff).† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G2748"
-    },
     "tbesg:G2751": {
       "id": "tbesg:G2751",
       "lemma": "κείρω",
@@ -96764,18 +96967,6 @@
       "definition": "κλαυθμός , -οῦ, ὁ (κλαίω), [in LXX chiefly for בְּכִי ;] crying, weeping, Act.20:37; κ. καὶ ὀδυρμός, Mat.2:18 (LXX); ὁ κ. καὶ ὁ βρυγμός, Mat.8:12 13:42, 50 22:13 24:51 25:30 , Luk.13:28 .† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2805"
-    },
-    "tbesg:G2806": {
-      "id": "tbesg:G2806",
-      "lemma": "κλάω",
-      "pos": "verb",
-      "primary": "to break",
-      "senses": [
-        "to break"
-      ],
-      "definition": "κλάω [in LXX: Jer.16:7 (פַּרְנַךְ), al. ;] to break, break in pieces : of bread, Mat.14:19 15:36 26:26 , Mrk.8:6 14:22 , Luk.22:19 24:30 , Act.2:46 20:7, 11 27:35 , 1Co.10:16 11:24 ; before εἰς, with accusative of person(s), Mrk.8:19 (cf. ἐκ-, κατα-κλάω).† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G2806"
     },
     "tbesg:G2808": {
       "id": "tbesg:G2808",
@@ -97700,7 +97891,7 @@
       "senses": [
         "quietly"
       ],
-      "definition": "λάθρᾳ (Att..; in Hom., -ρῃ, Rec. -ρα),  adv., [in LXX chiefly for ‎סֵתֶר ;] secretly: Mat.1:19 2:7, Mrk.5:33 (WH, mg.), Jhn.11:28, Act.16:37.† (AS)",
+      "definition": "λάθρᾳ (Att..; in Hom., -ρῃ, Rec. -ρα),  adv., [in LXX chiefly for סֵתֶר ;] secretly: Mat.1:19 2:7, Mrk.5:33 (WH, mg.), Jhn.11:28, Act.16:37.† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2977"
     },
@@ -99524,18 +99715,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G3483"
     },
-    "tbesg:G3491": {
-      "id": "tbesg:G3491",
-      "lemma": "ναῦς",
-      "pos": "noun",
-      "primary": "ship",
-      "senses": [
-        "ship"
-      ],
-      "definition": "ναῦς , νεώς accusative ναῦν, ἡ, [in LXX for עָנִי, אֲנִיָּה ;] a ship : Act.27:41 (elsewhere in NT always τ. πλοῖον; see M, Pro.25:1-28 f.; Bl., Gosp., 186 f.).† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G3491"
-    },
     "tbesg:G3495": {
       "id": "tbesg:G3495",
       "lemma": "νεανίσκος",
@@ -99970,18 +100149,6 @@
       "definition": "ὁδηγέω , -ῶ, (ὁδηγός) [in LXX chiefly for נוּחַ, also for דֶּרֶךְ hi., הָלַךְ hi., etc. ;] to lead on one's way, to guide : with accusative of person(s), Mat.15:14 , Luk.6:39; id. before ἐπί, Rev.7:17. Metaphorical, to guide, instruct, teach : Act.8:31; before εἰς τ. ἀλήθειαν (ἐν τ. ἀ., WH, mg.), Jhn.16:13 (cf. Psa.25:5 ).† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G3594"
-    },
-    "tbesg:G3595": {
-      "id": "tbesg:G3595",
-      "lemma": "ὁδηγός",
-      "pos": "noun",
-      "primary": "guide/leader",
-      "senses": [
-        "guide/leader"
-      ],
-      "definition": "ὁδηγός, -οῦ, ὁ (ὁδός, ἡγέομαι) [in LXX : Est.8:1, Wis.7:15 18:3, 1Ma.4:2, 2Ma.5:15 * ;] a leader on the way, a guide: Act.1:16. Fig., ὁ. τυφλῶν, Rom.2:19; pl., Mat.15:14 23:16, 24.† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G3595"
     },
     "tbesg:G3598": {
       "id": "tbesg:G3598",
@@ -101242,8 +101409,11 @@
       "id": "tbesg:G3799",
       "lemma": "ὄψις",
       "pos": "noun",
-      "primary": "face",
+      "primary": "appearance, face, sight",
       "senses": [
+        "appearance",
+        "face",
+        "sight",
         "face"
       ],
       "definition": "ὄψις , -εως, ἡ [in LXX chiefly for מַרְאֶה ;] __1. the act of seeing, the sense of sight. __2. face, countenance : Jhn.11:44 , Rev.1:16 . __3. appearance : κατ᾽ ὄ. κρίνειν (see MM, xviii), Jhn.7:24. † (AS)",
@@ -103189,18 +103359,6 @@
       "definition": "πόνος , -ου, ὁ [in LXX for עָמָל, etc. ;] __1. labour, toil : Col.4:13 __2. The consequence of toil, distress, suffering, pain (Xen., al., LXX): Rev.16:10-11 21:4 .† SYN. : see: κόπος (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G4192"
-    },
-    "tbesg:G4195": {
-      "id": "tbesg:G4195",
-      "lemma": "Πόντος",
-      "pos": "proper noun",
-      "primary": "Pontus",
-      "senses": [
-        "Pontus"
-      ],
-      "definition": "Πόντος , -ου, ὁ Pontus, a region of Asia Minor, bordering on the πόντος Εὔξεινος : Act.2:9 , 1Pe.1:1 .† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G4195"
     },
     "tbesg:G4197": {
       "id": "tbesg:G4197",
@@ -107170,18 +107328,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G5150"
     },
-    "tbesg:G5151": {
-      "id": "tbesg:G5151",
-      "lemma": "τρίς",
-      "pos": "adverb",
-      "primary": "three times",
-      "senses": [
-        "three times"
-      ],
-      "definition": "τρίς (τρεῖς),  adv., thrice: Mat.26:34, 75, Mrk.14:30, 72 Luk.22:34, 61 Jhn.13:38, 2Co.11:25 12:8; ἐπὶ τ., Act.10:16 11:10.† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G5151"
-    },
     "tbesg:G5153": {
       "id": "tbesg:G5153",
       "lemma": "τρισχίλιοι",
@@ -109445,18 +109591,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "tbesg:G6135": {
-      "id": "tbesg:G6135",
-      "lemma": "Ἄδαρ",
-      "pos": "noun",
-      "primary": "Adar",
-      "senses": [
-        "Adar"
-      ],
-      "definition": "Adar, 6th month of the civil calendar, 12 month of the religious calendar",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G6135"
-    },
     "tbesg:G6138": {
       "id": "tbesg:G6138",
       "lemma": "ἀδιάλυτος",
@@ -110691,18 +110825,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G6509"
     },
-    "tbesg:G6521": {
-      "id": "tbesg:G6521",
-      "lemma": "Ἀραβώθ",
-      "pos": "noun",
-      "primary": "wilderness",
-      "senses": [
-        "wilderness"
-      ],
-      "definition": "wilderness",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G6521"
-    },
     "tbesg:G6526": {
       "id": "tbesg:G6526",
       "lemma": "ἀργυρώνητος",
@@ -110714,18 +110836,6 @@
       "definition": "bought with silver , (Herdotus Historicus) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G6526"
-    },
-    "tbesg:G6529": {
-      "id": "tbesg:G6529",
-      "lemma": "αριήλ",
-      "pos": "noun",
-      "primary": "altar hearth",
-      "senses": [
-        "altar hearth"
-      ],
-      "definition": "altar hearth",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G6529"
     },
     "tbesg:G6537": {
       "id": "tbesg:G6537",
@@ -111134,18 +111244,6 @@
       "definition": "agate",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G6635"
-    },
-    "tbesg:G6636": {
-      "id": "tbesg:G6636",
-      "lemma": "ἄχει",
-      "pos": "proper noun",
-      "primary": "reed-grass",
-      "senses": [
-        "reed-grass"
-      ],
-      "definition": "reed-grass",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G6636"
     },
     "tbesg:G6642": {
       "id": "tbesg:G6642",
@@ -111626,18 +111724,6 @@
       "definition": "a vulture , (Iliad by Homer); compare αἰγυπιός. (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G6778"
-    },
-    "tbesg:G6782": {
-      "id": "tbesg:G6782",
-      "lemma": "δάσος",
-      "pos": "noun",
-      "primary": "a thicket",
-      "senses": [
-        "a thicket"
-      ],
-      "definition": "a thicket",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G6782"
     },
     "tbesg:G6783": {
       "id": "tbesg:G6783",
@@ -112759,18 +112845,6 @@
       "definition": "twenty-four",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G7060"
-    },
-    "tbesg:G7064": {
-      "id": "tbesg:G7064",
-      "lemma": "εἰρ",
-      "pos": "noun",
-      "primary": "a sentinel",
-      "senses": [
-        "a sentinel"
-      ],
-      "definition": "a sentinel, a watcher",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G7064"
     },
     "tbesg:G7065": {
       "id": "tbesg:G7065",
@@ -115207,18 +115281,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G7639"
     },
-    "tbesg:G7642": {
-      "id": "tbesg:G7642",
-      "lemma": "θαρσείς",
-      "pos": "noun",
-      "primary": "tharsis",
-      "senses": [
-        "tharsis"
-      ],
-      "definition": "tharsis",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G7642"
-    },
     "tbesg:G7651": {
       "id": "tbesg:G7651",
       "lemma": "θέμα",
@@ -115447,18 +115509,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G7701"
     },
-    "tbesg:G7703": {
-      "id": "tbesg:G7703",
-      "lemma": "ιαμίν",
-      "pos": "noun",
-      "primary": "mules",
-      "senses": [
-        "mules"
-      ],
-      "definition": "mules; shovels",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G7703"
-    },
     "tbesg:G7705": {
       "id": "tbesg:G7705",
       "lemma": "ἰατρεία",
@@ -115554,18 +115604,6 @@
       "definition": "1. a willow , Lat. salix , (Iliad by Homer), etc. 2. a wicker shield, target , (Euripides) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G7740"
-    },
-    "tbesg:G7745": {
-      "id": "tbesg:G7745",
-      "lemma": "Ἰωβήλ",
-      "pos": "proper noun",
-      "primary": "a ram",
-      "senses": [
-        "a ram"
-      ],
-      "definition": "Ἰωβήλ , see: Ἰωβήδ. Ἰωβήδ (WH, -βήλ, Lk, l.with; Rec., RV, Ὠβήδ), ὁ, indecl., Jo bed (Obed): Mat.1:5 , Luk.3:32 .† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G7745"
     },
     "tbesg:G7750": {
       "id": "tbesg:G7750",
@@ -117335,18 +117373,6 @@
       "definition": "loose of hair",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G8223"
-    },
-    "tbesg:G8225": {
-      "id": "tbesg:G8225",
-      "lemma": "μαελέθ",
-      "pos": "proper noun",
-      "primary": "a harp",
-      "senses": [
-        "a harp"
-      ],
-      "definition": "a harp",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G8225"
     },
     "tbesg:G8228": {
       "id": "tbesg:G8228",
@@ -120203,18 +120229,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9003"
     },
-    "tbesg:G9005": {
-      "id": "tbesg:G9005",
-      "lemma": "Ῥαθαμά",
-      "pos": "noun",
-      "primary": "broom shrub",
-      "senses": [
-        "broom shrub"
-      ],
-      "definition": "broom shrub",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9005"
-    },
     "tbesg:G9006": {
       "id": "tbesg:G9006",
       "lemma": "ῥαθυμέω",
@@ -120347,18 +120361,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9038"
     },
-    "tbesg:G9045": {
-      "id": "tbesg:G9045",
-      "lemma": "σαβέκ",
-      "pos": "proper noun",
-      "primary": "a thicket",
-      "senses": [
-        "a thicket"
-      ],
-      "definition": "a thicket",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9045"
-    },
     "tbesg:G9046": {
       "id": "tbesg:G9046",
       "lemma": "σάγμα",
@@ -120466,18 +120468,6 @@
       "definition": "an implement  or tool of iron , σιδηρίων ἐπαί̈ειν to feel iron , not to be proof against it, (Herdotus Historicus); θερμὰ σιδήρια hot irons , (Herdotus Historicus) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9076"
-    },
-    "tbesg:G9078": {
-      "id": "tbesg:G9078",
-      "lemma": "σίκιμα",
-      "pos": "proper noun",
-      "primary": "a portion",
-      "senses": [
-        "a portion"
-      ],
-      "definition": "a portion",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9078"
     },
     "tbesg:G9079": {
       "id": "tbesg:G9079",
@@ -121632,18 +121622,6 @@
       "definition": "1. one who lives at ease , (Plutarch) 2. as adjective leisurely, idle , βίος (Plutarch) (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9388"
-    },
-    "tbesg:G9392": {
-      "id": "tbesg:G9392",
-      "lemma": "σωφάρ",
-      "pos": "proper noun",
-      "primary": "ram's horn",
-      "senses": [
-        "ram's horn"
-      ],
-      "definition": "ram's horn",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9392"
     },
     "tbesg:G9406": {
       "id": "tbesg:G9406",
@@ -122884,18 +122862,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G9745"
     },
-    "tbesg:G9750": {
-      "id": "tbesg:G9750",
-      "lemma": "χορρί",
-      "pos": "proper noun",
-      "primary": "a patrol",
-      "senses": [
-        "a patrol"
-      ],
-      "definition": "a patrol",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G9750"
-    },
     "tbesg:G9753": {
       "id": "tbesg:G9753",
       "lemma": "χοῦς",
@@ -123353,6 +123319,84 @@
       "lemma": "ἐκδικέω",
       "pos": "verb",
       "glossId": "tbesg:G1556"
+    },
+    "Deut.32.52:1": {
+      "surface": "ὄψει",
+      "lemma": "ὁράω",
+      "pos": "verb",
+      "glossId": "tbesg:G3708"
+    },
+    "Exo.1.11:24": {
+      "surface": "Ὢν",
+      "lemma": "Ὤν",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ων"
+    },
+    "Exo.33.23:6": {
+      "surface": "ὄψει",
+      "lemma": "ὁράω",
+      "pos": "verb",
+      "glossId": "tbesg:G3708"
+    },
+    "Exo.6.1:6": {
+      "surface": "ὄψει",
+      "lemma": "ὁράω",
+      "pos": "verb",
+      "glossId": "tbesg:G3708"
+    },
+    "Gen.24.16:6": {
+      "surface": "ὄψει",
+      "lemma": "ὄψις",
+      "pos": "noun",
+      "glossId": "tbesg:G3799"
+    },
+    "Gen.26.7:36": {
+      "surface": "ὄψει",
+      "lemma": "ὄψις",
+      "pos": "noun",
+      "glossId": "tbesg:G3799"
+    },
+    "Gen.29.17:14": {
+      "surface": "ὄψει",
+      "lemma": "ὄψις",
+      "pos": "noun",
+      "glossId": "tbesg:G3799"
+    },
+    "Gen.39.6:31": {
+      "surface": "ὄψει",
+      "lemma": "ὄψις",
+      "pos": "noun",
+      "glossId": "tbesg:G3799"
+    },
+    "Gen.46.31:27": {
+      "surface": "χαναὰν",
+      "lemma": "Χαναάν",
+      "pos": "proper noun",
+      "glossId": "tbesg:G5477"
+    },
+    "Lev.16.27:27": {
+      "surface": "ταὶ",
+      "lemma": "καί",
+      "pos": "conjunction",
+      "glossId": "tbesg:G2532"
+    },
+    "Num.23.13:15": {
+      "surface": "ὄψει",
+      "lemma": "ὁράω",
+      "pos": "verb",
+      "glossId": "tbesg:G3708"
+    },
+    "Num.23.13:23": {
+      "surface": "ὄψει",
+      "lemma": "ὁράω",
+      "pos": "verb",
+      "glossId": "tbesg:G3708"
+    },
+    "Num.30.17:20": {
+      "surface": "ἐ",
+      "lemma": "ἐν",
+      "pos": "preposition",
+      "glossId": "tbesg:G1722"
     }
   }
 }
