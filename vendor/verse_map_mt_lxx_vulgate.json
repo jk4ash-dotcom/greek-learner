@@ -1,0 +1,1842 @@
+{
+  "schema_version": "1.0",
+  "description": "Canonical 3-way MT <-> LXX (grcbrent/SBLGNT) <-> Clementine Vulgate verse-mapping table",
+  "entry_count": 225,
+  "books_covered": [
+    "1KI",
+    "1SA",
+    "2KI",
+    "2SA",
+    "3JN",
+    "BAR",
+    "DAN",
+    "DEU",
+    "EST",
+    "EXO",
+    "GEN",
+    "HOS",
+    "ISA",
+    "JER",
+    "JOB",
+    "JOL",
+    "JON",
+    "MAL",
+    "MIC",
+    "NAM",
+    "NUM",
+    "PRO",
+    "PSA",
+    "REV",
+    "ZEC"
+  ],
+  "kind_counts": {
+    "exact": 18,
+    "lxx-only": 12,
+    "merge": 3,
+    "offset": 172,
+    "reorder": 17,
+    "split": 3
+  },
+  "entries": [
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 1-8",
+      "vulgateRef": "PSA 1-8",
+      "mtRef": "PSA 1-8",
+      "kind": "exact",
+      "note": "Psalms 1-8 share identical chapter numbering across LXX, Vulgate, and MT (superscription verse offsets apply within individual psalms)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 9:1-39",
+      "vulgateRef": "PSA 9:1-39",
+      "mtRef": "PSA 9:1-21 + PSA 10:1-18",
+      "kind": "merge",
+      "note": "LXX and Vulgate unite Hebrew Psalms 9 and 10 into a single Psalm 9"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 10",
+      "vulgateRef": "PSA 10",
+      "mtRef": "PSA 11",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 10 corresponds to MT Psalm 11 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 11",
+      "vulgateRef": "PSA 11",
+      "mtRef": "PSA 12",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 11 corresponds to MT Psalm 12 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 12",
+      "vulgateRef": "PSA 12",
+      "mtRef": "PSA 13",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 12 corresponds to MT Psalm 13 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 13",
+      "vulgateRef": "PSA 13",
+      "mtRef": "PSA 14",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 13 corresponds to MT Psalm 14 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 14",
+      "vulgateRef": "PSA 14",
+      "mtRef": "PSA 15",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 14 corresponds to MT Psalm 15 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 15",
+      "vulgateRef": "PSA 15",
+      "mtRef": "PSA 16",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 15 corresponds to MT Psalm 16 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 16",
+      "vulgateRef": "PSA 16",
+      "mtRef": "PSA 17",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 16 corresponds to MT Psalm 17 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 17",
+      "vulgateRef": "PSA 17",
+      "mtRef": "PSA 18",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 17 corresponds to MT Psalm 18 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 18",
+      "vulgateRef": "PSA 18",
+      "mtRef": "PSA 19",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 18 corresponds to MT Psalm 19 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 19",
+      "vulgateRef": "PSA 19",
+      "mtRef": "PSA 20",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 19 corresponds to MT Psalm 20 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 20",
+      "vulgateRef": "PSA 20",
+      "mtRef": "PSA 21",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 20 corresponds to MT Psalm 21 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 21",
+      "vulgateRef": "PSA 21",
+      "mtRef": "PSA 22",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 21 corresponds to MT Psalm 22 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 22",
+      "vulgateRef": "PSA 22",
+      "mtRef": "PSA 23",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 22 corresponds to MT Psalm 23 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 23",
+      "vulgateRef": "PSA 23",
+      "mtRef": "PSA 24",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 23 corresponds to MT Psalm 24 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 24",
+      "vulgateRef": "PSA 24",
+      "mtRef": "PSA 25",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 24 corresponds to MT Psalm 25 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 25",
+      "vulgateRef": "PSA 25",
+      "mtRef": "PSA 26",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 25 corresponds to MT Psalm 26 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 26",
+      "vulgateRef": "PSA 26",
+      "mtRef": "PSA 27",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 26 corresponds to MT Psalm 27 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 27",
+      "vulgateRef": "PSA 27",
+      "mtRef": "PSA 28",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 27 corresponds to MT Psalm 28 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 28",
+      "vulgateRef": "PSA 28",
+      "mtRef": "PSA 29",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 28 corresponds to MT Psalm 29 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 29",
+      "vulgateRef": "PSA 29",
+      "mtRef": "PSA 30",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 29 corresponds to MT Psalm 30 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 30",
+      "vulgateRef": "PSA 30",
+      "mtRef": "PSA 31",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 30 corresponds to MT Psalm 31 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 31",
+      "vulgateRef": "PSA 31",
+      "mtRef": "PSA 32",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 31 corresponds to MT Psalm 32 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 32",
+      "vulgateRef": "PSA 32",
+      "mtRef": "PSA 33",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 32 corresponds to MT Psalm 33 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 33",
+      "vulgateRef": "PSA 33",
+      "mtRef": "PSA 34",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 33 corresponds to MT Psalm 34 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 34",
+      "vulgateRef": "PSA 34",
+      "mtRef": "PSA 35",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 34 corresponds to MT Psalm 35 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 35",
+      "vulgateRef": "PSA 35",
+      "mtRef": "PSA 36",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 35 corresponds to MT Psalm 36 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 36",
+      "vulgateRef": "PSA 36",
+      "mtRef": "PSA 37",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 36 corresponds to MT Psalm 37 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 37",
+      "vulgateRef": "PSA 37",
+      "mtRef": "PSA 38",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 37 corresponds to MT Psalm 38 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 38",
+      "vulgateRef": "PSA 38",
+      "mtRef": "PSA 39",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 38 corresponds to MT Psalm 39 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 39",
+      "vulgateRef": "PSA 39",
+      "mtRef": "PSA 40",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 39 corresponds to MT Psalm 40 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 40",
+      "vulgateRef": "PSA 40",
+      "mtRef": "PSA 41",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 40 corresponds to MT Psalm 41 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 41",
+      "vulgateRef": "PSA 41",
+      "mtRef": "PSA 42",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 41 corresponds to MT Psalm 42 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 42",
+      "vulgateRef": "PSA 42",
+      "mtRef": "PSA 43",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 42 corresponds to MT Psalm 43 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 43",
+      "vulgateRef": "PSA 43",
+      "mtRef": "PSA 44",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 43 corresponds to MT Psalm 44 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 44",
+      "vulgateRef": "PSA 44",
+      "mtRef": "PSA 45",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 44 corresponds to MT Psalm 45 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 45",
+      "vulgateRef": "PSA 45",
+      "mtRef": "PSA 46",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 45 corresponds to MT Psalm 46 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 46",
+      "vulgateRef": "PSA 46",
+      "mtRef": "PSA 47",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 46 corresponds to MT Psalm 47 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 47",
+      "vulgateRef": "PSA 47",
+      "mtRef": "PSA 48",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 47 corresponds to MT Psalm 48 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 48",
+      "vulgateRef": "PSA 48",
+      "mtRef": "PSA 49",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 48 corresponds to MT Psalm 49 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 49",
+      "vulgateRef": "PSA 49",
+      "mtRef": "PSA 50",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 49 corresponds to MT Psalm 50 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 50",
+      "vulgateRef": "PSA 50",
+      "mtRef": "PSA 51",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 50 corresponds to MT Psalm 51 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 51",
+      "vulgateRef": "PSA 51",
+      "mtRef": "PSA 52",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 51 corresponds to MT Psalm 52 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 52",
+      "vulgateRef": "PSA 52",
+      "mtRef": "PSA 53",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 52 corresponds to MT Psalm 53 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 53",
+      "vulgateRef": "PSA 53",
+      "mtRef": "PSA 54",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 53 corresponds to MT Psalm 54 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 54",
+      "vulgateRef": "PSA 54",
+      "mtRef": "PSA 55",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 54 corresponds to MT Psalm 55 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 55",
+      "vulgateRef": "PSA 55",
+      "mtRef": "PSA 56",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 55 corresponds to MT Psalm 56 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 56",
+      "vulgateRef": "PSA 56",
+      "mtRef": "PSA 57",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 56 corresponds to MT Psalm 57 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 57",
+      "vulgateRef": "PSA 57",
+      "mtRef": "PSA 58",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 57 corresponds to MT Psalm 58 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 58",
+      "vulgateRef": "PSA 58",
+      "mtRef": "PSA 59",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 58 corresponds to MT Psalm 59 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 59",
+      "vulgateRef": "PSA 59",
+      "mtRef": "PSA 60",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 59 corresponds to MT Psalm 60 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 60",
+      "vulgateRef": "PSA 60",
+      "mtRef": "PSA 61",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 60 corresponds to MT Psalm 61 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 61",
+      "vulgateRef": "PSA 61",
+      "mtRef": "PSA 62",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 61 corresponds to MT Psalm 62 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 62",
+      "vulgateRef": "PSA 62",
+      "mtRef": "PSA 63",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 62 corresponds to MT Psalm 63 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 63",
+      "vulgateRef": "PSA 63",
+      "mtRef": "PSA 64",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 63 corresponds to MT Psalm 64 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 64",
+      "vulgateRef": "PSA 64",
+      "mtRef": "PSA 65",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 64 corresponds to MT Psalm 65 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 65",
+      "vulgateRef": "PSA 65",
+      "mtRef": "PSA 66",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 65 corresponds to MT Psalm 66 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 66",
+      "vulgateRef": "PSA 66",
+      "mtRef": "PSA 67",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 66 corresponds to MT Psalm 67 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 67",
+      "vulgateRef": "PSA 67",
+      "mtRef": "PSA 68",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 67 corresponds to MT Psalm 68 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 68",
+      "vulgateRef": "PSA 68",
+      "mtRef": "PSA 69",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 68 corresponds to MT Psalm 69 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 69",
+      "vulgateRef": "PSA 69",
+      "mtRef": "PSA 70",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 69 corresponds to MT Psalm 70 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 70",
+      "vulgateRef": "PSA 70",
+      "mtRef": "PSA 71",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 70 corresponds to MT Psalm 71 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 71",
+      "vulgateRef": "PSA 71",
+      "mtRef": "PSA 72",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 71 corresponds to MT Psalm 72 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 72",
+      "vulgateRef": "PSA 72",
+      "mtRef": "PSA 73",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 72 corresponds to MT Psalm 73 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 73",
+      "vulgateRef": "PSA 73",
+      "mtRef": "PSA 74",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 73 corresponds to MT Psalm 74 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 74",
+      "vulgateRef": "PSA 74",
+      "mtRef": "PSA 75",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 74 corresponds to MT Psalm 75 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 75",
+      "vulgateRef": "PSA 75",
+      "mtRef": "PSA 76",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 75 corresponds to MT Psalm 76 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 76",
+      "vulgateRef": "PSA 76",
+      "mtRef": "PSA 77",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 76 corresponds to MT Psalm 77 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 77",
+      "vulgateRef": "PSA 77",
+      "mtRef": "PSA 78",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 77 corresponds to MT Psalm 78 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 78",
+      "vulgateRef": "PSA 78",
+      "mtRef": "PSA 79",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 78 corresponds to MT Psalm 79 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 79",
+      "vulgateRef": "PSA 79",
+      "mtRef": "PSA 80",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 79 corresponds to MT Psalm 80 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 80",
+      "vulgateRef": "PSA 80",
+      "mtRef": "PSA 81",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 80 corresponds to MT Psalm 81 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 81",
+      "vulgateRef": "PSA 81",
+      "mtRef": "PSA 82",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 81 corresponds to MT Psalm 82 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 82",
+      "vulgateRef": "PSA 82",
+      "mtRef": "PSA 83",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 82 corresponds to MT Psalm 83 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 83",
+      "vulgateRef": "PSA 83",
+      "mtRef": "PSA 84",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 83 corresponds to MT Psalm 84 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 84",
+      "vulgateRef": "PSA 84",
+      "mtRef": "PSA 85",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 84 corresponds to MT Psalm 85 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 85",
+      "vulgateRef": "PSA 85",
+      "mtRef": "PSA 86",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 85 corresponds to MT Psalm 86 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 86",
+      "vulgateRef": "PSA 86",
+      "mtRef": "PSA 87",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 86 corresponds to MT Psalm 87 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 87",
+      "vulgateRef": "PSA 87",
+      "mtRef": "PSA 88",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 87 corresponds to MT Psalm 88 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 88",
+      "vulgateRef": "PSA 88",
+      "mtRef": "PSA 89",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 88 corresponds to MT Psalm 89 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 89",
+      "vulgateRef": "PSA 89",
+      "mtRef": "PSA 90",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 89 corresponds to MT Psalm 90 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 90",
+      "vulgateRef": "PSA 90",
+      "mtRef": "PSA 91",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 90 corresponds to MT Psalm 91 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 91",
+      "vulgateRef": "PSA 91",
+      "mtRef": "PSA 92",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 91 corresponds to MT Psalm 92 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 92",
+      "vulgateRef": "PSA 92",
+      "mtRef": "PSA 93",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 92 corresponds to MT Psalm 93 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 93",
+      "vulgateRef": "PSA 93",
+      "mtRef": "PSA 94",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 93 corresponds to MT Psalm 94 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 94",
+      "vulgateRef": "PSA 94",
+      "mtRef": "PSA 95",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 94 corresponds to MT Psalm 95 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 95",
+      "vulgateRef": "PSA 95",
+      "mtRef": "PSA 96",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 95 corresponds to MT Psalm 96 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 96",
+      "vulgateRef": "PSA 96",
+      "mtRef": "PSA 97",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 96 corresponds to MT Psalm 97 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 97",
+      "vulgateRef": "PSA 97",
+      "mtRef": "PSA 98",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 97 corresponds to MT Psalm 98 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 98",
+      "vulgateRef": "PSA 98",
+      "mtRef": "PSA 99",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 98 corresponds to MT Psalm 99 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 99",
+      "vulgateRef": "PSA 99",
+      "mtRef": "PSA 100",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 99 corresponds to MT Psalm 100 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 100",
+      "vulgateRef": "PSA 100",
+      "mtRef": "PSA 101",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 100 corresponds to MT Psalm 101 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 101",
+      "vulgateRef": "PSA 101",
+      "mtRef": "PSA 102",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 101 corresponds to MT Psalm 102 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 102",
+      "vulgateRef": "PSA 102",
+      "mtRef": "PSA 103",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 102 corresponds to MT Psalm 103 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 103",
+      "vulgateRef": "PSA 103",
+      "mtRef": "PSA 104",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 103 corresponds to MT Psalm 104 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 104",
+      "vulgateRef": "PSA 104",
+      "mtRef": "PSA 105",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 104 corresponds to MT Psalm 105 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 105",
+      "vulgateRef": "PSA 105",
+      "mtRef": "PSA 106",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 105 corresponds to MT Psalm 106 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 106",
+      "vulgateRef": "PSA 106",
+      "mtRef": "PSA 107",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 106 corresponds to MT Psalm 107 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 107",
+      "vulgateRef": "PSA 107",
+      "mtRef": "PSA 108",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 107 corresponds to MT Psalm 108 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 108",
+      "vulgateRef": "PSA 108",
+      "mtRef": "PSA 109",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 108 corresponds to MT Psalm 109 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 109",
+      "vulgateRef": "PSA 109",
+      "mtRef": "PSA 110",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 109 corresponds to MT Psalm 110 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 110",
+      "vulgateRef": "PSA 110",
+      "mtRef": "PSA 111",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 110 corresponds to MT Psalm 111 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 111",
+      "vulgateRef": "PSA 111",
+      "mtRef": "PSA 112",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 111 corresponds to MT Psalm 112 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 112",
+      "vulgateRef": "PSA 112",
+      "mtRef": "PSA 113",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 112 corresponds to MT Psalm 113 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 113:1-26",
+      "vulgateRef": "PSA 113:1-26",
+      "mtRef": "PSA 114:1-8 + PSA 115:1-18",
+      "kind": "merge",
+      "note": "LXX and Vulgate unite Hebrew Psalms 114 and 115 into Psalm 113"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 114:1-9 + PSA 115:1-10",
+      "vulgateRef": "PSA 114:1-9 + PSA 115:1-10",
+      "mtRef": "PSA 116:1-19",
+      "kind": "split",
+      "note": "LXX and Vulgate split Hebrew Psalm 116 into Psalms 114 and 115"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 116",
+      "vulgateRef": "PSA 116",
+      "mtRef": "PSA 117",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 116 corresponds to MT Psalm 117 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 117",
+      "vulgateRef": "PSA 117",
+      "mtRef": "PSA 118",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 117 corresponds to MT Psalm 118 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 118",
+      "vulgateRef": "PSA 118",
+      "mtRef": "PSA 119",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 118 corresponds to MT Psalm 119 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 119",
+      "vulgateRef": "PSA 119",
+      "mtRef": "PSA 120",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 119 corresponds to MT Psalm 120 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 120",
+      "vulgateRef": "PSA 120",
+      "mtRef": "PSA 121",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 120 corresponds to MT Psalm 121 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 121",
+      "vulgateRef": "PSA 121",
+      "mtRef": "PSA 122",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 121 corresponds to MT Psalm 122 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 122",
+      "vulgateRef": "PSA 122",
+      "mtRef": "PSA 123",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 122 corresponds to MT Psalm 123 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 123",
+      "vulgateRef": "PSA 123",
+      "mtRef": "PSA 124",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 123 corresponds to MT Psalm 124 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 124",
+      "vulgateRef": "PSA 124",
+      "mtRef": "PSA 125",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 124 corresponds to MT Psalm 125 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 125",
+      "vulgateRef": "PSA 125",
+      "mtRef": "PSA 126",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 125 corresponds to MT Psalm 126 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 126",
+      "vulgateRef": "PSA 126",
+      "mtRef": "PSA 127",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 126 corresponds to MT Psalm 127 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 127",
+      "vulgateRef": "PSA 127",
+      "mtRef": "PSA 128",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 127 corresponds to MT Psalm 128 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 128",
+      "vulgateRef": "PSA 128",
+      "mtRef": "PSA 129",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 128 corresponds to MT Psalm 129 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 129",
+      "vulgateRef": "PSA 129",
+      "mtRef": "PSA 130",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 129 corresponds to MT Psalm 130 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 130",
+      "vulgateRef": "PSA 130",
+      "mtRef": "PSA 131",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 130 corresponds to MT Psalm 131 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 131",
+      "vulgateRef": "PSA 131",
+      "mtRef": "PSA 132",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 131 corresponds to MT Psalm 132 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 132",
+      "vulgateRef": "PSA 132",
+      "mtRef": "PSA 133",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 132 corresponds to MT Psalm 133 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 133",
+      "vulgateRef": "PSA 133",
+      "mtRef": "PSA 134",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 133 corresponds to MT Psalm 134 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 134",
+      "vulgateRef": "PSA 134",
+      "mtRef": "PSA 135",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 134 corresponds to MT Psalm 135 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 135",
+      "vulgateRef": "PSA 135",
+      "mtRef": "PSA 136",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 135 corresponds to MT Psalm 136 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 136",
+      "vulgateRef": "PSA 136",
+      "mtRef": "PSA 137",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 136 corresponds to MT Psalm 137 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 137",
+      "vulgateRef": "PSA 137",
+      "mtRef": "PSA 138",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 137 corresponds to MT Psalm 138 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 138",
+      "vulgateRef": "PSA 138",
+      "mtRef": "PSA 139",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 138 corresponds to MT Psalm 139 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 139",
+      "vulgateRef": "PSA 139",
+      "mtRef": "PSA 140",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 139 corresponds to MT Psalm 140 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 140",
+      "vulgateRef": "PSA 140",
+      "mtRef": "PSA 141",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 140 corresponds to MT Psalm 141 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 141",
+      "vulgateRef": "PSA 141",
+      "mtRef": "PSA 142",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 141 corresponds to MT Psalm 142 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 142",
+      "vulgateRef": "PSA 142",
+      "mtRef": "PSA 143",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 142 corresponds to MT Psalm 143 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 143",
+      "vulgateRef": "PSA 143",
+      "mtRef": "PSA 144",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 143 corresponds to MT Psalm 144 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 144",
+      "vulgateRef": "PSA 144",
+      "mtRef": "PSA 145",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 144 corresponds to MT Psalm 145 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 145",
+      "vulgateRef": "PSA 145",
+      "mtRef": "PSA 146",
+      "kind": "offset",
+      "note": "LXX/Vulgate Psalm 145 corresponds to MT Psalm 146 (-1 chapter offset)"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 146:1-11 + PSA 147:1-9",
+      "vulgateRef": "PSA 146:1-11 + PSA 147:1-9",
+      "mtRef": "PSA 147:1-20",
+      "kind": "split",
+      "note": "LXX and Vulgate split Hebrew Psalm 147 into Psalms 146 and 147"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 148-150",
+      "vulgateRef": "PSA 148-150",
+      "mtRef": "PSA 148-150",
+      "kind": "exact",
+      "note": "Psalms 148-150 align in chapter numbering across LXX, Vulgate, and MT"
+    },
+    {
+      "book": "PSA",
+      "lxxRef": "PSA 50:1-21",
+      "vulgateRef": "PSA 50:1-21",
+      "mtRef": "PSA 51:1-21",
+      "kind": "offset",
+      "note": "Illustrative superscription verse numbering: LXX/Vulgate Ps 50:1-2 = MT Ps 51:1-2 superscription (English 51:0)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 1-24",
+      "vulgateRef": "JER 1-24",
+      "mtRef": "JER 1-24",
+      "kind": "exact",
+      "note": "Jeremiah 1-24 align at chapter level across LXX, Vulgate, and MT (LXX is ~1/8 shorter overall)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 25:1-13",
+      "vulgateRef": "JER 25:1-13",
+      "mtRef": "JER 25:1-13",
+      "kind": "exact",
+      "note": "Jeremiah 25:1-13 precede the Oracles Against the Nations in LXX"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 25:14-20",
+      "vulgateRef": "JER 49:34-39",
+      "mtRef": "JER 49:34-39",
+      "kind": "reorder",
+      "note": "Oracle against Elam placed at LXX 25:14-20 vs MT/Vulgate 49:34-39"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 26:2-28",
+      "vulgateRef": "JER 46:1-28",
+      "mtRef": "JER 46:1-28",
+      "kind": "reorder",
+      "note": "Oracle against Egypt placed at LXX 26:2-28 vs MT/Vulgate 46:1-28"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 27:1-46",
+      "vulgateRef": "JER 50:1-46",
+      "mtRef": "JER 50:1-46",
+      "kind": "reorder",
+      "note": "Oracle against Babylon (part 1) placed at LXX ch. 27 vs MT/Vulgate ch. 50"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 28:1-64",
+      "vulgateRef": "JER 51:1-64",
+      "mtRef": "JER 51:1-64",
+      "kind": "reorder",
+      "note": "Oracle against Babylon (part 2) placed at LXX ch. 28 (60 vss) vs MT/Vulgate ch. 51 (64 vss)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 29:1-7",
+      "vulgateRef": "JER 47:1-7",
+      "mtRef": "JER 47:1-7",
+      "kind": "reorder",
+      "note": "Oracle against Philistia placed at LXX 29:1-7 vs MT/Vulgate 47:1-7"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 30:1-33",
+      "vulgateRef": "JER 49:1-33",
+      "mtRef": "JER 49:1-33",
+      "kind": "reorder",
+      "note": "Oracles against Edom, Ammon, Kedar/Hazor, and Damascus reordered in LXX ch. 30 vs MT/Vulgate 49:1-33"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 31:1-44",
+      "vulgateRef": "JER 48:1-47",
+      "mtRef": "JER 48:1-47",
+      "kind": "reorder",
+      "note": "Oracle against Moab placed at LXX ch. 31 vs MT/Vulgate ch. 48"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 32:15-38",
+      "vulgateRef": "JER 25:15-38",
+      "mtRef": "JER 25:15-38",
+      "kind": "reorder",
+      "note": "Cup of wrath vision at LXX 32:15-38 corresponds to MT/Vulgate 25:15-38"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 33",
+      "vulgateRef": "JER 26",
+      "mtRef": "JER 26",
+      "kind": "offset",
+      "note": "LXX Jeremiah 33 corresponds to MT/Vulgate Jeremiah 26 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 34",
+      "vulgateRef": "JER 27",
+      "mtRef": "JER 27",
+      "kind": "offset",
+      "note": "LXX Jeremiah 34 corresponds to MT/Vulgate Jeremiah 27 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 35",
+      "vulgateRef": "JER 28",
+      "mtRef": "JER 28",
+      "kind": "offset",
+      "note": "LXX Jeremiah 35 corresponds to MT/Vulgate Jeremiah 28 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 36",
+      "vulgateRef": "JER 29",
+      "mtRef": "JER 29",
+      "kind": "offset",
+      "note": "LXX Jeremiah 36 corresponds to MT/Vulgate Jeremiah 29 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 37",
+      "vulgateRef": "JER 30",
+      "mtRef": "JER 30",
+      "kind": "offset",
+      "note": "LXX Jeremiah 37 corresponds to MT/Vulgate Jeremiah 30 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 38",
+      "vulgateRef": "JER 31",
+      "mtRef": "JER 31",
+      "kind": "offset",
+      "note": "LXX Jeremiah 38 corresponds to MT/Vulgate Jeremiah 31 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 39",
+      "vulgateRef": "JER 32",
+      "mtRef": "JER 32",
+      "kind": "offset",
+      "note": "LXX Jeremiah 39 corresponds to MT/Vulgate Jeremiah 32 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 40",
+      "vulgateRef": "JER 33",
+      "mtRef": "JER 33",
+      "kind": "offset",
+      "note": "LXX Jeremiah 40 corresponds to MT/Vulgate Jeremiah 33 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 41",
+      "vulgateRef": "JER 34",
+      "mtRef": "JER 34",
+      "kind": "offset",
+      "note": "LXX Jeremiah 41 corresponds to MT/Vulgate Jeremiah 34 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 42",
+      "vulgateRef": "JER 35",
+      "mtRef": "JER 35",
+      "kind": "offset",
+      "note": "LXX Jeremiah 42 corresponds to MT/Vulgate Jeremiah 35 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 43",
+      "vulgateRef": "JER 36",
+      "mtRef": "JER 36",
+      "kind": "offset",
+      "note": "LXX Jeremiah 43 corresponds to MT/Vulgate Jeremiah 36 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 44",
+      "vulgateRef": "JER 37",
+      "mtRef": "JER 37",
+      "kind": "offset",
+      "note": "LXX Jeremiah 44 corresponds to MT/Vulgate Jeremiah 37 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 45",
+      "vulgateRef": "JER 38",
+      "mtRef": "JER 38",
+      "kind": "offset",
+      "note": "LXX Jeremiah 45 corresponds to MT/Vulgate Jeremiah 38 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 46",
+      "vulgateRef": "JER 39",
+      "mtRef": "JER 39",
+      "kind": "offset",
+      "note": "LXX Jeremiah 46 corresponds to MT/Vulgate Jeremiah 39 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 47",
+      "vulgateRef": "JER 40",
+      "mtRef": "JER 40",
+      "kind": "offset",
+      "note": "LXX Jeremiah 47 corresponds to MT/Vulgate Jeremiah 40 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 48",
+      "vulgateRef": "JER 41",
+      "mtRef": "JER 41",
+      "kind": "offset",
+      "note": "LXX Jeremiah 48 corresponds to MT/Vulgate Jeremiah 41 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 49",
+      "vulgateRef": "JER 42",
+      "mtRef": "JER 42",
+      "kind": "offset",
+      "note": "LXX Jeremiah 49 corresponds to MT/Vulgate Jeremiah 42 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 50",
+      "vulgateRef": "JER 43",
+      "mtRef": "JER 43",
+      "kind": "offset",
+      "note": "LXX Jeremiah 50 corresponds to MT/Vulgate Jeremiah 43 (+7 chapter offset)"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 51:1-30",
+      "vulgateRef": "JER 44:1-30",
+      "mtRef": "JER 44:1-30",
+      "kind": "offset",
+      "note": "LXX Jeremiah 51:1-30 corresponds to MT/Vulgate Jeremiah 44:1-30"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 51:31-35",
+      "vulgateRef": "JER 45:1-5",
+      "mtRef": "JER 45:1-5",
+      "kind": "merge",
+      "note": "Oracle to Baruch folded into LXX Jeremiah 51:31-35 vs MT/Vulgate 45:1-5"
+    },
+    {
+      "book": "JER",
+      "lxxRef": "JER 52:1-34",
+      "vulgateRef": "JER 52:1-34",
+      "mtRef": "JER 52:1-34",
+      "kind": "exact",
+      "note": "Historical appendix Jeremiah 52 aligns across LXX, Vulgate, and MT (LXX omits several verses)"
+    },
+    {
+      "book": "EXO",
+      "lxxRef": "EXO 35:1-35",
+      "vulgateRef": "EXO 35:1-35",
+      "mtRef": "EXO 35:1-35",
+      "kind": "exact",
+      "note": "Tabernacle offering instructions align at chapter level across LXX, Vulgate, and MT"
+    },
+    {
+      "book": "EXO",
+      "lxxRef": "EXO 36:8-38",
+      "vulgateRef": "EXO 39:1-31",
+      "mtRef": "EXO 39:1-31",
+      "kind": "reorder",
+      "note": "Priestly vestments placed in LXX Exodus 36:8-38 vs MT/Vulgate 39:1-31"
+    },
+    {
+      "book": "EXO",
+      "lxxRef": "EXO 37:1-21",
+      "vulgateRef": "EXO 36:8-38",
+      "mtRef": "EXO 36:8-38",
+      "kind": "reorder",
+      "note": "Tabernacle curtains, boards, and veil placed in LXX Exodus 37 vs MT/Vulgate 36:8-38"
+    },
+    {
+      "book": "EXO",
+      "lxxRef": "EXO 38:1-27",
+      "vulgateRef": "EXO 37:1-29 + EXO 38:1-20",
+      "mtRef": "EXO 37:1-29 + EXO 38:1-20",
+      "kind": "reorder",
+      "note": "Ark, table, lampstand, altar, and court condensed and reordered in LXX Exodus 38 vs MT/Vulgate 37-38"
+    },
+    {
+      "book": "EXO",
+      "lxxRef": "EXO 39:1-23",
+      "vulgateRef": "EXO 38:21-31 + EXO 39:32-43",
+      "mtRef": "EXO 38:21-31 + EXO 39:32-43",
+      "kind": "reorder",
+      "note": "Materials inventory and completion summary reordered in LXX Exodus 39"
+    },
+    {
+      "book": "EXO",
+      "lxxRef": "EXO 40:1-38",
+      "vulgateRef": "EXO 40:1-36",
+      "mtRef": "EXO 40:1-38",
+      "kind": "offset",
+      "note": "Tabernacle erection in Exodus 40 has minor verse-count differences (LXX 32 vss numbered 1-38, Vulgate 36, MT 38)"
+    },
+    {
+      "book": "JOB",
+      "lxxRef": "JOB 1-42",
+      "vulgateRef": "JOB 1-42",
+      "mtRef": "JOB 1-42",
+      "kind": "offset",
+      "note": "grcbrent Job preserves Sixtine/hexaplaric text (1082 vss vs Vulgate 1070 vss); OG Job was ~1/6 shorter than MT"
+    },
+    {
+      "book": "JOB",
+      "lxxRef": "JOB 2:9",
+      "vulgateRef": "JOB 2:9",
+      "mtRef": "JOB 2:9",
+      "kind": "offset",
+      "note": "LXX Job 2:9 contains the extended speech of Job's wife (2:9a-9e in grcbrent) absent from MT and Clementine Vulgate"
+    },
+    {
+      "book": "JOB",
+      "lxxRef": "JOB 42:17a-17e",
+      "vulgateRef": "JOB 42:16",
+      "mtRef": "JOB 42:17",
+      "kind": "lxx-only",
+      "note": "LXX Job 42:17a-17e includes the Greek genealogical postscript identifying Job with Jobab"
+    },
+    {
+      "book": "PRO",
+      "lxxRef": "PRO 24:1-22",
+      "vulgateRef": "PRO 24:1-22",
+      "mtRef": "PRO 24:1-22",
+      "kind": "exact",
+      "note": "Proverbs 24:1-22 align across LXX, Vulgate, and MT"
+    },
+    {
+      "book": "PRO",
+      "lxxRef": "PRO 24:23-36",
+      "vulgateRef": "PRO 30:1-14",
+      "mtRef": "PRO 30:1-14",
+      "kind": "reorder",
+      "note": "Words of Agur (part 1) placed at LXX Proverbs 24:23-36 vs MT/Vulgate 30:1-14"
+    },
+    {
+      "book": "PRO",
+      "lxxRef": "PRO 24:37-54",
+      "vulgateRef": "PRO 30:15-33",
+      "mtRef": "PRO 30:15-33",
+      "kind": "reorder",
+      "note": "Words of Agur (part 2) placed at LXX Proverbs 24:37-54 vs MT/Vulgate 30:15-33"
+    },
+    {
+      "book": "PRO",
+      "lxxRef": "PRO 24:55-62",
+      "vulgateRef": "PRO 31:1-9",
+      "mtRef": "PRO 31:1-9",
+      "kind": "reorder",
+      "note": "Words of Lemuel placed at LXX Proverbs 24:55-62 vs MT/Vulgate 31:1-9"
+    },
+    {
+      "book": "PRO",
+      "lxxRef": "PRO 25-29",
+      "vulgateRef": "PRO 25-29",
+      "mtRef": "PRO 25-29",
+      "kind": "exact",
+      "note": "Hezekian proverbs (chs. 25-29) align at chapter level across LXX, Vulgate, and MT"
+    },
+    {
+      "book": "PRO",
+      "lxxRef": "PRO 31:10-31",
+      "vulgateRef": "PRO 31:10-31",
+      "mtRef": "PRO 31:10-31",
+      "kind": "exact",
+      "note": "Acrostic poem of the valiant woman aligns at 31:10-31 across LXX, Vulgate, and MT"
+    },
+    {
+      "book": "1SA",
+      "lxxRef": "1SA 1-31",
+      "vulgateRef": "1SA 1-31",
+      "mtRef": "1SA 1-31",
+      "kind": "exact",
+      "note": "1 Samuel = LXX 1 Kingdoms (Βασιλειῶν Αʹ) = Vulgate 1 Kings (1 Regum)"
+    },
+    {
+      "book": "1SA",
+      "lxxRef": "1SA 17:1-54",
+      "vulgateRef": "1SA 17:1-58",
+      "mtRef": "1SA 17:1-58",
+      "kind": "offset",
+      "note": "David and Goliath: LXX omits MT/Vulgate 17:12-31 and 17:55-58 (shorter Vaticanus/Brenton text, 32 vss)"
+    },
+    {
+      "book": "1SA",
+      "lxxRef": "1SA 20:42",
+      "vulgateRef": "1SA 20:42-43",
+      "mtRef": "1SA 20:42",
+      "kind": "offset",
+      "note": "Chapter boundary shift: Vulgate 20:43 corresponds to MT/LXX 21:1"
+    },
+    {
+      "book": "2SA",
+      "lxxRef": "2SA 1-24",
+      "vulgateRef": "2SA 1-24",
+      "mtRef": "2SA 1-24",
+      "kind": "exact",
+      "note": "2 Samuel = LXX 2 Kingdoms (Βασιλειῶν Βʹ) = Vulgate 2 Kings (2 Regum)"
+    },
+    {
+      "book": "1KI",
+      "lxxRef": "1KI 1-19",
+      "vulgateRef": "1KI 1-19",
+      "mtRef": "1KI 1-19",
+      "kind": "exact",
+      "note": "1 Kings = LXX 3 Kingdoms (Βασιλειῶν Γʹ) = Vulgate 3 Kings (3 Regum); LXX ch. 2 contains Greek miscellanies"
+    },
+    {
+      "book": "1KI",
+      "lxxRef": "1KI 20:1-29",
+      "vulgateRef": "1KI 21:1-29",
+      "mtRef": "1KI 21:1-29",
+      "kind": "reorder",
+      "note": "Naboth's vineyard is ch. 20 in LXX 3 Kingdoms vs ch. 21 in MT and Vulgate"
+    },
+    {
+      "book": "1KI",
+      "lxxRef": "1KI 21:1-43",
+      "vulgateRef": "1KI 20:1-43",
+      "mtRef": "1KI 20:1-43",
+      "kind": "reorder",
+      "note": "Aramean wars (Ben-hadad) are ch. 21 in LXX 3 Kingdoms vs ch. 20 in MT and Vulgate"
+    },
+    {
+      "book": "1KI",
+      "lxxRef": "1KI 22:1-54",
+      "vulgateRef": "1KI 22:1-54",
+      "mtRef": "1KI 22:1-54",
+      "kind": "exact",
+      "note": "1 Kings 22 aligns across LXX, Vulgate, and MT"
+    },
+    {
+      "book": "2KI",
+      "lxxRef": "2KI 1-25",
+      "vulgateRef": "2KI 1-25",
+      "mtRef": "2KI 1-25",
+      "kind": "exact",
+      "note": "2 Kings = LXX 4 Kingdoms (Βασιλειῶν Δʹ) = Vulgate 4 Kings (4 Regum)"
+    },
+    {
+      "book": "EST",
+      "lxxRef": "EST 1:1b-1r",
+      "vulgateRef": "EST 11:2-12:6",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Esther Addition A (Mordecai's dream & plot): integrated before 1:1 in LXX, appended as 11:2-12:6 in Vulgate, absent in MT"
+    },
+    {
+      "book": "EST",
+      "lxxRef": "EST 3:13a-13g",
+      "vulgateRef": "EST 13:1-7",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Esther Addition B (Artaxerxes' first edict): integrated at LXX 3:13a-g, appended as Vulgate 13:1-7, absent in MT"
+    },
+    {
+      "book": "EST",
+      "lxxRef": "EST 4:17a-17z",
+      "vulgateRef": "EST 13:8-14:19",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Esther Addition C (Prayers of Mordecai & Esther): integrated at LXX 4:17a-z, appended as Vulgate 13:8-14:19, absent in MT"
+    },
+    {
+      "book": "EST",
+      "lxxRef": "EST 5:1a-1f + EST 5:2a-2b",
+      "vulgateRef": "EST 15:1-19",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Esther Addition D (Esther before the king): integrated at LXX 5:1a-2b, appended as Vulgate 15:1-19, absent in MT"
+    },
+    {
+      "book": "EST",
+      "lxxRef": "EST 8:12a-12x",
+      "vulgateRef": "EST 16:1-24",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Esther Addition E (Artaxerxes' second edict): integrated at LXX 8:12a-x, appended as Vulgate 16:1-24, absent in MT"
+    },
+    {
+      "book": "EST",
+      "lxxRef": "EST 10:3a-3l",
+      "vulgateRef": "EST 10:4-11:1",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Esther Addition F (Interpretation of dream & colophon): LXX 10:3a-l, Vulgate 10:4-11:1, absent in MT"
+    },
+    {
+      "book": "DAN",
+      "lxxRef": "DAN 3:1-23",
+      "vulgateRef": "DAN 3:1-23",
+      "mtRef": "DAN 3:1-23",
+      "kind": "exact",
+      "note": "Daniel 3:1-23 align across LXX (Theodotion), Vulgate, and MT"
+    },
+    {
+      "book": "DAN",
+      "lxxRef": "DAN 3:24-90",
+      "vulgateRef": "DAN 3:24-90",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Prayer of Azariah and Song of the Three Young Men: LXX/Vulgate Daniel 3:24-90, absent in MT"
+    },
+    {
+      "book": "DAN",
+      "lxxRef": "DAN 3:91-97",
+      "vulgateRef": "DAN 3:91-100",
+      "mtRef": "DAN 3:24-30",
+      "kind": "offset",
+      "note": "Post-furnace narrative resumes at LXX 3:91-97 / Vulgate 3:91-100 = MT 3:24-30 (Vulgate 3:98-100 = MT 4:1-3)"
+    },
+    {
+      "book": "DAN",
+      "lxxRef": "DAN 13:1-64",
+      "vulgateRef": "DAN 13:1-65",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Susanna: folded as Daniel ch. 13 in Catholic canon (grcbrent SUS -> DAN 13:1-64; Vulgate 13:1-65), absent in MT"
+    },
+    {
+      "book": "DAN",
+      "lxxRef": "DAN 14:1-42",
+      "vulgateRef": "DAN 14:1-42",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Bel and the Dragon: folded as Daniel ch. 14 in Catholic canon (grcbrent BEL -> DAN 14:1-42; Vulgate 14:1-42), absent in MT"
+    },
+    {
+      "book": "BAR",
+      "lxxRef": "BAR 1-5",
+      "vulgateRef": "BAR 1-5",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Baruch 1-5: Deuterocanonical in LXX and Vulgate, absent in MT"
+    },
+    {
+      "book": "BAR",
+      "lxxRef": "BAR 6:1-73",
+      "vulgateRef": "BAR 6:1-72",
+      "mtRef": "",
+      "kind": "lxx-only",
+      "note": "Letter of Jeremiah: separate book LJE in grcbrent folded as Baruch ch. 6 (6:1-73 vs Vulgate 6:1-72 due to heading v.1), absent in MT"
+    },
+    {
+      "book": "GEN",
+      "lxxRef": "GEN 32:1",
+      "vulgateRef": "GEN 31:55",
+      "mtRef": "GEN 32:1",
+      "kind": "offset",
+      "note": "Laban's farewell: Vulgate 31:55 corresponds to MT and LXX 32:1"
+    },
+    {
+      "book": "EXO",
+      "lxxRef": "EXO 7:26-29",
+      "vulgateRef": "EXO 8:1-4",
+      "mtRef": "EXO 7:26-29",
+      "kind": "offset",
+      "note": "Plague of frogs intro: MT and LXX Exodus 7:26-29 correspond to Vulgate 8:1-4"
+    },
+    {
+      "book": "NUM",
+      "lxxRef": "NUM 17:1-15",
+      "vulgateRef": "NUM 16:36-50",
+      "mtRef": "NUM 17:1-15",
+      "kind": "offset",
+      "note": "Censers and plague: MT and LXX Numbers 17:1-15 correspond to Vulgate 16:36-50"
+    },
+    {
+      "book": "DEU",
+      "lxxRef": "DEU 13:1",
+      "vulgateRef": "DEU 12:32",
+      "mtRef": "DEU 13:1",
+      "kind": "offset",
+      "note": "MT and LXX Deuteronomy 13:1 correspond to Vulgate 12:32"
+    },
+    {
+      "book": "DEU",
+      "lxxRef": "DEU 23:1",
+      "vulgateRef": "DEU 22:30",
+      "mtRef": "DEU 23:1",
+      "kind": "offset",
+      "note": "MT and LXX Deuteronomy 23:1 correspond to Vulgate 22:30"
+    },
+    {
+      "book": "ISA",
+      "lxxRef": "ISA 8:23",
+      "vulgateRef": "ISA 9:1",
+      "mtRef": "ISA 8:23",
+      "kind": "offset",
+      "note": "MT and LXX Isaiah 8:23 correspond to Vulgate 9:1"
+    },
+    {
+      "book": "HOS",
+      "lxxRef": "HOS 2:1-2",
+      "vulgateRef": "HOS 1:10-11",
+      "mtRef": "HOS 2:1-2",
+      "kind": "offset",
+      "note": "MT and LXX Hosea 2:1-2 correspond to Vulgate 1:10-11"
+    },
+    {
+      "book": "JOL",
+      "lxxRef": "JOL 3:1-5",
+      "vulgateRef": "JOL 2:28-32",
+      "mtRef": "JOL 3:1-5",
+      "kind": "offset",
+      "note": "Outpouring of the Spirit: MT and LXX Joel 3:1-5 correspond to Vulgate 2:28-32"
+    },
+    {
+      "book": "JOL",
+      "lxxRef": "JOL 4:1-21",
+      "vulgateRef": "JOL 3:1-21",
+      "mtRef": "JOL 4:1-21",
+      "kind": "offset",
+      "note": "Judgment in Valley of Jehoshaphat: MT and LXX Joel 4:1-21 correspond to Vulgate 3:1-21"
+    },
+    {
+      "book": "JON",
+      "lxxRef": "JON 2:1",
+      "vulgateRef": "JON 2:1",
+      "mtRef": "JON 2:1",
+      "kind": "exact",
+      "note": "MT, LXX, and Vulgate align at Jonah 2:1 (English KJV/DRBO places this at 1:17)"
+    },
+    {
+      "book": "MIC",
+      "lxxRef": "MIC 4:14",
+      "vulgateRef": "MIC 5:1",
+      "mtRef": "MIC 4:14",
+      "kind": "offset",
+      "note": "MT and LXX Micah 4:14 correspond to Vulgate 5:1"
+    },
+    {
+      "book": "NAM",
+      "lxxRef": "NAM 2:1",
+      "vulgateRef": "NAM 1:15",
+      "mtRef": "NAM 2:1",
+      "kind": "offset",
+      "note": "MT and LXX Nahum 2:1 correspond to Vulgate 1:15"
+    },
+    {
+      "book": "ZEC",
+      "lxxRef": "ZEC 2:1-4",
+      "vulgateRef": "ZEC 1:18-21",
+      "mtRef": "ZEC 2:1-4",
+      "kind": "offset",
+      "note": "Four horns and four craftsmen: MT and LXX Zechariah 2:1-4 correspond to Vulgate 1:18-21"
+    },
+    {
+      "book": "MAL",
+      "lxxRef": "MAL 3:19-24",
+      "vulgateRef": "MAL 4:1-6",
+      "mtRef": "MAL 3:19-24",
+      "kind": "offset",
+      "note": "Day of the Lord & Elijah: MT and LXX Malachi 3:19-24 correspond to Vulgate 4:1-6"
+    },
+    {
+      "book": "3JN",
+      "lxxRef": "3JN 1:14-15",
+      "vulgateRef": "3JN 1:14",
+      "mtRef": "",
+      "kind": "split",
+      "note": "SBLGNT splits the closing greeting of 3 John into 1:14-15 vs single verse 1:14 in Clementine Vulgate"
+    },
+    {
+      "book": "REV",
+      "lxxRef": "REV 12:18",
+      "vulgateRef": "REV 12:18",
+      "mtRef": "",
+      "kind": "exact",
+      "note": "Both SBLGNT and Clementine Vulgate place 'And he stood on the sand of the sea' at 12:18 (KJV/TR merges into 13:1)"
+    },
+    {
+      "book": "REV",
+      "lxxRef": "REV 20:7-10",
+      "vulgateRef": "REV 20:7-10",
+      "mtRef": "",
+      "kind": "exact",
+      "note": "SBLGNT and Clementine Vulgate align on Rev 20:7-10 (Gog & Magog; verified 15 verses in Rev 20 in both)"
+    }
+  ]
+}

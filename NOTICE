@@ -1,0 +1,12 @@
+Greek Learner (POC)
+Copyright (c) 2026 James Kelly
+
+Third-party textual and lexical sources (see docs/SOURCES.md and vendor/SOURCE_PINS.md):
+- eBible grcbrent (Brenton Septuagint, 46-book Catholic OT): Public Domain.
+- eBible englxxup (Updated Brenton English OT): Public Domain.
+- Faithlife SBLGNT (27-book NT): CC BY 4.0.
+- Clear-Bible/macula-greek (stripped SBLGNT morphology, 0 MARBLE fields): CC BY 4.0.
+- STEPBible TBESG (Extended Strong's Greek Lexicon, Tyndale House / STEPBible.org): CC BY 4.0.
+- Dodson Greek Lexicon: CC0 1.0 Universal.
+- Abbott-Smith Manual Greek Lexicon of the New Testament (1922 TEI XML): Public Domain.
+- Douay-Rheims Challoner (NT English): Public Domain.
