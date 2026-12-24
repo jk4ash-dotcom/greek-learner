@@ -122403,11 +122403,6 @@
       "pos": "proper noun",
       "glossId": "lxx:proper:λοδαδιδ"
     },
-    "Λυεὶ": {
-      "lemma": "λύω",
-      "pos": "verb",
-      "glossId": "tbesg:G3089"
-    },
     "Λυσίμαχον": {
       "lemma": "Λυσίμαχον",
       "pos": "proper noun",
@@ -122717,11 +122712,6 @@
       "lemma": "Νασθιὲ",
       "pos": "proper noun",
       "glossId": "lxx:proper:νασθιε"
-    },
-    "Ναὶ": {
-      "lemma": "Ναΐ",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:ναι"
     },
     "Νεεμία": {
       "lemma": "Νεεμία",
@@ -129208,11 +129198,6 @@
       "pos": "adjective",
       "glossId": "tbesg:G5571"
     },
-    "ψεύδῃ": {
-      "lemma": "ψεῦδος",
-      "pos": "noun",
-      "glossId": "tbesg:G5579"
-    },
     "ψεῦδος": {
       "lemma": "ψεῦδος",
       "pos": "noun",
@@ -129697,11 +129682,6 @@
       "lemma": "ἀνθράκινος",
       "pos": "adjective",
       "glossId": "tbesg:G20078"
-    },
-    "ἀνοίξει": {
-      "lemma": "ἄνοιξις",
-      "pos": "noun",
-      "glossId": "tbesg:G0457"
     },
     "ἀνοιγήσονται": {
       "lemma": "ἀνοίγω",
@@ -131042,11 +131022,6 @@
       "lemma": "Ἀχραθαῖος",
       "pos": "proper noun",
       "glossId": "lxx:proper:αχραθαιοσ"
-    },
-    "Ἀῒ": {
-      "lemma": "ὁ",
-      "pos": "article",
-      "glossId": "tbesg:G3588"
     },
     "Ἁμὰν": {
       "lemma": "Ἀμάν",
@@ -133982,11 +133957,6 @@
       "lemma": "Ἰαϊὴλ",
       "pos": "proper noun",
       "glossId": "lxx:proper:ιαιηλ"
-    },
-    "Ἰδούα": {
-      "lemma": "ἰδού",
-      "pos": "interjection",
-      "glossId": "tbesg:G2400"
     },
     "Ἰεδαΐα": {
       "lemma": "Ἰεδαΐα",
@@ -242189,18 +242159,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G20078"
     },
-    "tbesg:G0457": {
-      "id": "tbesg:G0457",
-      "lemma": "ἄνοιξις",
-      "pos": "noun",
-      "primary": "opening",
-      "senses": [
-        "opening"
-      ],
-      "definition": "<b>ἄνοιξις</b>, -εως, ἡ<BR /> (ἀνοίγω), <BR /><b>an opening </b>(in M<i>Gr.</i>, springtime): ἐν ἀ., as often as I open, <ref='Eph.6.19.'>Eph.6:19.</ref>†<BR /> (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G0457"
-    },
     "tbesg:G0462": {
       "id": "tbesg:G0462",
       "lemma": "ἀνόσιος",
@@ -245345,9 +245303,10 @@
       "id": "tbesg:G2450",
       "lemma": "Ἰουδαΐζω",
       "pos": "verb",
-      "primary": "Jew",
+      "primary": "to become a Jew, live as a Jew",
       "senses": [
-        "Jew"
+        "to become a Jew",
+        "live as a Jew"
       ],
       "definition": "<b>Ἰουδαΐζω</b><BR /> (Ἰουδαῖος), [in LXX: <ref='Est.8.17'>Est.8:17</ref> (יָהַד hith.)* ;] <BR /><b>to can-form to Jewish practice, to Judaize</b>: <ref='Gal.2.14.'>Gal.2:14.</ref>†<BR /> (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
@@ -247822,18 +247781,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G8022"
     },
-    "lxx:proper:κυδιωσ": {
-      "id": "lxx:proper:κυδιωσ",
-      "lemma": "Κυδίως",
-      "pos": "proper noun",
-      "primary": "Kudios",
-      "senses": [
-        "Kudios"
-      ],
-      "definition": "Proper name Kudios (LXX Greek Κυδίως).",
-      "source": "Curated LXX Proper Name (Public Domain)",
-      "strong": ""
-    },
     "lxx:curated:κωνωπειον": {
       "id": "lxx:curated:κωνωπειον",
       "lemma": "κωνωπεῖον",
@@ -249317,6 +249264,19 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:curated:κυριωσ": {
+      "id": "lxx:curated:κυριωσ",
+      "lemma": "κυρίως",
+      "pos": "adverb",
+      "primary": "properly, literally",
+      "senses": [
+        "properly",
+        "literally"
+      ],
+      "definition": "properly, literally, strictly speaking",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
     "tbesg:G1047": {
       "id": "tbesg:G1047",
       "lemma": "γάζα",
@@ -249522,6 +249482,18 @@
       "source": "Curated LXX Proper Name (Public Domain)",
       "strong": ""
     },
+    "lxx:proper:αι": {
+      "id": "lxx:proper:αι",
+      "lemma": "Ἀΐ",
+      "pos": "proper noun",
+      "primary": "Ai",
+      "senses": [
+        "Ai"
+      ],
+      "definition": "Proper name Ai (LXX Greek Ἀΐ), the town near Bethel.",
+      "source": "Curated LXX Proper Name (Public Domain)",
+      "strong": ""
+    },
     "lxx:proper:αμαν": {
       "id": "lxx:proper:αμαν",
       "lemma": "Ἀμάν",
@@ -249639,6 +249611,18 @@
         "Jama (Gilalai/Maai)"
       ],
       "definition": "Proper name Jama (Gilalai/Maai) (LXX Greek Ἰαμά).",
+      "source": "Curated LXX Proper Name (Public Domain)",
+      "strong": ""
+    },
+    "lxx:proper:ιδουα": {
+      "id": "lxx:proper:ιδουα",
+      "lemma": "Ἰδούα",
+      "pos": "proper noun",
+      "primary": "Jaddua",
+      "senses": [
+        "Jaddua"
+      ],
+      "definition": "Proper name Jaddua (LXX Greek Ἰδούα).",
       "source": "Curated LXX Proper Name (Public Domain)",
       "strong": ""
     },
@@ -250438,9 +250422,57 @@
     },
     "Tob.1.2:14": {
       "surface": "κυδίως",
-      "lemma": "Κυδίως",
+      "lemma": "κυρίως",
+      "pos": "adverb",
+      "glossId": "lxx:curated:κυριωσ"
+    },
+    "Neh.6.8:19": {
+      "surface": "ψεύδῃ",
+      "lemma": "ψεύδομαι",
+      "pos": "verb",
+      "glossId": "tbesg:G5574"
+    },
+    "Tob.11.7:6": {
+      "surface": "ἀνοίξει",
+      "lemma": "ἀνοίγω",
+      "pos": "verb",
+      "glossId": "tbesg:G0455"
+    },
+    "Jdt.16.17:8": {
+      "surface": "ἐκδικήσει",
+      "lemma": "ἐκδικέω",
+      "pos": "verb",
+      "glossId": "tbesg:G1556"
+    },
+    "Neh.7.32:3": {
+      "surface": "Ἀῒ",
+      "lemma": "Ἀΐ",
       "pos": "proper noun",
-      "glossId": "lxx:proper:κυδιωσ"
+      "glossId": "lxx:proper:αι"
+    },
+    "Neh.12.22:11": {
+      "surface": "Ἰδούα",
+      "lemma": "Ἰδούα",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ιδουα"
+    },
+    "Neh.12.23:2": {
+      "surface": "Λυεὶ",
+      "lemma": "Λευί",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:λευι"
+    },
+    "Jdt.9.12:0": {
+      "surface": "Ναὶ",
+      "lemma": "ναί",
+      "pos": "particle",
+      "glossId": "tbesg:G3483"
+    },
+    "Esth.8.17:28": {
+      "surface": "Ἰουδάϊζον",
+      "lemma": "Ἰουδαΐζω",
+      "pos": "verb",
+      "glossId": "tbesg:G2450"
     }
   }
 }

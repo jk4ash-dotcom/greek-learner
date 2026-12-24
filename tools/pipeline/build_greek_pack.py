@@ -20,7 +20,7 @@ HTML_TAG_RE = re.compile(r"<[^>]+>")
 WHITESPACE_RE = re.compile(r"\s+")
 SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:)])")
 SPACE_AFTER_OPEN_RE = re.compile(r"([(\[])\s+")
-SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({("Gen.46.31:27", "χαναὰν"), ("2Kgs.25.10:9", "χαλδαίων"), ("1Chr.21.1:13", "ἰσραήλ"), ("1Chr.21.2:4", "δαυὶδ"), ("Neh.12.17:9", "βαλγὰς"), ("Tob.1.2:14", "κυδίως")})
+SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({("Gen.46.31:27", "χαναὰν"), ("2Kgs.25.10:9", "χαλδαίων"), ("1Chr.21.1:13", "ἰσραήλ"), ("1Chr.21.2:4", "δαυὶδ"), ("Neh.12.17:9", "βαλγὰς")})
 ALLOWED_POS = frozenset(
     {
         "noun",

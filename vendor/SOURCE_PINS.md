@@ -58,5 +58,5 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/jdt.json` | `60848a2ae6a28f506e852d0a079399e7234bd8d11d7b7937a8e581cdde6ce9d6` | Judith 1–16 English companion |
 | `vendor/grcbrent/esth.json` | `3e1eb25c4e1a98f7504039ec09e717bc0d5ed73295fe3eb2f811b27503e3ba5e` | Esther 1–10 Greek text (88 Brenton lettered sub-verses merged: Additions A–F) |
 | `vendor/englxxup/esth.json` | `1fbcedc8327c87abc049844ed23df70c8276aedd4e55c64b4b76fcebd071a883` | Esther 1–10 English companion (matching Additions A–F sub-verse merge) |
-| `vendor/lexicon/lexicon.json` | `50a8885350ed53552a5c29a2b3bb892522e01fbfece4125ba9691b0782eb1114` | Full curated 19-book Gen–Esth lexicon (27,600 token analyses, 127 verse overrides, 9,184 shipped glosses) |
+| `vendor/lexicon/lexicon.json` | `0af48cbffa33739a2bf99cf094297961723487ae14a0cec5e55704280a4f3e70` | Full curated 19-book Gen–Esth lexicon (27,594 token analyses, 135 verse overrides, 9,185 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |
