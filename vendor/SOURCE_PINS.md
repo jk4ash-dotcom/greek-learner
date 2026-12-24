@@ -113,7 +113,7 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/1macc.json` | `6b4d67630f61c3abb072b4168f27be34bfe124b38158a36eaa9168a2bc65ab47` | 1 Maccabees 1–16 English companion (924 verses; 100% Greek↔English parity) |
 | `vendor/grcbrent/2macc.json` | `96b41aee98049391cf64ef83ffc883e979adcdf700d0f6886f3471ea75758d0e` | 2 Maccabees 1–15 Greek text (555 verses, 11,979 tokens; 0 lettered sub-verses) |
 | `vendor/englxxup/2macc.json` | `dd2ca97db6f76c9dc49b8481809be74fc5b295277d93a3740d324cb9ef81a1b6` | 2 Maccabees 1–15 English companion (555 verses; 100% Greek↔English parity) |
-| `vendor/lexicon/lexicon.json` | `002de1245c62e7f25e84087445db56d1f1b1031796d413efff33739f0c74797f` | Curated 58-book Catholic OT + NT Batches 1–2 lexicon (50,517 OT token analyses, 493 OT verse overrides, 14,278 shipped glosses) |
+| `vendor/lexicon/lexicon.json` | `8e03fa13a13a0037a1b1c54a8b20460707646f3436deb5d17312cee4f449aa21` | Curated 73-book Complete Catholic Bible lexicon (50,517 OT token analyses, 493 OT verse overrides, 14,636 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |
 
 ## New Testament Batch 1 — Four Gospels (`0.1.16-poc`, 50/73 Books)
@@ -169,3 +169,49 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/drbo/phil.json` | `c64cc4bba6d925600a7140ddfadaf728ce8c1d3c97943bb91bf23a9d7cb9d15b` | Philippians 1–4 Douay-Rheims Challoner English companion (104 verses) |
 | `vendor/sblgnt_macula/col.json` | `79265606dfc76c980e7810c231b624a3269c202b1583d7631ea559215e594dcf` | Colossians 1–4 SBLGNT + stripped Macula morphology (95 verses, 1,580 tokens) |
 | `vendor/drbo/col.json` | `eb99e1b52dffb3bdffe3c8e5bf62329cfc71281d327001d41db9c4cbede44273` | Colossians 1–4 Douay-Rheims Challoner English companion (95 verses) |
+
+## New Testament Batch 3 — Remaining Pauline Epistles, Hebrews, Catholic Epistles & Revelation (`0.1.18-poc`, 73/73 Books — Full Catholic Canon)
+- **Greek text:** `Faithlife/SBLGNT` (CC BY 4.0); `Titus 3:13` restores SBLGNT uppercase `Ζηνᾶν` (fixing an upstream `macula-greek` lowercase typo `ζηνᾶν`).
+- **Morphology & lemmas:** stripped `Clear-Bible/macula-greek` (CC BY 4.0; `@ln`/`@domain`/MARBLE columns and Macula English glosses strictly stripped; upstream `tokens.tsv` SHA-256 `ecac8ae9512a952c91a23426edf48d4021bd76c58fb296d460c7b2d891e79a94`).
+- **English companion:** Douay-Rheims Challoner NT (`drbo.org`, Public Domain), aligned 1-to-1 to SBLGNT verse keys with 0 dropped SBLGNT verses and 0 dropped DR clauses:
+  - `1Thess 4:11–18`: DR `4:11` split into SBLGNT `4:11` + `4:12`; DR `4:12–17` → SBLGNT `4:13–18`.
+  - `2Thess 2:10–17`: DR `2:10` split into SBLGNT `2:10` + `2:11`; DR `2:11–16` → SBLGNT `2:12–17`.
+  - `2Tim 4:8–10`: DR `4:8` trailing clause moved to SBLGNT `4:9`; DR `4:9` + `4:10` combined into SBLGNT `4:10`.
+  - `Jas 4:12–15`: DR `4:13` opening moved to SBLGNT `4:12`; DR `4:15` opening moved to SBLGNT `4:14`.
+  - `3John 1:14–15`: DR `1:14` split into SBLGNT `1:14` + `1:15`.
+  - `Rev 20:7–10`: DR `20:7` split into SBLGNT `20:7` + `20:8`; DR `20:8` + opening of DR `20:9` combined into SBLGNT `20:9`; trailing clause of DR `20:9` + `20:10` combined into SBLGNT `20:10`.
+  - `1John 5:7–8`: retains the traditional Clementine Vulgate / Douay-Rheims *Comma Johanneum* in `5:7` and on earth in `5:8`, aligned 1-to-1 to SBLGNT `5:7–8`.
+  - `Rev 12:18` / `13:1`: already 1-to-1 aligned on `drbo.org`.
+
+| Vendored File | SHA-256 | Notes |
+| --- | --- | --- |
+| `vendor/sblgnt_macula/1thess.json` | `2b2a37d12a6063672f782ba0571a4b177afd4a2376245bb4f3fbf1ff3d85cbbf` | 1 Thessalonians 1–5 SBLGNT + stripped Macula morphology (89 verses, 1,473 tokens) |
+| `vendor/drbo/1thess.json` | `4e48d17df72e0beb4695a78edfffec017b37e49c5cb7e68211cf5687c550edfc` | 1 Thessalonians 1–5 Douay-Rheims Challoner English companion (89 verses) |
+| `vendor/sblgnt_macula/2thess.json` | `f82206b6b0f6d8ddc89bacdb9b3105dbf24bd584542c57a85f0eb0fc4a91bcfb` | 2 Thessalonians 1–3 SBLGNT + stripped Macula morphology (47 verses, 820 tokens) |
+| `vendor/drbo/2thess.json` | `e1e85a5326ec0e98343abc2ecafa1d6b240193b588f1d1a2b202a80c8df3537b` | 2 Thessalonians 1–3 Douay-Rheims Challoner English companion (47 verses) |
+| `vendor/sblgnt_macula/1tim.json` | `ca8bf4290cd02fa5ced152f7055d6f2479d53ead042799c36a1e1b1ea0bd4b25` | 1 Timothy 1–6 SBLGNT + stripped Macula morphology (113 verses, 1,591 tokens) |
+| `vendor/drbo/1tim.json` | `4e88c44fcdf56379a46ad11dbc06810276911193a8bcc74bbefa0661b71c5a1a` | 1 Timothy 1–6 Douay-Rheims Challoner English companion (113 verses) |
+| `vendor/sblgnt_macula/2tim.json` | `1ef276408cc02a801c5c0b8fac062fd64e1786a1b045b212cdce99138b5dd451` | 2 Timothy 1–4 SBLGNT + stripped Macula morphology (83 verses, 1,235 tokens) |
+| `vendor/drbo/2tim.json` | `48f8a868f3ad6c6f70c9c009b687dd55c391587913fa879ec40ae7eabce1b587` | 2 Timothy 1–4 Douay-Rheims Challoner English companion (83 verses) |
+| `vendor/sblgnt_macula/titus.json` | `35877251bc7cb628129a2834fccf4e9dc4a03314681f96cdf5652bc4d2120ab6` | Titus 1–3 SBLGNT + stripped Macula morphology (46 verses, 659 tokens) |
+| `vendor/drbo/titus.json` | `ba2edf804b2539b640b0199c942df5abfb5616ce0ac277149944b752b0ef3601` | Titus 1–3 Douay-Rheims Challoner English companion (46 verses) |
+| `vendor/sblgnt_macula/phlm.json` | `3762608a87c5816b79997e541db48bca10f58552b9664645abe6f2fef1830d82` | Philemon 1 SBLGNT + stripped Macula morphology (25 verses, 334 tokens) |
+| `vendor/drbo/phlm.json` | `6d1365b3b123fd64115941634bcddbad038560313a606f299f19484cbd152b32` | Philemon 1 Douay-Rheims Challoner English companion (25 verses) |
+| `vendor/sblgnt_macula/heb.json` | `3768e4ce9fd23f1286588df734c067fc3657bc2e6783a0c36d6c3c102487d836` | Hebrews 1–13 SBLGNT + stripped Macula morphology (303 verses, 4,935 tokens) |
+| `vendor/drbo/heb.json` | `20e65e018322908bce1ea65b1de74b7ddcb40e7b6ab48652ec185b9a2f150dad` | Hebrews 1–13 Douay-Rheims Challoner English companion (303 verses) |
+| `vendor/sblgnt_macula/jas.json` | `e1b7335978f804a15584bc6705280168576ae667309e649dbb9ec3255c48f184` | James 1–5 SBLGNT + stripped Macula morphology (108 verses, 1,739 tokens) |
+| `vendor/drbo/jas.json` | `773704608dae5afa0c3d49ebc32cf8fa62ef90fe8561b2e0dc85d332e729717a` | James 1–5 Douay-Rheims Challoner English companion (108 verses) |
+| `vendor/sblgnt_macula/1pet.json` | `4b17ee418bd5a5a49bed88849109da9b0090f7707d23ab1d3e10ba087c056dc3` | 1 Peter 1–5 SBLGNT + stripped Macula morphology (105 verses, 1,678 tokens) |
+| `vendor/drbo/1pet.json` | `9fbf295c7268ac2da588d39f5451d60928b553444b16dba9ebbc5fe1d5b1c186` | 1 Peter 1–5 Douay-Rheims Challoner English companion (105 verses) |
+| `vendor/sblgnt_macula/2pet.json` | `d2d64420e60907a352c90f32a6bfbc2882b83c301b0d828b9903de9e24b919b9` | 2 Peter 1–3 SBLGNT + stripped Macula morphology (61 verses, 1,098 tokens) |
+| `vendor/drbo/2pet.json` | `d8339ee77be71e6ffaaf281b315e670430e0c0b860a678456d56dd132bc6c9e3` | 2 Peter 1–3 Douay-Rheims Challoner English companion (61 verses) |
+| `vendor/sblgnt_macula/1john.json` | `1bee1bb8ceb6d1d021d14dac574abe0f4cd14f03e2e77e392e81a3d83c23a4c3` | 1 John 1–5 SBLGNT + stripped Macula morphology (105 verses, 2,137 tokens) |
+| `vendor/drbo/1john.json` | `37da1eb93558d1abef8727e005bb0ced26ee1d7f5f28d85b6c5e08c109cbbbd5` | 1 John 1–5 Douay-Rheims Challoner English companion (105 verses) |
+| `vendor/sblgnt_macula/2john.json` | `879fcc5977b590aee9975977aaff2fdb6fe364e86c6ccb7e54220a42dde3bbb1` | 2 John 1 SBLGNT + stripped Macula morphology (13 verses, 245 tokens) |
+| `vendor/drbo/2john.json` | `ab8184182faded4b9bf5cdd434e1ad53b37b9a2a919e2ec21b163f0dad442a0e` | 2 John 1 Douay-Rheims Challoner English companion (13 verses) |
+| `vendor/sblgnt_macula/3john.json` | `0829450213aee12c2d82aee6ef53ffec6b598015876a4c1c3a95e297724ff3d9` | 3 John 1 SBLGNT + stripped Macula morphology (15 verses, 219 tokens) |
+| `vendor/drbo/3john.json` | `337eff02bdffa42c4091b09cde5a82b119e7f5761badd1759364db677e3698ad` | 3 John 1 Douay-Rheims Challoner English companion (15 verses) |
+| `vendor/sblgnt_macula/jude.json` | `76bb876dfb82cf875eb2beb40405b548708a6c1ed1e2d4ea92396991ed700bde` | Jude 1 SBLGNT + stripped Macula morphology (25 verses, 459 tokens) |
+| `vendor/drbo/jude.json` | `8a4dada3a4f44ffa3d27a5ab39763e51fb0029040c9f4130eaa462ae491e3582` | Jude 1 Douay-Rheims Challoner English companion (25 verses) |
+| `vendor/sblgnt_macula/rev.json` | `b7b85793685551a789af2971fdcf6068df65c79121cf9b05e93cff6b07160434` | Revelation 1–22 SBLGNT + stripped Macula morphology (405 verses, 9,833 tokens) |
+| `vendor/drbo/rev.json` | `cd5ee8d13ae68049bb5ef1df87d0e5157022438ec959b94df0b2b85a58915376` | Revelation 1–22 Douay-Rheims Challoner English companion (405 verses) |

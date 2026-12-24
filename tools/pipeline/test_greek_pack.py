@@ -36,7 +36,7 @@ FORBIDDEN_AGENT_LEAKS = re.compile(
 CYRILLIC_RE = re.compile(r"[\u0400-\u04FF]")
 TRAILING_HYPHEN_RE = re.compile(r"\w-\s*$")
 README_GLOSSES_RE = re.compile(r"([0-9,]+)\s+glosses")
-NON_VERB_EIN_LEMMAS = frozenset({"ἵν", "εἰς", "τρεῖς", "ἱερεύς"})
+NON_VERB_EIN_LEMMAS = frozenset({"ἵν", "εἰς", "τρεῖς", "ἱερεύς", "κλείς"})
 VERB_ENDING_PROPER_GUARD_SUFFIXES = (
     "ειτωσαν",
     "ατωσαν",
@@ -402,6 +402,21 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER_TOKENS = frozenset(
         "Gal.3.8:16",
         "Gal.3.10:12",
         "Eph.4.9:2",
+        "Heb.7.11:6",
+        "Heb.8.13:3",
+        "Heb.10.8:3",
+        "Heb.11.29:3",
+        "Heb.11.29:4",
+        "Jas.5.12:21",
+        "1John.2.4:3",
+        "Rev.3.14:11",
+        "Rev.3.17:3",
+        "Rev.6.8:14",
+        "Rev.8.11:7",
+        "Rev.12.9:12",
+        "Rev.18.7:18",
+        "Rev.19.4:22",
+        "Rev.20.2:10",
     }
 )
 EXPECTED_BOOKS = [
@@ -463,6 +478,21 @@ EXPECTED_BOOKS = [
     ("Eph", "eph.json", 6, 155, 2416),
     ("Phil", "phil.json", 4, 104, 1626),
     ("Col", "col.json", 4, 95, 1580),
+    ("1Thess", "1thess.json", 5, 89, 1473),
+    ("2Thess", "2thess.json", 3, 47, 820),
+    ("1Tim", "1tim.json", 6, 113, 1591),
+    ("2Tim", "2tim.json", 4, 83, 1235),
+    ("Titus", "titus.json", 3, 46, 659),
+    ("Phlm", "phlm.json", 1, 25, 334),
+    ("Heb", "heb.json", 13, 303, 4935),
+    ("Jas", "jas.json", 5, 108, 1739),
+    ("1Pet", "1pet.json", 5, 105, 1678),
+    ("2Pet", "2pet.json", 3, 61, 1098),
+    ("1John", "1john.json", 5, 105, 2137),
+    ("2John", "2john.json", 1, 13, 245),
+    ("3John", "3john.json", 1, 15, 219),
+    ("Jude", "jude.json", 1, 25, 459),
+    ("Rev", "rev.json", 22, 405, 9833),
 ]
 
 
@@ -505,10 +535,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.17-poc")
-        self.assertEqual(catalog["totals"]["books"], 58)
-        self.assertEqual(catalog["totals"]["verses"], 33522)
-        self.assertEqual(catalog["totals"]["tokens"], 664383)
+        self.assertEqual(catalog["version"], "0.1.18-poc")
+        self.assertEqual(catalog["totals"]["books"], 73)
+        self.assertEqual(catalog["totals"]["verses"], 35065)
+        self.assertEqual(catalog["totals"]["tokens"], 692838)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -601,7 +631,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 664383)
+        self.assertEqual(total_tokens, 692838)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -1648,6 +1678,50 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('2Cor', '2Cor.9.10', 19, 'γενήματα', 'γένημα', 'noun', 'produce'),
             ('Acts', 'Acts.27.12', 18, 'Φοίνικα', 'Φοῖνιξ', 'proper noun', 'phoenix'),
             ('Acts', 'Acts.20.28', 21, 'περιεποιήσατο', 'περιποιέομαι', 'verb', 'acquire'),
+            ('1Thess', '1Thess.4.1', 17, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('2Thess', '2Thess.2.15', 7, 'παραδόσεις', 'παράδοσις', 'noun', 'tradition'),
+            ('2Thess', '2Thess.3.7', 4, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('1Tim', '1Tim.3.2', 0, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('1Tim', '1Tim.3.2', 3, 'ἐπίσκοπον', 'ἐπίσκοπος', 'noun', 'bishop'),
+            ('1Tim', '1Tim.3.7', 0, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('1Tim', '1Tim.3.15', 6, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('1Tim', '1Tim.5.13', 20, 'δέοντα', 'δεῖ', 'verb', 'necessary'),
+            ('2Tim', '2Tim.2.6', 3, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('2Tim', '2Tim.2.24', 4, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('2Tim', '2Tim.4.13', 7, 'Κάρπῳ', 'Κάρπος', 'proper noun', 'carpus'),
+            ('Titus', 'Titus.1.7', 0, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Titus', 'Titus.1.7', 3, 'ἐπίσκοπον', 'ἐπίσκοπος', 'noun', 'bishop'),
+            ('Titus', 'Titus.1.11', 1, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Titus', 'Titus.1.11', 10, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Titus', 'Titus.3.13', 0, 'Ζηνᾶν', 'Ζηνᾶς', 'proper noun', 'zenas'),
+            ('Phlm', 'Phlm.1.1', 8, 'Φιλήμονι', 'Φιλήμων', 'proper noun', 'philemon'),
+            ('Heb', 'Heb.2.1', 2, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Heb', 'Heb.2.6', 2, 'πού', 'πού', 'adverb', 'somewhere'),
+            ('Heb', 'Heb.5.6', 13, 'Μελχισέδεκ', 'Μελχισεδέκ', 'proper noun', 'melchizedek'),
+            ('Heb', 'Heb.11.6', 7, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Jas', 'Jas.2.24', 4, 'δικαιοῦται', 'δικαιόω', 'verb', 'justify'),
+            ('1Pet', '1Pet.1.6', 6, 'δέον', 'δεῖ', 'verb', 'necessary'),
+            ('1Pet', '1Pet.5.1', 0, 'Πρεσβυτέρους', 'πρεσβύτερος', 'noun', 'presbyter'),
+            ('2Pet', '2Pet.2.4', 11, 'ταρταρώσας', 'ταρταρόω', 'verb', 'tartarus'),
+            ('2Pet', '2Pet.2.17', 5, 'ὁμίχλαι', 'ὁμίχλη', 'noun', 'mist'),
+            ('2Pet', '2Pet.3.11', 5, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('1John', '1John.2.2', 2, 'ἱλασμός', 'ἱλασμός', 'noun', 'propitiation'),
+            ('2John', '2John.1.1', 1, 'πρεσβύτερος', 'πρεσβύτερος', 'noun', 'presbyter'),
+            ('3John', '3John.1.2', 5, 'εὐοδοῦσθαι', 'εὐοδόομαι', 'verb', 'prosper'),
+            ('3John', '3John.1.2', 9, 'εὐοδοῦταί', 'εὐοδόομαι', 'verb', 'prosper'),
+            ('Jude', 'Jude.1.11', 19, 'Κόρε', 'Κορέ', 'proper noun', 'korah'),
+            ('Rev', 'Rev.1.1', 13, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Rev', 'Rev.1.8', 3, 'Ἄλφα', 'Ἄλφα', 'proper noun', 'alpha'),
+            ('Rev', 'Rev.1.8', 6, 'Ὦ', 'Ὦ', 'proper noun', 'omega'),
+            ('Rev', 'Rev.1.11', 15, 'Σμύρναν', 'Σμύρνα', 'proper noun', 'smyrna'),
+            ('Rev', 'Rev.2.6', 8, 'Νικολαϊτῶν', 'Νικολαΐτης', 'proper noun', 'nicolaitan'),
+            ('Rev', 'Rev.3.7', 17, 'κλεῖν', 'κλείς', 'noun', 'key'),
+            ('Rev', 'Rev.4.1', 29, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Rev', 'Rev.10.11', 3, 'Δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Rev', 'Rev.11.5', 24, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Rev', 'Rev.17.10', 15, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Rev', 'Rev.20.3', 25, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Rev', 'Rev.22.6', 27, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]
@@ -1668,6 +1742,18 @@ class GreekPackPipelineTest(unittest.TestCase):
         self.assertEqual(books["Acts"]["Acts.14.28"]["english"]["text"], "And they abode no small time with the disciples.")
         self.assertTrue(books["2Cor"]["2Cor.1.24"]["english"]["text"].startswith("not because we exercise dominion over your faith:"))
         self.assertTrue(books["2Cor"]["2Cor.13.13"]["english"]["text"].startswith("The grace of our Lord Jesus Christ, and the charity of God"))
+        self.assertTrue(books["1Thess"]["1Thess.4.12"]["english"]["text"].startswith("and that you walk honestly towards them that are without"))
+        self.assertEqual(books["1Thess"]["1Thess.4.18"]["english"]["text"], "Wherefore, comfort ye one another with these words.")
+        self.assertEqual(books["2Thess"]["2Thess.2.11"]["english"]["text"], "Therefore God shall send them the operation of error, to believe lying:")
+        self.assertEqual(books["2Thess"]["2Thess.2.17"]["english"]["text"], "Exhort your hearts, and confirm you in every good work and word.")
+        self.assertEqual(books["2Tim"]["2Tim.4.9"]["english"]["text"], "Make haste to come to me quickly.")
+        self.assertTrue(books["2Tim"]["2Tim.4.10"]["english"]["text"].startswith("For Demas hath left me, loving this world"))
+        self.assertTrue(books["Jas"]["Jas.4.12"]["english"]["text"].endswith("But who art thou that judgest thy neighbour?"))
+        self.assertTrue(books["Jas"]["Jas.4.14"]["english"]["text"].startswith("Whereas you know not what shall be on the morrow. For what is your life?"))
+        self.assertEqual(books["3John"]["3John.1.15"]["english"]["text"], "Peace be to thee. Our friends salute thee. Salute the friends by name.")
+        self.assertTrue(books["Rev"]["Rev.20.8"]["english"]["text"].startswith("and shall go forth, and seduce the nations"))
+        self.assertTrue(books["Rev"]["Rev.20.9"]["english"]["text"].startswith("And they came upon the breadth of the earth"))
+        self.assertTrue(books["Rev"]["Rev.20.10"]["english"]["text"].startswith("and the devil, who seduced them, was cast into the pool of fire"))
 
         by_lemma = {g["lemma"]: g for g in glosses.values()}
         self.assertEqual(by_lemma["ἕνεκεν"]["pos"], "preposition")
@@ -1749,7 +1835,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_nt_dei_deomai_not_lemmatized_as_deo(self):
         books = {osis: load_book_verses(osis) for osis, *_ in BOOKS}
-        dei_surfaces = {"δει", "δειν", "δεον"}
+        dei_surfaces = {"δει", "δειν", "δεον", "δεοντα"}
         deomai_surfaces = {
             "δεομαι",
             "δεομεθα",

@@ -11,8 +11,8 @@ from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.17-poc"
-PACK_SCOPE = "Full 46-book Catholic Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + New Testament Batches 1–2: Gospels, Acts, and Pauline Epistles Rom–Col (Matt–Col, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 58 of 73 Catholic canon books"
+PACK_VERSION = "0.1.18-poc"
+PACK_SCOPE = "Complete 73-book Catholic Bible in Koine Greek: Full 46-book Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + Full 27-book New Testament (Matt-Rev, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 73 of 73 Catholic canon books"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 HTML_BLOCK_TAG_RE = re.compile(r"</?(?:br|lb|date|author)\b[^>]*>", re.IGNORECASE)
@@ -96,8 +96,23 @@ BOOKS = [
     ("Eph", "Ephesians", "Pauline Epistles", 56, "eph.json"),
     ("Phil", "Philippians", "Pauline Epistles", 57, "phil.json"),
     ("Col", "Colossians", "Pauline Epistles", 58, "col.json"),
+    ("1Thess", "1 Thessalonians", "Pauline Epistles", 59, "1thess.json"),
+    ("2Thess", "2 Thessalonians", "Pauline Epistles", 60, "2thess.json"),
+    ("1Tim", "1 Timothy", "Pauline Epistles", 61, "1tim.json"),
+    ("2Tim", "2 Timothy", "Pauline Epistles", 62, "2tim.json"),
+    ("Titus", "Titus", "Pauline Epistles", 63, "titus.json"),
+    ("Phlm", "Philemon", "Pauline Epistles", 64, "phlm.json"),
+    ("Heb", "Hebrews", "Pauline Epistles", 65, "heb.json"),
+    ("Jas", "James", "Catholic Epistles", 66, "jas.json"),
+    ("1Pet", "1 Peter", "Catholic Epistles", 67, "1pet.json"),
+    ("2Pet", "2 Peter", "Catholic Epistles", 68, "2pet.json"),
+    ("1John", "1 John", "Catholic Epistles", 69, "1john.json"),
+    ("2John", "2 John", "Catholic Epistles", 70, "2john.json"),
+    ("3John", "3 John", "Catholic Epistles", 71, "3john.json"),
+    ("Jude", "Jude", "Catholic Epistles", 72, "jude.json"),
+    ("Rev", "Revelation", "Revelation", 73, "rev.json"),
 ]
-NT_BOOKS = frozenset({"Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col"})
+NT_BOOKS = frozenset({"Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm", "Heb", "Jas", "1Pet", "2Pet", "1John", "2John", "3John", "Jude", "Rev"})
 
 
 def nfc(text: str) -> str:

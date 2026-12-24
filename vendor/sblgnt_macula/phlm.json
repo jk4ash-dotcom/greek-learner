@@ -1,0 +1,2540 @@
+[
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 1,
+    "text": "Παῦλος δέσμιος Χριστοῦ Ἰησοῦ καὶ Τιμόθεος ὁ ἀδελφὸς Φιλήμονι τῷ ἀγαπητῷ καὶ συνεργῷ ἡμῶν",
+    "tokens": [
+      {
+        "surface": "Παῦλος",
+        "lemma": "Παῦλος",
+        "pos": "proper noun",
+        "morph": "N-NSM",
+        "glossId": "nt:curated:παυλος"
+      },
+      {
+        "surface": "δέσμιος",
+        "lemma": "δέσμιος",
+        "pos": "noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G1198"
+      },
+      {
+        "surface": "Χριστοῦ",
+        "lemma": "χριστός",
+        "pos": "adjective",
+        "morph": "N-GSM",
+        "glossId": "lxx:curated:χριστοσ"
+      },
+      {
+        "surface": "Ἰησοῦ",
+        "lemma": "Ἰησοῦς",
+        "pos": "proper noun",
+        "morph": "N-GSM",
+        "glossId": "tbesg:G2424"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "Τιμόθεος",
+        "lemma": "Τιμόθεος",
+        "pos": "proper noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G5095"
+      },
+      {
+        "surface": "ὁ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-NSM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἀδελφὸς",
+        "lemma": "ἀδελφός",
+        "pos": "noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G0080"
+      },
+      {
+        "surface": "Φιλήμονι",
+        "lemma": "Φιλήμων",
+        "pos": "proper noun",
+        "morph": "N-DSM",
+        "glossId": "tbesg:G5371"
+      },
+      {
+        "surface": "τῷ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DSM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἀγαπητῷ",
+        "lemma": "ἀγαπητός",
+        "pos": "adjective",
+        "morph": "A-DSM",
+        "glossId": "tbesg:G0027"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "συνεργῷ",
+        "lemma": "συνεργός",
+        "pos": "adjective",
+        "morph": "A-DSM",
+        "glossId": "tbesg:G4904"
+      },
+      {
+        "surface": "ἡμῶν",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1GP",
+        "glossId": "tbesg:G1473"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 2,
+    "text": "καὶ Ἀπφίᾳ τῇ ἀδελφῇ καὶ Ἀρχίππῳ τῷ συστρατιώτῃ ἡμῶν καὶ τῇ κατ’οἶκόν σου ἐκκλησίᾳ·",
+    "tokens": [
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "Ἀπφίᾳ",
+        "lemma": "Ἀπφία",
+        "pos": "proper noun",
+        "morph": "N-DSF",
+        "glossId": "tbesg:G0682"
+      },
+      {
+        "surface": "τῇ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DSF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἀδελφῇ",
+        "lemma": "ἀδελφή",
+        "pos": "noun",
+        "morph": "N-DSF",
+        "glossId": "tbesg:G0079"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "Ἀρχίππῳ",
+        "lemma": "Ἄρχιππος",
+        "pos": "proper noun",
+        "morph": "N-DSM",
+        "glossId": "tbesg:G0751"
+      },
+      {
+        "surface": "τῷ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DSM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "συστρατιώτῃ",
+        "lemma": "συστρατιώτης",
+        "pos": "noun",
+        "morph": "N-DSM",
+        "glossId": "tbesg:G4961"
+      },
+      {
+        "surface": "ἡμῶν",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1GP",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "τῇ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DSF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "κατ’",
+        "lemma": "κατά",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G2596"
+      },
+      {
+        "surface": "οἶκόν",
+        "lemma": "οἶκος",
+        "pos": "noun",
+        "morph": "N-ASM",
+        "glossId": "tbesg:G3624"
+      },
+      {
+        "surface": "σου",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ἐκκλησίᾳ",
+        "lemma": "ἐκκλησία",
+        "pos": "noun",
+        "morph": "N-DSF",
+        "glossId": "tbesg:G1577"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 3,
+    "text": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ.",
+    "tokens": [
+      {
+        "surface": "χάρις",
+        "lemma": "χάρις",
+        "pos": "noun",
+        "morph": "N-NSF",
+        "glossId": "tbesg:G5485"
+      },
+      {
+        "surface": "ὑμῖν",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2DP",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "εἰρήνη",
+        "lemma": "εἰρήνη",
+        "pos": "noun",
+        "morph": "N-NSF",
+        "glossId": "tbesg:G1515"
+      },
+      {
+        "surface": "ἀπὸ",
+        "lemma": "ἀπό",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G0575"
+      },
+      {
+        "surface": "θεοῦ",
+        "lemma": "θεός",
+        "pos": "noun",
+        "morph": "N-GSM",
+        "glossId": "tbesg:G2316"
+      },
+      {
+        "surface": "πατρὸς",
+        "lemma": "πατήρ",
+        "pos": "noun",
+        "morph": "N-GSM",
+        "glossId": "tbesg:G3962"
+      },
+      {
+        "surface": "ἡμῶν",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1GP",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "κυρίου",
+        "lemma": "κύριος",
+        "pos": "noun",
+        "morph": "N-GSM",
+        "glossId": "tbesg:G2962"
+      },
+      {
+        "surface": "Ἰησοῦ",
+        "lemma": "Ἰησοῦς",
+        "pos": "proper noun",
+        "morph": "N-GSM",
+        "glossId": "tbesg:G2424"
+      },
+      {
+        "surface": "Χριστοῦ",
+        "lemma": "χριστός",
+        "pos": "adjective",
+        "morph": "N-GSM",
+        "glossId": "lxx:curated:χριστοσ"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 4,
+    "text": "Εὐχαριστῶ τῷ θεῷ μου πάντοτε μνείαν σου ποιούμενος ἐπὶ τῶν προσευχῶν μου,",
+    "tokens": [
+      {
+        "surface": "Εὐχαριστῶ",
+        "lemma": "εὐχαριστέω",
+        "pos": "verb",
+        "morph": "V-PAI-1S",
+        "glossId": "tbesg:G2168"
+      },
+      {
+        "surface": "τῷ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DSM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "θεῷ",
+        "lemma": "θεός",
+        "pos": "noun",
+        "morph": "N-DSM",
+        "glossId": "tbesg:G2316"
+      },
+      {
+        "surface": "μου",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1GS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "πάντοτε",
+        "lemma": "πάντοτε",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G3842"
+      },
+      {
+        "surface": "μνείαν",
+        "lemma": "μνεία",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G3417"
+      },
+      {
+        "surface": "σου",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ποιούμενος",
+        "lemma": "ποιέω",
+        "pos": "verb",
+        "morph": "V-PMP-NSM",
+        "glossId": "tbesg:G4160"
+      },
+      {
+        "surface": "ἐπὶ",
+        "lemma": "ἐπί",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1909"
+      },
+      {
+        "surface": "τῶν",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GPF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "προσευχῶν",
+        "lemma": "προσευχή",
+        "pos": "noun",
+        "morph": "N-GPF",
+        "glossId": "tbesg:G4335"
+      },
+      {
+        "surface": "μου",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1GS",
+        "glossId": "tbesg:G1473"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 5,
+    "text": "ἀκούων σου τὴν ἀγάπην καὶ τὴν πίστιν ἣν ἔχεις πρὸς τὸν κύριον Ἰησοῦν καὶ εἰς πάντας τοὺς ἁγίους,",
+    "tokens": [
+      {
+        "surface": "ἀκούων",
+        "lemma": "ἀκούω",
+        "pos": "verb",
+        "morph": "V-PAP-NSM",
+        "glossId": "tbesg:G0191"
+      },
+      {
+        "surface": "σου",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "τὴν",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-ASF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἀγάπην",
+        "lemma": "ἀγάπη",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G0026"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "τὴν",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-ASF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "πίστιν",
+        "lemma": "πίστις",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G4102"
+      },
+      {
+        "surface": "ἣν",
+        "lemma": "ὅς",
+        "pos": "pronoun",
+        "morph": "R-ASF",
+        "glossId": "tbesg:G3739"
+      },
+      {
+        "surface": "ἔχεις",
+        "lemma": "ἔχω",
+        "pos": "verb",
+        "morph": "V-PAI-2S",
+        "glossId": "tbesg:G2192"
+      },
+      {
+        "surface": "πρὸς",
+        "lemma": "πρός",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G4314"
+      },
+      {
+        "surface": "τὸν",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-ASM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "κύριον",
+        "lemma": "κύριος",
+        "pos": "noun",
+        "morph": "N-ASM",
+        "glossId": "tbesg:G2962"
+      },
+      {
+        "surface": "Ἰησοῦν",
+        "lemma": "Ἰησοῦς",
+        "pos": "proper noun",
+        "morph": "N-ASM",
+        "glossId": "tbesg:G2424"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "εἰς",
+        "lemma": "εἰς",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1519"
+      },
+      {
+        "surface": "πάντας",
+        "lemma": "πᾶς",
+        "pos": "adjective",
+        "morph": "A-APM",
+        "glossId": "tbesg:G3956"
+      },
+      {
+        "surface": "τοὺς",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-APM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἁγίους",
+        "lemma": "ἅγιος",
+        "pos": "adjective",
+        "morph": "A-APM",
+        "glossId": "lxx:curated:αγιοσ"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 6,
+    "text": "ὅπως ἡ κοινωνία τῆς πίστεώς σου ἐνεργὴς γένηται ἐν ἐπιγνώσει παντὸς ἀγαθοῦ τοῦ ἐν ἡμῖν εἰς Χριστόν·",
+    "tokens": [
+      {
+        "surface": "ὅπως",
+        "lemma": "ὅπως",
+        "pos": "conjunction",
+        "morph": "ADV",
+        "glossId": "tbesg:G3704"
+      },
+      {
+        "surface": "ἡ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-NSF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "κοινωνία",
+        "lemma": "κοινωνία",
+        "pos": "noun",
+        "morph": "N-NSF",
+        "glossId": "tbesg:G2842"
+      },
+      {
+        "surface": "τῆς",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GSF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "πίστεώς",
+        "lemma": "πίστις",
+        "pos": "noun",
+        "morph": "N-GSF",
+        "glossId": "tbesg:G4102"
+      },
+      {
+        "surface": "σου",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ἐνεργὴς",
+        "lemma": "ἐνεργής",
+        "pos": "adjective",
+        "morph": "A-NSF",
+        "glossId": "tbesg:G1756"
+      },
+      {
+        "surface": "γένηται",
+        "lemma": "γίνομαι",
+        "pos": "verb",
+        "morph": "V-2ADS-3S",
+        "glossId": "tbesg:G1096"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "ἐπιγνώσει",
+        "lemma": "ἐπίγνωσις",
+        "pos": "noun",
+        "morph": "N-DSF",
+        "glossId": "tbesg:G1922"
+      },
+      {
+        "surface": "παντὸς",
+        "lemma": "πᾶς",
+        "pos": "adjective",
+        "morph": "A-GSN",
+        "glossId": "tbesg:G3956"
+      },
+      {
+        "surface": "ἀγαθοῦ",
+        "lemma": "ἀγαθός",
+        "pos": "adjective",
+        "morph": "A-GSN",
+        "glossId": "tbesg:G0018"
+      },
+      {
+        "surface": "τοῦ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GSN",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "ἡμῖν",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1DP",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "εἰς",
+        "lemma": "εἰς",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1519"
+      },
+      {
+        "surface": "Χριστόν",
+        "lemma": "χριστός",
+        "pos": "adjective",
+        "morph": "N-ASM",
+        "glossId": "lxx:curated:χριστοσ"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 7,
+    "text": "χαρὰν γὰρ πολλὴν ἔσχον καὶ παράκλησιν ἐπὶ τῇ ἀγάπῃ σου,ὅτι τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ,ἀδελφέ.",
+    "tokens": [
+      {
+        "surface": "χαρὰν",
+        "lemma": "χαρά",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G5479"
+      },
+      {
+        "surface": "γὰρ",
+        "lemma": "γάρ",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1063"
+      },
+      {
+        "surface": "πολλὴν",
+        "lemma": "πολύς",
+        "pos": "adjective",
+        "morph": "A-ASF",
+        "glossId": "tbesg:G4183"
+      },
+      {
+        "surface": "ἔσχον",
+        "lemma": "ἔχω",
+        "pos": "verb",
+        "morph": "V-2AAI-1S",
+        "glossId": "tbesg:G2192"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "παράκλησιν",
+        "lemma": "παράκλησις",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G3874"
+      },
+      {
+        "surface": "ἐπὶ",
+        "lemma": "ἐπί",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1909"
+      },
+      {
+        "surface": "τῇ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DSF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἀγάπῃ",
+        "lemma": "ἀγάπη",
+        "pos": "noun",
+        "morph": "N-DSF",
+        "glossId": "tbesg:G0026"
+      },
+      {
+        "surface": "σου",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ὅτι",
+        "lemma": "ὅτι",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G3754"
+      },
+      {
+        "surface": "τὰ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-NPN",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "σπλάγχνα",
+        "lemma": "σπλάγχνον",
+        "pos": "noun",
+        "morph": "N-NPN",
+        "glossId": "tbesg:G4698"
+      },
+      {
+        "surface": "τῶν",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GPM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἁγίων",
+        "lemma": "ἅγιος",
+        "pos": "adjective",
+        "morph": "A-GPM",
+        "glossId": "lxx:curated:αγιοσ"
+      },
+      {
+        "surface": "ἀναπέπαυται",
+        "lemma": "ἀναπαύω",
+        "pos": "verb",
+        "morph": "V-RPI-3S",
+        "glossId": "tbesg:G0373"
+      },
+      {
+        "surface": "διὰ",
+        "lemma": "διά",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1223"
+      },
+      {
+        "surface": "σοῦ",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ἀδελφέ",
+        "lemma": "ἀδελφός",
+        "pos": "noun",
+        "morph": "N-VSM",
+        "glossId": "tbesg:G0080"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 8,
+    "text": "Διό,πολλὴν ἐν Χριστῷ παρρησίαν ἔχων ἐπιτάσσειν σοι τὸ ἀνῆκον,",
+    "tokens": [
+      {
+        "surface": "Διό",
+        "lemma": "διό",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1352"
+      },
+      {
+        "surface": "πολλὴν",
+        "lemma": "πολύς",
+        "pos": "adjective",
+        "morph": "A-ASF",
+        "glossId": "tbesg:G4183"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "Χριστῷ",
+        "lemma": "χριστός",
+        "pos": "adjective",
+        "morph": "N-DSM",
+        "glossId": "lxx:curated:χριστοσ"
+      },
+      {
+        "surface": "παρρησίαν",
+        "lemma": "παρρησία",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G3954"
+      },
+      {
+        "surface": "ἔχων",
+        "lemma": "ἔχω",
+        "pos": "verb",
+        "morph": "V-PAP-NSM",
+        "glossId": "tbesg:G2192"
+      },
+      {
+        "surface": "ἐπιτάσσειν",
+        "lemma": "ἐπιτάσσω",
+        "pos": "verb",
+        "morph": "V-PAN",
+        "glossId": "tbesg:G2004"
+      },
+      {
+        "surface": "σοι",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2DS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "τὸ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-ASN",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἀνῆκον",
+        "lemma": "ἀνήκω",
+        "pos": "verb",
+        "morph": "V-PAP-ASN",
+        "glossId": "tbesg:G0433"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 9,
+    "text": "διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ,τοιοῦτος ὢν ὡς Παῦλος πρεσβύτης νυνὶ δὲ καὶ δέσμιος Χριστοῦ Ἰησοῦ",
+    "tokens": [
+      {
+        "surface": "διὰ",
+        "lemma": "διά",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1223"
+      },
+      {
+        "surface": "τὴν",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-ASF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἀγάπην",
+        "lemma": "ἀγάπη",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G0026"
+      },
+      {
+        "surface": "μᾶλλον",
+        "lemma": "μᾶλλον",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G3123"
+      },
+      {
+        "surface": "παρακαλῶ",
+        "lemma": "παρακαλέω",
+        "pos": "verb",
+        "morph": "V-PAI-1S",
+        "glossId": "tbesg:G3870"
+      },
+      {
+        "surface": "τοιοῦτος",
+        "lemma": "τοιοῦτος",
+        "pos": "pronoun",
+        "morph": "D-NSM",
+        "glossId": "tbesg:G5108"
+      },
+      {
+        "surface": "ὢν",
+        "lemma": "εἰμί",
+        "pos": "verb",
+        "morph": "V-PAP-NSM",
+        "glossId": "tbesg:G1510"
+      },
+      {
+        "surface": "ὡς",
+        "lemma": "ὡς",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G5613"
+      },
+      {
+        "surface": "Παῦλος",
+        "lemma": "Παῦλος",
+        "pos": "proper noun",
+        "morph": "N-NSM",
+        "glossId": "nt:curated:παυλος"
+      },
+      {
+        "surface": "πρεσβύτης",
+        "lemma": "πρεσβύτης",
+        "pos": "noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G4246"
+      },
+      {
+        "surface": "νυνὶ",
+        "lemma": "νυνί",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G3570"
+      },
+      {
+        "surface": "δὲ",
+        "lemma": "δέ",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1161"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "δέσμιος",
+        "lemma": "δέσμιος",
+        "pos": "noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G1198"
+      },
+      {
+        "surface": "Χριστοῦ",
+        "lemma": "χριστός",
+        "pos": "adjective",
+        "morph": "N-GSM",
+        "glossId": "lxx:curated:χριστοσ"
+      },
+      {
+        "surface": "Ἰησοῦ",
+        "lemma": "Ἰησοῦς",
+        "pos": "proper noun",
+        "morph": "N-GSM",
+        "glossId": "tbesg:G2424"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 10,
+    "text": "παρακαλῶ σε περὶ τοῦ ἐμοῦ τέκνου,ὃν ἐγέννησα ἐν τοῖς δεσμοῖς Ὀνήσιμον,",
+    "tokens": [
+      {
+        "surface": "παρακαλῶ",
+        "lemma": "παρακαλέω",
+        "pos": "verb",
+        "morph": "V-PAI-1S",
+        "glossId": "tbesg:G3870"
+      },
+      {
+        "surface": "σε",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2AS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "περὶ",
+        "lemma": "περί",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G4012"
+      },
+      {
+        "surface": "τοῦ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GSN",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἐμοῦ",
+        "lemma": "ἐμός",
+        "pos": "pronoun",
+        "morph": "S-1SGSN",
+        "glossId": "tbesg:G1699"
+      },
+      {
+        "surface": "τέκνου",
+        "lemma": "τέκνον",
+        "pos": "noun",
+        "morph": "N-GSN",
+        "glossId": "tbesg:G5043"
+      },
+      {
+        "surface": "ὃν",
+        "lemma": "ὅς",
+        "pos": "pronoun",
+        "morph": "R-ASM",
+        "glossId": "tbesg:G3739"
+      },
+      {
+        "surface": "ἐγέννησα",
+        "lemma": "γεννάω",
+        "pos": "verb",
+        "morph": "V-AAI-1S",
+        "glossId": "tbesg:G1080"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "τοῖς",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DPM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "δεσμοῖς",
+        "lemma": "δεσμός",
+        "pos": "noun",
+        "morph": "N-DPM",
+        "glossId": "tbesg:G1199"
+      },
+      {
+        "surface": "Ὀνήσιμον",
+        "lemma": "Ὀνήσιμος",
+        "pos": "proper noun",
+        "morph": "N-ASM",
+        "glossId": "tbesg:G3682"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 11,
+    "text": "τόν ποτέ σοι ἄχρηστον νυνὶ δὲ σοὶ καὶ ἐμοὶ εὔχρηστον,",
+    "tokens": [
+      {
+        "surface": "τόν",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-ASM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ποτέ",
+        "lemma": "ποτέ",
+        "pos": "particle",
+        "morph": "PRT",
+        "glossId": "tbesg:G4218"
+      },
+      {
+        "surface": "σοι",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2DS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ἄχρηστον",
+        "lemma": "ἄχρηστος",
+        "pos": "adjective",
+        "morph": "A-ASM",
+        "glossId": "tbesg:G0890"
+      },
+      {
+        "surface": "νυνὶ",
+        "lemma": "νυνί",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G3570"
+      },
+      {
+        "surface": "δὲ",
+        "lemma": "δέ",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1161"
+      },
+      {
+        "surface": "σοὶ",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2DS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "ἐμοὶ",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1DS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "εὔχρηστον",
+        "lemma": "εὔχρηστος",
+        "pos": "adjective",
+        "morph": "A-ASM",
+        "glossId": "tbesg:G2173"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 12,
+    "text": "ὃν ἀνέπεμψά σοι αὐτόν,τοῦτ’ἔστιν τὰ ἐμὰ σπλάγχνα·",
+    "tokens": [
+      {
+        "surface": "ὃν",
+        "lemma": "ὅς",
+        "pos": "pronoun",
+        "morph": "R-ASM",
+        "glossId": "tbesg:G3739"
+      },
+      {
+        "surface": "ἀνέπεμψά",
+        "lemma": "ἀναπέμπω",
+        "pos": "verb",
+        "morph": "V-AAI-1S",
+        "glossId": "tbesg:G0375"
+      },
+      {
+        "surface": "σοι",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2DS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "αὐτόν",
+        "lemma": "αὐτός",
+        "pos": "pronoun",
+        "morph": "P-ASM",
+        "glossId": "tbesg:G0846"
+      },
+      {
+        "surface": "τοῦτ’",
+        "lemma": "οὗτος",
+        "pos": "pronoun",
+        "morph": "D-NSN",
+        "glossId": "tbesg:G3778"
+      },
+      {
+        "surface": "ἔστιν",
+        "lemma": "εἰμί",
+        "pos": "verb",
+        "morph": "V-PAI-3S",
+        "glossId": "tbesg:G1510"
+      },
+      {
+        "surface": "τὰ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-NPN",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἐμὰ",
+        "lemma": "ἐμός",
+        "pos": "pronoun",
+        "morph": "S-1SNPN",
+        "glossId": "tbesg:G1699"
+      },
+      {
+        "surface": "σπλάγχνα",
+        "lemma": "σπλάγχνον",
+        "pos": "noun",
+        "morph": "N-NPN",
+        "glossId": "tbesg:G4698"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 13,
+    "text": "ὃν ἐγὼ ἐβουλόμην πρὸς ἐμαυτὸν κατέχειν,ἵνα ὑπὲρ σοῦ μοι διακονῇ ἐν τοῖς δεσμοῖς τοῦ εὐαγγελίου,",
+    "tokens": [
+      {
+        "surface": "ὃν",
+        "lemma": "ὅς",
+        "pos": "pronoun",
+        "morph": "R-ASM",
+        "glossId": "tbesg:G3739"
+      },
+      {
+        "surface": "ἐγὼ",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1NS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "ἐβουλόμην",
+        "lemma": "βούλομαι",
+        "pos": "verb",
+        "morph": "V-INI-1S",
+        "glossId": "tbesg:G1014"
+      },
+      {
+        "surface": "πρὸς",
+        "lemma": "πρός",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G4314"
+      },
+      {
+        "surface": "ἐμαυτὸν",
+        "lemma": "ἐμαυτοῦ",
+        "pos": "pronoun",
+        "morph": "F-1ASM",
+        "glossId": "tbesg:G1683"
+      },
+      {
+        "surface": "κατέχειν",
+        "lemma": "κατέχω",
+        "pos": "verb",
+        "morph": "V-PAN",
+        "glossId": "tbesg:G2722"
+      },
+      {
+        "surface": "ἵνα",
+        "lemma": "ἵνα",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2443"
+      },
+      {
+        "surface": "ὑπὲρ",
+        "lemma": "ὑπέρ",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G5228"
+      },
+      {
+        "surface": "σοῦ",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "μοι",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1DS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "διακονῇ",
+        "lemma": "διακονέω",
+        "pos": "verb",
+        "morph": "V-PAS-3S",
+        "glossId": "tbesg:G1247"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "τοῖς",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DPM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "δεσμοῖς",
+        "lemma": "δεσμός",
+        "pos": "noun",
+        "morph": "N-DPM",
+        "glossId": "tbesg:G1199"
+      },
+      {
+        "surface": "τοῦ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GSN",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "εὐαγγελίου",
+        "lemma": "εὐαγγέλιον",
+        "pos": "noun",
+        "morph": "N-GSN",
+        "glossId": "tbesg:G2098"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 14,
+    "text": "χωρὶς δὲ τῆς σῆς γνώμης οὐδὲν ἠθέλησα ποιῆσαι,ἵνα μὴ ὡς κατὰ ἀνάγκην τὸ ἀγαθόν σου ᾖ ἀλλὰ κατὰ ἑκούσιον·",
+    "tokens": [
+      {
+        "surface": "χωρὶς",
+        "lemma": "χωρίς",
+        "pos": "preposition",
+        "morph": "ADV",
+        "glossId": "tbesg:G5565"
+      },
+      {
+        "surface": "δὲ",
+        "lemma": "δέ",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1161"
+      },
+      {
+        "surface": "τῆς",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GSF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "σῆς",
+        "lemma": "σός",
+        "pos": "pronoun",
+        "morph": "S-2SGSF",
+        "glossId": "tbesg:G4674"
+      },
+      {
+        "surface": "γνώμης",
+        "lemma": "γνώμη",
+        "pos": "noun",
+        "morph": "N-GSF",
+        "glossId": "tbesg:G1106"
+      },
+      {
+        "surface": "οὐδὲν",
+        "lemma": "οὐδείς",
+        "pos": "adjective",
+        "morph": "A-ASN-N",
+        "glossId": "tbesg:G3762"
+      },
+      {
+        "surface": "ἠθέλησα",
+        "lemma": "θέλω",
+        "pos": "verb",
+        "morph": "V-AAI-1S",
+        "glossId": "tbesg:G2309"
+      },
+      {
+        "surface": "ποιῆσαι",
+        "lemma": "ποιέω",
+        "pos": "verb",
+        "morph": "V-AAN",
+        "glossId": "tbesg:G4160"
+      },
+      {
+        "surface": "ἵνα",
+        "lemma": "ἵνα",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2443"
+      },
+      {
+        "surface": "μὴ",
+        "lemma": "μή",
+        "pos": "particle",
+        "morph": "PRT-N",
+        "glossId": "tbesg:G3361"
+      },
+      {
+        "surface": "ὡς",
+        "lemma": "ὡς",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G5613"
+      },
+      {
+        "surface": "κατὰ",
+        "lemma": "κατά",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G2596"
+      },
+      {
+        "surface": "ἀνάγκην",
+        "lemma": "ἀνάγκη",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G0318"
+      },
+      {
+        "surface": "τὸ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-NSN",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἀγαθόν",
+        "lemma": "ἀγαθός",
+        "pos": "adjective",
+        "morph": "A-NSN",
+        "glossId": "tbesg:G0018"
+      },
+      {
+        "surface": "σου",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ᾖ",
+        "lemma": "εἰμί",
+        "pos": "verb",
+        "morph": "V-PAS-3S",
+        "glossId": "tbesg:G1510"
+      },
+      {
+        "surface": "ἀλλὰ",
+        "lemma": "ἀλλά",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G0235"
+      },
+      {
+        "surface": "κατὰ",
+        "lemma": "κατά",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G2596"
+      },
+      {
+        "surface": "ἑκούσιον",
+        "lemma": "ἑκούσιος",
+        "pos": "adjective",
+        "morph": "A-ASN",
+        "glossId": "tbesg:G1595"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 15,
+    "text": "τάχα γὰρ διὰ τοῦτο ἐχωρίσθη πρὸς ὥραν ἵνα αἰώνιον αὐτὸν ἀπέχῃς,",
+    "tokens": [
+      {
+        "surface": "τάχα",
+        "lemma": "τάχα",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G5029"
+      },
+      {
+        "surface": "γὰρ",
+        "lemma": "γάρ",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1063"
+      },
+      {
+        "surface": "διὰ",
+        "lemma": "διά",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1223"
+      },
+      {
+        "surface": "τοῦτο",
+        "lemma": "οὗτος",
+        "pos": "pronoun",
+        "morph": "D-ASN",
+        "glossId": "tbesg:G3778"
+      },
+      {
+        "surface": "ἐχωρίσθη",
+        "lemma": "χωρίζω",
+        "pos": "verb",
+        "morph": "V-API-3S",
+        "glossId": "tbesg:G5563"
+      },
+      {
+        "surface": "πρὸς",
+        "lemma": "πρός",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G4314"
+      },
+      {
+        "surface": "ὥραν",
+        "lemma": "ὥρα",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G5610"
+      },
+      {
+        "surface": "ἵνα",
+        "lemma": "ἵνα",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2443"
+      },
+      {
+        "surface": "αἰώνιον",
+        "lemma": "αἰώνιος",
+        "pos": "adjective",
+        "morph": "A-ASM",
+        "glossId": "tbesg:G0166"
+      },
+      {
+        "surface": "αὐτὸν",
+        "lemma": "αὐτός",
+        "pos": "pronoun",
+        "morph": "P-ASM",
+        "glossId": "tbesg:G0846"
+      },
+      {
+        "surface": "ἀπέχῃς",
+        "lemma": "ἀπέχω",
+        "pos": "verb",
+        "morph": "V-PAS-2S",
+        "glossId": "tbesg:G0568"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 16,
+    "text": "οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον,ἀδελφὸν ἀγαπητόν,μάλιστα ἐμοί,πόσῳ δὲ μᾶλλον σοὶ καὶ ἐν σαρκὶ καὶ ἐν κυρίῳ.",
+    "tokens": [
+      {
+        "surface": "οὐκέτι",
+        "lemma": "οὐκέτι",
+        "pos": "particle",
+        "morph": "ADV-N",
+        "glossId": "tbesg:G3765"
+      },
+      {
+        "surface": "ὡς",
+        "lemma": "ὡς",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G5613"
+      },
+      {
+        "surface": "δοῦλον",
+        "lemma": "δοῦλος",
+        "pos": "noun",
+        "morph": "N-ASM",
+        "glossId": "tbesg:G1401"
+      },
+      {
+        "surface": "ἀλλὰ",
+        "lemma": "ἀλλά",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G0235"
+      },
+      {
+        "surface": "ὑπὲρ",
+        "lemma": "ὑπέρ",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G5228"
+      },
+      {
+        "surface": "δοῦλον",
+        "lemma": "δοῦλος",
+        "pos": "noun",
+        "morph": "N-ASM",
+        "glossId": "tbesg:G1401"
+      },
+      {
+        "surface": "ἀδελφὸν",
+        "lemma": "ἀδελφός",
+        "pos": "noun",
+        "morph": "N-ASM",
+        "glossId": "tbesg:G0080"
+      },
+      {
+        "surface": "ἀγαπητόν",
+        "lemma": "ἀγαπητός",
+        "pos": "adjective",
+        "morph": "A-ASM",
+        "glossId": "tbesg:G0027"
+      },
+      {
+        "surface": "μάλιστα",
+        "lemma": "μάλιστα",
+        "pos": "adverb",
+        "morph": "ADV-S",
+        "glossId": "tbesg:G3122"
+      },
+      {
+        "surface": "ἐμοί",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1DS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "πόσῳ",
+        "lemma": "πόσος",
+        "pos": "pronoun",
+        "morph": "Q-DSN",
+        "glossId": "tbesg:G4214"
+      },
+      {
+        "surface": "δὲ",
+        "lemma": "δέ",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1161"
+      },
+      {
+        "surface": "μᾶλλον",
+        "lemma": "μᾶλλον",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G3123"
+      },
+      {
+        "surface": "σοὶ",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2DS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "σαρκὶ",
+        "lemma": "σάρξ",
+        "pos": "noun",
+        "morph": "N-DSF",
+        "glossId": "tbesg:G4561"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "κυρίῳ",
+        "lemma": "κύριος",
+        "pos": "noun",
+        "morph": "N-DSM",
+        "glossId": "tbesg:G2962"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 17,
+    "text": "Εἰ οὖν με ἔχεις κοινωνόν,προσλαβοῦ αὐτὸν ὡς ἐμέ.",
+    "tokens": [
+      {
+        "surface": "Εἰ",
+        "lemma": "εἰ",
+        "pos": "conjunction",
+        "morph": "COND",
+        "glossId": "tbesg:G1487"
+      },
+      {
+        "surface": "οὖν",
+        "lemma": "οὖν",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G3767"
+      },
+      {
+        "surface": "με",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1AS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "ἔχεις",
+        "lemma": "ἔχω",
+        "pos": "verb",
+        "morph": "V-PAI-2S",
+        "glossId": "tbesg:G2192"
+      },
+      {
+        "surface": "κοινωνόν",
+        "lemma": "κοινωνός",
+        "pos": "noun",
+        "morph": "N-ASM",
+        "glossId": "tbesg:G2844"
+      },
+      {
+        "surface": "προσλαβοῦ",
+        "lemma": "προσλαμβάνω",
+        "pos": "verb",
+        "morph": "V-2AMM-2S",
+        "glossId": "tbesg:G4355"
+      },
+      {
+        "surface": "αὐτὸν",
+        "lemma": "αὐτός",
+        "pos": "pronoun",
+        "morph": "P-ASM",
+        "glossId": "tbesg:G0846"
+      },
+      {
+        "surface": "ὡς",
+        "lemma": "ὡς",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G5613"
+      },
+      {
+        "surface": "ἐμέ",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1AS",
+        "glossId": "tbesg:G1473"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 18,
+    "text": "εἰ δέ τι ἠδίκησέν σε ἢ ὀφείλει,τοῦτο ἐμοὶ ἐλλόγα·",
+    "tokens": [
+      {
+        "surface": "εἰ",
+        "lemma": "εἰ",
+        "pos": "conjunction",
+        "morph": "COND",
+        "glossId": "tbesg:G1487"
+      },
+      {
+        "surface": "δέ",
+        "lemma": "δέ",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1161"
+      },
+      {
+        "surface": "τι",
+        "lemma": "τις",
+        "pos": "pronoun",
+        "morph": "X-ASN",
+        "glossId": "tbesg:G5100"
+      },
+      {
+        "surface": "ἠδίκησέν",
+        "lemma": "ἀδικέω",
+        "pos": "verb",
+        "morph": "V-AAI-3S",
+        "glossId": "tbesg:G0091"
+      },
+      {
+        "surface": "σε",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2AS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ἢ",
+        "lemma": "ἤ",
+        "pos": "conjunction",
+        "morph": "PRT",
+        "glossId": "tbesg:G2228"
+      },
+      {
+        "surface": "ὀφείλει",
+        "lemma": "ὀφείλω",
+        "pos": "verb",
+        "morph": "V-PAI-3S",
+        "glossId": "tbesg:G3784"
+      },
+      {
+        "surface": "τοῦτο",
+        "lemma": "οὗτος",
+        "pos": "pronoun",
+        "morph": "D-ASN",
+        "glossId": "tbesg:G3778"
+      },
+      {
+        "surface": "ἐμοὶ",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1DS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "ἐλλόγα",
+        "lemma": "ἐλλογέω",
+        "pos": "verb",
+        "morph": "V-PAM-2S",
+        "glossId": "tbesg:G1677"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 19,
+    "text": "ἐγὼ Παῦλος ἔγραψα τῇ ἐμῇ χειρί,ἐγὼ ἀποτίσω·ἵνα μὴ λέγω σοι ὅτι καὶ σεαυτόν μοι προσοφείλεις.",
+    "tokens": [
+      {
+        "surface": "ἐγὼ",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1NS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "Παῦλος",
+        "lemma": "Παῦλος",
+        "pos": "proper noun",
+        "morph": "N-NSM",
+        "glossId": "nt:curated:παυλος"
+      },
+      {
+        "surface": "ἔγραψα",
+        "lemma": "γράφω",
+        "pos": "verb",
+        "morph": "V-AAI-1S",
+        "glossId": "tbesg:G1125"
+      },
+      {
+        "surface": "τῇ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DSF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ἐμῇ",
+        "lemma": "ἐμός",
+        "pos": "pronoun",
+        "morph": "S-1SDSF",
+        "glossId": "tbesg:G1699"
+      },
+      {
+        "surface": "χειρί",
+        "lemma": "χείρ",
+        "pos": "noun",
+        "morph": "N-DSF",
+        "glossId": "tbesg:G5495"
+      },
+      {
+        "surface": "ἐγὼ",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1NS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "ἀποτίσω",
+        "lemma": "ἀποτίνω",
+        "pos": "verb",
+        "morph": "V-FAI-1S",
+        "glossId": "tbesg:G0661"
+      },
+      {
+        "surface": "ἵνα",
+        "lemma": "ἵνα",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2443"
+      },
+      {
+        "surface": "μὴ",
+        "lemma": "μή",
+        "pos": "particle",
+        "morph": "PRT-N",
+        "glossId": "tbesg:G3361"
+      },
+      {
+        "surface": "λέγω",
+        "lemma": "λέγω",
+        "pos": "verb",
+        "morph": "V-PAS-1S",
+        "glossId": "tbesg:G3004"
+      },
+      {
+        "surface": "σοι",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2DS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ὅτι",
+        "lemma": "ὅτι",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G3754"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "σεαυτόν",
+        "lemma": "σεαυτοῦ",
+        "pos": "pronoun",
+        "morph": "F-2ASM",
+        "glossId": "tbesg:G4572"
+      },
+      {
+        "surface": "μοι",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1DS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "προσοφείλεις",
+        "lemma": "προσοφείλω",
+        "pos": "verb",
+        "morph": "V-PAI-2S",
+        "glossId": "tbesg:G4359"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 20,
+    "text": "ναί,ἀδελφέ,ἐγώ σου ὀναίμην ἐν κυρίῳ·ἀνάπαυσόν μου τὰ σπλάγχνα ἐν Χριστῷ.",
+    "tokens": [
+      {
+        "surface": "ναί",
+        "lemma": "ναί",
+        "pos": "particle",
+        "morph": "PRT",
+        "glossId": "tbesg:G3483"
+      },
+      {
+        "surface": "ἀδελφέ",
+        "lemma": "ἀδελφός",
+        "pos": "noun",
+        "morph": "N-VSM",
+        "glossId": "tbesg:G0080"
+      },
+      {
+        "surface": "ἐγώ",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1NS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "σου",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ὀναίμην",
+        "lemma": "ὀνίνημι",
+        "pos": "verb",
+        "morph": "V-2ADO-1S",
+        "glossId": "tbesg:G3685"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "κυρίῳ",
+        "lemma": "κύριος",
+        "pos": "noun",
+        "morph": "N-DSM",
+        "glossId": "tbesg:G2962"
+      },
+      {
+        "surface": "ἀνάπαυσόν",
+        "lemma": "ἀναπαύω",
+        "pos": "verb",
+        "morph": "V-AAM-2S",
+        "glossId": "tbesg:G0373"
+      },
+      {
+        "surface": "μου",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1GS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "τὰ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-APN",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "σπλάγχνα",
+        "lemma": "σπλάγχνον",
+        "pos": "noun",
+        "morph": "N-APN",
+        "glossId": "tbesg:G4698"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "Χριστῷ",
+        "lemma": "χριστός",
+        "pos": "adjective",
+        "morph": "N-DSM",
+        "glossId": "lxx:curated:χριστοσ"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 21,
+    "text": "πεποιθὼς τῇ ὑπακοῇ σου ἔγραψά σοι,εἰδὼς ὅτι καὶ ὑπὲρ ἃ λέγω ποιήσεις.",
+    "tokens": [
+      {
+        "surface": "πεποιθὼς",
+        "lemma": "πείθω",
+        "pos": "verb",
+        "morph": "V-2RAP-NSM",
+        "glossId": "tbesg:G3982"
+      },
+      {
+        "surface": "τῇ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-DSF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "ὑπακοῇ",
+        "lemma": "ὑπακοή",
+        "pos": "noun",
+        "morph": "N-DSF",
+        "glossId": "tbesg:G5218"
+      },
+      {
+        "surface": "σου",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "ἔγραψά",
+        "lemma": "γράφω",
+        "pos": "verb",
+        "morph": "V-AAI-1S",
+        "glossId": "tbesg:G1125"
+      },
+      {
+        "surface": "σοι",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2DS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "εἰδὼς",
+        "lemma": "ὁράω",
+        "pos": "verb",
+        "morph": "V-RAP-NSM",
+        "glossId": "tbesg:G3708"
+      },
+      {
+        "surface": "ὅτι",
+        "lemma": "ὅτι",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G3754"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "ὑπὲρ",
+        "lemma": "ὑπέρ",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G5228"
+      },
+      {
+        "surface": "ἃ",
+        "lemma": "ὅς",
+        "pos": "pronoun",
+        "morph": "R-APN",
+        "glossId": "tbesg:G3739"
+      },
+      {
+        "surface": "λέγω",
+        "lemma": "λέγω",
+        "pos": "verb",
+        "morph": "V-PAI-1S",
+        "glossId": "tbesg:G3004"
+      },
+      {
+        "surface": "ποιήσεις",
+        "lemma": "ποιέω",
+        "pos": "verb",
+        "morph": "V-FAI-2S",
+        "glossId": "tbesg:G4160"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 22,
+    "text": "ἅμα δὲ καὶ ἑτοίμαζέ μοι ξενίαν,ἐλπίζω γὰρ ὅτι διὰ τῶν προσευχῶν ὑμῶν χαρισθήσομαι ὑμῖν.",
+    "tokens": [
+      {
+        "surface": "ἅμα",
+        "lemma": "ἅμα",
+        "pos": "adverb",
+        "morph": "ADV",
+        "glossId": "tbesg:G0260"
+      },
+      {
+        "surface": "δὲ",
+        "lemma": "δέ",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1161"
+      },
+      {
+        "surface": "καὶ",
+        "lemma": "καί",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G2532"
+      },
+      {
+        "surface": "ἑτοίμαζέ",
+        "lemma": "ἑτοιμάζω",
+        "pos": "verb",
+        "morph": "V-PAM-2S",
+        "glossId": "tbesg:G2090"
+      },
+      {
+        "surface": "μοι",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1DS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "ξενίαν",
+        "lemma": "ξενία",
+        "pos": "noun",
+        "morph": "N-ASF",
+        "glossId": "tbesg:G3578"
+      },
+      {
+        "surface": "ἐλπίζω",
+        "lemma": "ἐλπίζω",
+        "pos": "verb",
+        "morph": "V-PAI-1S",
+        "glossId": "tbesg:G1679"
+      },
+      {
+        "surface": "γὰρ",
+        "lemma": "γάρ",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G1063"
+      },
+      {
+        "surface": "ὅτι",
+        "lemma": "ὅτι",
+        "pos": "conjunction",
+        "morph": "CONJ",
+        "glossId": "tbesg:G3754"
+      },
+      {
+        "surface": "διὰ",
+        "lemma": "διά",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1223"
+      },
+      {
+        "surface": "τῶν",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GPF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "προσευχῶν",
+        "lemma": "προσευχή",
+        "pos": "noun",
+        "morph": "N-GPF",
+        "glossId": "tbesg:G4335"
+      },
+      {
+        "surface": "ὑμῶν",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GP",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "χαρισθήσομαι",
+        "lemma": "χαρίζομαι",
+        "pos": "verb",
+        "morph": "V-FPI-1S",
+        "glossId": "dodson:χαριζομαι"
+      },
+      {
+        "surface": "ὑμῖν",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2DP",
+        "glossId": "tbesg:G4771"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 23,
+    "text": "Ἀσπάζεταί σε Ἐπαφρᾶς ὁ συναιχμάλωτός μου ἐν Χριστῷ Ἰησοῦ,",
+    "tokens": [
+      {
+        "surface": "Ἀσπάζεταί",
+        "lemma": "ἀσπάζομαι",
+        "pos": "verb",
+        "morph": "V-PNI-3S",
+        "glossId": "tbesg:G0782"
+      },
+      {
+        "surface": "σε",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2AS",
+        "glossId": "tbesg:G4771"
+      },
+      {
+        "surface": "Ἐπαφρᾶς",
+        "lemma": "Ἐπαφρᾶς",
+        "pos": "proper noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G1889"
+      },
+      {
+        "surface": "ὁ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-NSM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "συναιχμάλωτός",
+        "lemma": "συναιχμάλωτος",
+        "pos": "noun",
+        "morph": "A-NSM",
+        "glossId": "tbesg:G4869"
+      },
+      {
+        "surface": "μου",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1GS",
+        "glossId": "tbesg:G1473"
+      },
+      {
+        "surface": "ἐν",
+        "lemma": "ἐν",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G1722"
+      },
+      {
+        "surface": "Χριστῷ",
+        "lemma": "χριστός",
+        "pos": "adjective",
+        "morph": "N-DSM",
+        "glossId": "lxx:curated:χριστοσ"
+      },
+      {
+        "surface": "Ἰησοῦ",
+        "lemma": "Ἰησοῦς",
+        "pos": "proper noun",
+        "morph": "N-DSM",
+        "glossId": "tbesg:G2424"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 24,
+    "text": "Μᾶρκος,Ἀρίσταρχος,Δημᾶς,Λουκᾶς,οἱ συνεργοί μου.",
+    "tokens": [
+      {
+        "surface": "Μᾶρκος",
+        "lemma": "Μᾶρκος",
+        "pos": "proper noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G3138"
+      },
+      {
+        "surface": "Ἀρίσταρχος",
+        "lemma": "Ἀρίσταρχος",
+        "pos": "proper noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G0708"
+      },
+      {
+        "surface": "Δημᾶς",
+        "lemma": "Δημᾶς",
+        "pos": "proper noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G1214"
+      },
+      {
+        "surface": "Λουκᾶς",
+        "lemma": "Λουκᾶς",
+        "pos": "proper noun",
+        "morph": "N-NSM",
+        "glossId": "tbesg:G3065"
+      },
+      {
+        "surface": "οἱ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-NPM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "συνεργοί",
+        "lemma": "συνεργός",
+        "pos": "adjective",
+        "morph": "A-NPM",
+        "glossId": "tbesg:G4904"
+      },
+      {
+        "surface": "μου",
+        "lemma": "ἐγώ",
+        "pos": "pronoun",
+        "morph": "P-1GS",
+        "glossId": "tbesg:G1473"
+      }
+    ]
+  },
+  {
+    "book": "Phlm",
+    "chapter": 1,
+    "verse": 25,
+    "text": "Ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν.",
+    "tokens": [
+      {
+        "surface": "Ἡ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-NSF",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "χάρις",
+        "lemma": "χάρις",
+        "pos": "noun",
+        "morph": "N-NSF",
+        "glossId": "tbesg:G5485"
+      },
+      {
+        "surface": "τοῦ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GSM",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "κυρίου",
+        "lemma": "κύριος",
+        "pos": "noun",
+        "morph": "N-GSM",
+        "glossId": "tbesg:G2962"
+      },
+      {
+        "surface": "Ἰησοῦ",
+        "lemma": "Ἰησοῦς",
+        "pos": "proper noun",
+        "morph": "N-GSM",
+        "glossId": "tbesg:G2424"
+      },
+      {
+        "surface": "Χριστοῦ",
+        "lemma": "χριστός",
+        "pos": "adjective",
+        "morph": "N-GSM",
+        "glossId": "lxx:curated:χριστοσ"
+      },
+      {
+        "surface": "μετὰ",
+        "lemma": "μετά",
+        "pos": "preposition",
+        "morph": "PREP",
+        "glossId": "tbesg:G3326"
+      },
+      {
+        "surface": "τοῦ",
+        "lemma": "ὁ",
+        "pos": "article",
+        "morph": "T-GSN",
+        "glossId": "tbesg:G3588"
+      },
+      {
+        "surface": "πνεύματος",
+        "lemma": "πνεῦμα",
+        "pos": "noun",
+        "morph": "N-GSN",
+        "glossId": "tbesg:G4151"
+      },
+      {
+        "surface": "ὑμῶν",
+        "lemma": "σύ",
+        "pos": "pronoun",
+        "morph": "P-2GP",
+        "glossId": "tbesg:G4771"
+      }
+    ]
+  }
+]

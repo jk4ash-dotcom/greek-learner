@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.17-poc",
-  "scope": "Full 46-book Catholic Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + New Testament Batches 1–2: Gospels, Acts, and Pauline Epistles Rom–Col (Matt–Col, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 58 of 73 Catholic canon books",
+  "version": "0.1.18-poc",
+  "scope": "Complete 73-book Catholic Bible in Koine Greek: Full 46-book Old Testament (Gen-2Macc, LXX grcbrent + englxxup) + Full 27-book New Testament (Matt-Rev, SBLGNT + stripped macula-greek + Douay-Rheims Challoner) — 73 of 73 Catholic canon books",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -583,15 +583,165 @@
       "verses": 95,
       "asset": "books/Col.json",
       "assetGz": "books/Col.json.gz"
+    },
+    {
+      "osis": "1Thess",
+      "title": "1 Thessalonians",
+      "division": "Pauline Epistles",
+      "order": 59,
+      "chapters": 5,
+      "verses": 89,
+      "asset": "books/1Thess.json",
+      "assetGz": "books/1Thess.json.gz"
+    },
+    {
+      "osis": "2Thess",
+      "title": "2 Thessalonians",
+      "division": "Pauline Epistles",
+      "order": 60,
+      "chapters": 3,
+      "verses": 47,
+      "asset": "books/2Thess.json",
+      "assetGz": "books/2Thess.json.gz"
+    },
+    {
+      "osis": "1Tim",
+      "title": "1 Timothy",
+      "division": "Pauline Epistles",
+      "order": 61,
+      "chapters": 6,
+      "verses": 113,
+      "asset": "books/1Tim.json",
+      "assetGz": "books/1Tim.json.gz"
+    },
+    {
+      "osis": "2Tim",
+      "title": "2 Timothy",
+      "division": "Pauline Epistles",
+      "order": 62,
+      "chapters": 4,
+      "verses": 83,
+      "asset": "books/2Tim.json",
+      "assetGz": "books/2Tim.json.gz"
+    },
+    {
+      "osis": "Titus",
+      "title": "Titus",
+      "division": "Pauline Epistles",
+      "order": 63,
+      "chapters": 3,
+      "verses": 46,
+      "asset": "books/Titus.json",
+      "assetGz": "books/Titus.json.gz"
+    },
+    {
+      "osis": "Phlm",
+      "title": "Philemon",
+      "division": "Pauline Epistles",
+      "order": 64,
+      "chapters": 1,
+      "verses": 25,
+      "asset": "books/Phlm.json",
+      "assetGz": "books/Phlm.json.gz"
+    },
+    {
+      "osis": "Heb",
+      "title": "Hebrews",
+      "division": "Pauline Epistles",
+      "order": 65,
+      "chapters": 13,
+      "verses": 303,
+      "asset": "books/Heb.json",
+      "assetGz": "books/Heb.json.gz"
+    },
+    {
+      "osis": "Jas",
+      "title": "James",
+      "division": "Catholic Epistles",
+      "order": 66,
+      "chapters": 5,
+      "verses": 108,
+      "asset": "books/Jas.json",
+      "assetGz": "books/Jas.json.gz"
+    },
+    {
+      "osis": "1Pet",
+      "title": "1 Peter",
+      "division": "Catholic Epistles",
+      "order": 67,
+      "chapters": 5,
+      "verses": 105,
+      "asset": "books/1Pet.json",
+      "assetGz": "books/1Pet.json.gz"
+    },
+    {
+      "osis": "2Pet",
+      "title": "2 Peter",
+      "division": "Catholic Epistles",
+      "order": 68,
+      "chapters": 3,
+      "verses": 61,
+      "asset": "books/2Pet.json",
+      "assetGz": "books/2Pet.json.gz"
+    },
+    {
+      "osis": "1John",
+      "title": "1 John",
+      "division": "Catholic Epistles",
+      "order": 69,
+      "chapters": 5,
+      "verses": 105,
+      "asset": "books/1John.json",
+      "assetGz": "books/1John.json.gz"
+    },
+    {
+      "osis": "2John",
+      "title": "2 John",
+      "division": "Catholic Epistles",
+      "order": 70,
+      "chapters": 1,
+      "verses": 13,
+      "asset": "books/2John.json",
+      "assetGz": "books/2John.json.gz"
+    },
+    {
+      "osis": "3John",
+      "title": "3 John",
+      "division": "Catholic Epistles",
+      "order": 71,
+      "chapters": 1,
+      "verses": 15,
+      "asset": "books/3John.json",
+      "assetGz": "books/3John.json.gz"
+    },
+    {
+      "osis": "Jude",
+      "title": "Jude",
+      "division": "Catholic Epistles",
+      "order": 72,
+      "chapters": 1,
+      "verses": 25,
+      "asset": "books/Jude.json",
+      "assetGz": "books/Jude.json.gz"
+    },
+    {
+      "osis": "Rev",
+      "title": "Revelation",
+      "division": "Revelation",
+      "order": 73,
+      "chapters": 22,
+      "verses": 405,
+      "asset": "books/Rev.json",
+      "assetGz": "books/Rev.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 58,
-    "verses": 33522,
-    "tokens": 664383,
-    "glosses": 14278,
+    "books": 73,
+    "verses": 35065,
+    "tokens": 692838,
+    "glosses": 14636,
     "glossStubs": 0
   }
 }
