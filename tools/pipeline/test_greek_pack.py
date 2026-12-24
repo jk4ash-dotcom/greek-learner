@@ -1438,6 +1438,10 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("1Macc", "1Macc.13.47", 1, "συνελύθη", "συλλύω", "verb", "appease"),
             ("2Macc", "2Macc.11.14", 2, "συλλύσεσθαι", "συλλύω", "verb", "appease"),
             ("2Macc", "2Macc.13.23", 22, "συνελύθη", "συλλύω", "verb", "appease"),
+            ("2Macc", "2Macc.4.9", 26, "Ἀντιοχεῖς", "Ἀντιοχεύς", "proper noun", "antiochian"),
+            ("2Macc", "2Macc.4.19", 7, "Ἀντιοχεῖς", "Ἀντιοχεύς", "proper noun", "antiochian"),
+            ("1Macc", "1Macc.12.48", 8, "Πτολεμαεῖς", "Πτολεμαεύς", "proper noun", "citizen of ptolemais"),
+            ("2Macc", "2Macc.13.25", 8, "Πτολεμαεῖς", "Πτολεμαεύς", "proper noun", "citizen of ptolemais"),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]

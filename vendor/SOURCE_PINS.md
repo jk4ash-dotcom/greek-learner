@@ -113,5 +113,5 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/1macc.json` | `6b4d67630f61c3abb072b4168f27be34bfe124b38158a36eaa9168a2bc65ab47` | 1 Maccabees 1–16 English companion (924 verses; 100% Greek↔English parity) |
 | `vendor/grcbrent/2macc.json` | `96b41aee98049391cf64ef83ffc883e979adcdf700d0f6886f3471ea75758d0e` | 2 Maccabees 1–15 Greek text (555 verses, 11,979 tokens; 0 lettered sub-verses) |
 | `vendor/englxxup/2macc.json` | `dd2ca97db6f76c9dc49b8481809be74fc5b295277d93a3740d324cb9ef81a1b6` | 2 Maccabees 1–15 English companion (555 verses; 100% Greek↔English parity) |
-| `vendor/lexicon/lexicon.json` | `649c3486e4780d9c64f5db7dbd08535056f2cabde330a434c47bbf804da0d0b7` | Full curated 46-book Catholic OT Gen–2Macc lexicon (50,517 token analyses, 493 verse overrides, 13,116 shipped glosses) |
+| `vendor/lexicon/lexicon.json` | `b3254a2539482ca0b66dd835f3b1b45f6af05858a2c14af4f57b2ef160ed3be3` | Full curated 46-book Catholic OT Gen–2Macc lexicon (50,517 token analyses, 493 verse overrides, 13,118 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |

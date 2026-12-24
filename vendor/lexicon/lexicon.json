@@ -19089,9 +19089,9 @@
       "glossId": "lxx:proper:πτολεμαιοσ"
     },
     "Πτολεμαεῖς": {
-      "lemma": "Πτολεμαΐς",
+      "lemma": "Πτολεμαεύς",
       "pos": "proper noun",
-      "glossId": "tbesg:G4424"
+      "glossId": "lxx:proper:πτολεμαευσ"
     },
     "Πτολεμαῖον": {
       "lemma": "Πτολεμαίου",
@@ -177084,9 +177084,9 @@
       "glossId": "tbesg:G0490"
     },
     "Ἀντιοχεῖς": {
-      "lemma": "Ἀντιόχεια",
+      "lemma": "Ἀντιοχεύς",
       "pos": "proper noun",
-      "glossId": "tbesg:G0490"
+      "glossId": "tbesg:G0491"
     },
     "Ἀντιοχον": {
       "lemma": "Ἀντίοχος",
@@ -313022,6 +313022,18 @@
       "source": "Curated LXX Proper Name (Public Domain)",
       "strong": ""
     },
+    "lxx:proper:πτολεμαευσ": {
+      "id": "lxx:proper:πτολεμαευσ",
+      "lemma": "Πτολεμαεύς",
+      "pos": "proper noun",
+      "primary": "citizen of Ptolemais",
+      "senses": [
+        "citizen of Ptolemais"
+      ],
+      "definition": "Πτολεμαεύς, citizen of Ptolemais (Erasmian: Ptolemaeus).",
+      "source": "Curated LXX Proper Name (Public Domain)",
+      "strong": ""
+    },
     "lxx:proper:πτολεμαιοσ": {
       "id": "lxx:proper:πτολεμαιοσ",
       "lemma": "Πτολεμαῖος",
@@ -328383,6 +328395,18 @@
       "definition": "Ἀντιόχεια, -ας, ἡ Antioch; __1. in Syria: Act.11:19-22, 26-27 13:1 14:26 15:22-23, 30 15:35 18:22, Gal.2:11 __2. In Pisidia: Act.13:14 14:19, 21, 2Ti.3:11.† (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G0490"
+    },
+    "tbesg:G0491": {
+      "id": "tbesg:G0491",
+      "lemma": "Ἀντιοχεύς",
+      "pos": "proper noun",
+      "primary": "Antiochian",
+      "senses": [
+        "Antiochian"
+      ],
+      "definition": "Ἀντιοχεύς, -έως, ὁ a citizen of Antioch, an Antiochian: Act.6:5.† (AS)",
+      "source": "STEPBible TBESG (CC BY 4.0)",
+      "strong": "G0491"
     },
     "tbesg:G0492": {
       "id": "tbesg:G0492",
