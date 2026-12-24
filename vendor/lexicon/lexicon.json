@@ -284,9 +284,9 @@
       "glossId": "tbesg:G0427"
     },
     "Αντιόχος": {
-      "lemma": "Ἀντιοχεύς",
+      "lemma": "Ἀντίοχος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0491"
+      "glossId": "lxx:proper:αντιοχοσ"
     },
     "Ανὰν": {
       "lemma": "Ανάν",
@@ -28289,9 +28289,9 @@
       "glossId": "tbesg:G6597"
     },
     "αὐγὰς": {
-      "lemma": "αὐγάζω",
-      "pos": "verb",
-      "glossId": "tbesg:G0826"
+      "lemma": "αὐγή",
+      "pos": "noun",
+      "glossId": "tbesg:G0827"
     },
     "αὐγὴν": {
       "lemma": "αὐγή",
@@ -29539,9 +29539,9 @@
       "glossId": "tbesg:G0979"
     },
     "βαΐνην": {
-      "lemma": "βαίνω",
-      "pos": "verb",
-      "glossId": "tbesg:G6647"
+      "lemma": "βάϊνος",
+      "pos": "adjective",
+      "glossId": "lxx:curated:βαινοσ"
     },
     "βαΐων": {
       "lemma": "βαΐον",
@@ -31314,9 +31314,9 @@
       "glossId": "tbesg:G0989"
     },
     "βλασφήμους": {
-      "lemma": "βλασφημέω",
-      "pos": "verb",
-      "glossId": "tbesg:G0987"
+      "lemma": "βλάσφημος",
+      "pos": "adjective",
+      "glossId": "tbesg:G0989"
     },
     "βλασφημίαν": {
       "lemma": "βλασφημία",
@@ -34339,9 +34339,9 @@
       "glossId": "tbesg:G1080"
     },
     "γεννόμενος": {
-      "lemma": "γεννάω",
+      "lemma": "γίνομαι",
       "pos": "verb",
-      "glossId": "tbesg:G1080"
+      "glossId": "tbesg:G1096"
     },
     "γεννώμενα": {
       "lemma": "γεννάω",
@@ -43024,9 +43024,9 @@
       "glossId": "tbesg:G1313"
     },
     "διαφόρων": {
-      "lemma": "διαφορέω",
-      "pos": "verb",
-      "glossId": "tbesg:G6900"
+      "lemma": "διάφορον",
+      "pos": "noun",
+      "glossId": "lxx:curated:διαφορον"
     },
     "διαφύγῃ": {
       "lemma": "διαφεύγω",
@@ -47284,9 +47284,9 @@
       "glossId": "tbesg:G1412"
     },
     "δυνάσεις": {
-      "lemma": "δύναμαι",
-      "pos": "verb",
-      "glossId": "tbesg:G1410"
+      "lemma": "δύναμις",
+      "pos": "noun",
+      "glossId": "tbesg:G1411"
     },
     "δυνάσται": {
       "lemma": "δυνάστης",
@@ -47504,9 +47504,9 @@
       "glossId": "tbesg:G1415"
     },
     "δυνατοὺς": {
-      "lemma": "δύναμαι",
-      "pos": "verb",
-      "glossId": "tbesg:G1410"
+      "lemma": "δυνατός",
+      "pos": "adjective",
+      "glossId": "tbesg:G1415"
     },
     "δυνατοῖς": {
       "lemma": "δυνατός",
@@ -52889,9 +52889,9 @@
       "glossId": "lxx:curated:ευσταθεια"
     },
     "εὐσταθεῖς": {
-      "lemma": "εὐσταθέω",
-      "pos": "verb",
-      "glossId": "tbesg:G7567"
+      "lemma": "εὐσταθής",
+      "pos": "adjective",
+      "glossId": "lxx:curated:ευσταθησ"
     },
     "εὐσταθοῦν": {
       "lemma": "εὐσταθέω",
@@ -66274,9 +66274,9 @@
       "glossId": "tbesg:G2641"
     },
     "καταλελοιπὼς": {
-      "lemma": "κατάλοιπος",
-      "pos": "adjective",
-      "glossId": "tbesg:G2645"
+      "lemma": "καταλείπω",
+      "pos": "verb",
+      "glossId": "tbesg:G2641"
     },
     "καταλιθοβολὴσουσί": {
       "lemma": "καταλιθοβολέω",
@@ -72654,9 +72654,9 @@
       "glossId": "tbesg:G2794"
     },
     "κινδύνῳ": {
-      "lemma": "κινδυνεύω",
-      "pos": "verb",
-      "glossId": "tbesg:G2793"
+      "lemma": "κίνδυνος",
+      "pos": "noun",
+      "glossId": "tbesg:G2794"
     },
     "κινεῖν": {
       "lemma": "κινέω",
@@ -74234,9 +74234,9 @@
       "glossId": "lxx:koine:κοινολογεομαι"
     },
     "κοινοῦ": {
-      "lemma": "κοινόω",
-      "pos": "verb",
-      "glossId": "tbesg:G2840"
+      "lemma": "κοινός",
+      "pos": "adjective",
+      "glossId": "tbesg:G2839"
     },
     "κοινωνήσας": {
       "lemma": "κοινωνέω",
@@ -77219,9 +77219,9 @@
       "glossId": "tbesg:G2944"
     },
     "κυκλοῦσαν": {
-      "lemma": "κύκλῳ",
-      "pos": "adverb",
-      "glossId": "tbesg:G2945"
+      "lemma": "κυκλόω",
+      "pos": "verb",
+      "glossId": "tbesg:G2944"
     },
     "κυκλοῦσιν": {
       "lemma": "κύκλῳ",
@@ -78164,9 +78164,9 @@
       "glossId": "tbesg:G2889"
     },
     "κόσμων": {
-      "lemma": "κοσμέω",
-      "pos": "verb",
-      "glossId": "tbesg:G2885"
+      "lemma": "κόσμος",
+      "pos": "noun",
+      "glossId": "tbesg:G2889"
     },
     "κόσμῳ": {
       "lemma": "κόσμος",
@@ -99074,9 +99074,9 @@
       "glossId": "tbesg:G3917"
     },
     "παρείαν": {
-      "lemma": "πάρειμι",
-      "pos": "verb",
-      "glossId": "tbesg:G3918"
+      "lemma": "πορεία",
+      "pos": "noun",
+      "glossId": "tbesg:G4197"
     },
     "παρείθησαν": {
       "lemma": "παρίημι",
@@ -102354,9 +102354,9 @@
       "glossId": "tbesg:G8701"
     },
     "πεντηκοστοῦ": {
-      "lemma": "πεντηκοστή",
-      "pos": "noun",
-      "glossId": "tbesg:G4005"
+      "lemma": "πεντηκοστός",
+      "pos": "adjective",
+      "glossId": "tbesg:G8708"
     },
     "πεντηκοστὸν": {
       "lemma": "πεντηκοστός",
@@ -107534,9 +107534,9 @@
       "glossId": "tbesg:G4129"
     },
     "πληθῶν": {
-      "lemma": "πλήθω",
-      "pos": "verb",
-      "glossId": "dodson:πληθω"
+      "lemma": "πλῆθος",
+      "pos": "noun",
+      "glossId": "tbesg:G4128"
     },
     "πλημμέλεια": {
       "lemma": "πλημμέλεια",
@@ -111734,9 +111734,9 @@
       "glossId": "lxx:koine:προαγορευω"
     },
     "προαιρέσει": {
-      "lemma": "προαιρέω",
-      "pos": "verb",
-      "glossId": "tbesg:G4255"
+      "lemma": "προαίρεσις",
+      "pos": "noun",
+      "glossId": "tbesg:G8886"
     },
     "προαιρέσεις": {
       "lemma": "προαιρέω",
@@ -124074,9 +124074,9 @@
       "glossId": "tbesg:G4755"
     },
     "στρατηγοῦ": {
-      "lemma": "στρατηγέω",
-      "pos": "verb",
-      "glossId": "tbesg:G21141"
+      "lemma": "στρατηγός",
+      "pos": "noun",
+      "glossId": "tbesg:G4755"
     },
     "στρατηγοῦντος": {
       "lemma": "στρατηγέω",
@@ -126074,9 +126074,9 @@
       "glossId": "lxx:curated:συμπλεκω"
     },
     "συμπέπτωκα": {
-      "lemma": "συμπίνω",
+      "lemma": "συμπίπτω",
       "pos": "verb",
-      "glossId": "tbesg:G4844"
+      "glossId": "tbesg:G6081"
     },
     "συμπέπτωκε": {
       "lemma": "συμπίπτω",
@@ -126389,9 +126389,9 @@
       "glossId": "tbesg:G9284"
     },
     "συμφοράν": {
-      "lemma": "συμφοράζω",
-      "pos": "verb",
-      "glossId": "tbesg:G9285"
+      "lemma": "συμφορά",
+      "pos": "noun",
+      "glossId": "lxx:curated:συμφορα"
     },
     "συμφοράσουσιν": {
       "lemma": "συμφοράζω",
@@ -134759,9 +134759,9 @@
       "glossId": "tbesg:G21224"
     },
     "τελῶν": {
-      "lemma": "τελέω",
-      "pos": "verb",
-      "glossId": "tbesg:G5055"
+      "lemma": "τέλος",
+      "pos": "noun",
+      "glossId": "tbesg:G5056"
     },
     "τεμένη": {
       "lemma": "τέμενος",
@@ -139534,9 +139534,9 @@
       "glossId": "tbesg:G5318"
     },
     "φανερὰν": {
-      "lemma": "φανερόω",
-      "pos": "verb",
-      "glossId": "tbesg:G5319"
+      "lemma": "φανερός",
+      "pos": "adjective",
+      "glossId": "tbesg:G5318"
     },
     "φανερὸν": {
       "lemma": "φανερός",
@@ -141339,9 +141339,9 @@
       "glossId": "tbesg:G9660"
     },
     "φορολόγοι": {
-      "lemma": "φορολόγητος",
-      "pos": "adjective",
-      "glossId": "tbesg:G9660"
+      "lemma": "φορολόγος",
+      "pos": "noun",
+      "glossId": "tbesg:G9661"
     },
     "φορολόγος": {
       "lemma": "φορολόγος",
@@ -148374,9 +148374,9 @@
       "glossId": "tbesg:G0073"
     },
     "ἀγὼν": {
-      "lemma": "ἄγω",
-      "pos": "verb",
-      "glossId": "tbesg:G0071"
+      "lemma": "ἀγών",
+      "pos": "noun",
+      "glossId": "tbesg:G0073"
     },
     "ἀγῶνα": {
       "lemma": "ἀγών",
@@ -148399,9 +148399,9 @@
       "glossId": "tbesg:G0073"
     },
     "ἀγῶσιν": {
-      "lemma": "ἄγω",
-      "pos": "verb",
-      "glossId": "tbesg:G0071"
+      "lemma": "ἀγών",
+      "pos": "noun",
+      "glossId": "tbesg:G0073"
     },
     "ἀδάμαντα": {
       "lemma": "ἀδάμας",
@@ -150289,9 +150289,9 @@
       "glossId": "tbesg:G0200"
     },
     "ἀκρίτως": {
-      "lemma": "ἄκριτος",
-      "pos": "noun",
-      "glossId": "tbesg:G20044"
+      "lemma": "ἀκρίτως",
+      "pos": "adverb",
+      "glossId": "lxx:curated:ακριτωσ"
     },
     "ἀκρατεῖς": {
       "lemma": "ἀκρατής",
@@ -161899,9 +161899,9 @@
       "glossId": "tbesg:G6508"
     },
     "ἀπεχθῆ": {
-      "lemma": "ἀπεχθῶς",
-      "pos": "adverb",
-      "glossId": "lxx:curated:απεχθωσ"
+      "lemma": "ἀπεχθής",
+      "pos": "adjective",
+      "glossId": "lxx:curated:απεχθησ"
     },
     "ἀπεχθῶς": {
       "lemma": "ἀπεχθῶς",
@@ -164674,9 +164674,9 @@
       "glossId": "tbesg:G6487"
     },
     "ἀποσταλεὶς": {
-      "lemma": "ἀποσταλάζω",
+      "lemma": "ἀποστέλλω",
       "pos": "verb",
-      "glossId": "tbesg:G6487"
+      "glossId": "tbesg:G0649"
     },
     "ἀποσταλεῖσι": {
       "lemma": "ἀποστέλλω",
@@ -176989,14 +176989,14 @@
       "glossId": "tbesg:G0472"
     },
     "Ἀντίοχον": {
-      "lemma": "Ἀντιοχεύς",
+      "lemma": "Ἀντίοχος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0491"
+      "glossId": "lxx:proper:αντιοχοσ"
     },
     "Ἀντίοχος": {
-      "lemma": "Ἀντιοχεύς",
+      "lemma": "Ἀντίοχος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0491"
+      "glossId": "lxx:proper:αντιοχοσ"
     },
     "Ἀντίπατρον": {
       "lemma": "Ἀντιπατρίς",
@@ -177089,14 +177089,14 @@
       "glossId": "tbesg:G0490"
     },
     "Ἀντιοχον": {
-      "lemma": "Ἀντιοχεύς",
+      "lemma": "Ἀντίοχος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0491"
+      "glossId": "lxx:proper:αντιοχοσ"
     },
     "Ἀντιοχος": {
-      "lemma": "Ἀντιοχεύς",
+      "lemma": "Ἀντίοχος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0491"
+      "glossId": "lxx:proper:αντιοχοσ"
     },
     "Ἀντιστήσεται": {
       "lemma": "ἀνθίστημι",
@@ -177109,14 +177109,14 @@
       "glossId": "tbesg:G0490"
     },
     "Ἀντιόχος": {
-      "lemma": "Ἀντιοχεύς",
+      "lemma": "Ἀντίοχος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0491"
+      "glossId": "lxx:proper:αντιοχοσ"
     },
     "Ἀντιόχου": {
-      "lemma": "Ἀντιοχεύς",
+      "lemma": "Ἀντίοχος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0491"
+      "glossId": "lxx:proper:αντιοχοσ"
     },
     "Ἀντὶ": {
       "lemma": "ἀντί",
@@ -177534,19 +177534,19 @@
       "glossId": "lxx:proper:απολλοφανησ"
     },
     "Ἀπολλωνίου": {
-      "lemma": "Ἀπολλωνία",
+      "lemma": "Ἀπολλώνιος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0624"
+      "glossId": "lxx:proper:απολλωνιοσ"
     },
     "Ἀπολλώνιον": {
-      "lemma": "Ἀπολλωνία",
+      "lemma": "Ἀπολλώνιος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0624"
+      "glossId": "lxx:proper:απολλωνιοσ"
     },
     "Ἀπολλώνιος": {
-      "lemma": "Ἀπολλωνία",
+      "lemma": "Ἀπολλώνιος",
       "pos": "proper noun",
-      "glossId": "tbesg:G0624"
+      "glossId": "lxx:proper:απολλωνιοσ"
     },
     "Ἀπολὲβ": {
       "lemma": "Ἀπολέβ",
@@ -199254,9 +199254,9 @@
       "glossId": "tbesg:G1833"
     },
     "ἐξετάθη": {
-      "lemma": "ἐξετάζω",
+      "lemma": "ἐκτείνω",
       "pos": "verb",
-      "glossId": "tbesg:G1833"
+      "glossId": "tbesg:G1614"
     },
     "ἐξετάραξάν": {
       "lemma": "ἐκταράσσω",
@@ -200234,9 +200234,9 @@
       "glossId": "dodson:ἐξομολογέω | 1843"
     },
     "ἐξομολογήσεων": {
-      "lemma": "ἐξομολογέω",
-      "pos": "verb",
-      "glossId": "dodson:ἐξομολογέω | 1843"
+      "lemma": "ἐξομολόγησις",
+      "pos": "noun",
+      "glossId": "tbesg:G7347"
     },
     "ἐξομολογήσεως": {
       "lemma": "ἐξομολόγησις",
@@ -202649,9 +202649,9 @@
       "glossId": "tbesg:G7474"
     },
     "ἐπίχειρα": {
-      "lemma": "ἐπιχειρέω",
-      "pos": "verb",
-      "glossId": "tbesg:G2021"
+      "lemma": "ἐπίχειρον",
+      "pos": "noun",
+      "glossId": "tbesg:G7475"
     },
     "ἐπίχειρον": {
       "lemma": "ἐπίχειρον",
@@ -207149,9 +207149,9 @@
       "glossId": "tbesg:G7442"
     },
     "ἐπισήμῳ": {
-      "lemma": "ἐπισημαίνω",
-      "pos": "verb",
-      "glossId": "lxx:koine:επισημαινω"
+      "lemma": "ἐπίσημος",
+      "pos": "adjective",
+      "glossId": "tbesg:G1978"
     },
     "ἐπισείει": {
       "lemma": "ἐπισείω",
@@ -216744,9 +216744,9 @@
       "glossId": "tbesg:G6998"
     },
     "ἔγγυον": {
-      "lemma": "ἐγγύς",
-      "pos": "preposition",
-      "glossId": "tbesg:G1451"
+      "lemma": "ἔγγυος",
+      "pos": "adjective",
+      "glossId": "tbesg:G1450"
     },
     "ἔγειρον": {
       "lemma": "ἐγείρω",
@@ -255204,6 +255204,20 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:curated:ακριτωσ": {
+      "id": "lxx:curated:ακριτωσ",
+      "lemma": "ἀκρίτως",
+      "pos": "adverb",
+      "primary": "without trial, unjustly, rashly",
+      "senses": [
+        "without trial",
+        "unjustly",
+        "rashly"
+      ],
+      "definition": "without a trial or judgment, unjustly, rashly",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
     "lxx:curated:ακτισ": {
       "id": "lxx:curated:ακτισ",
       "lemma": "ἀκτίς",
@@ -256277,6 +256291,20 @@
         "untroubled"
       ],
       "definition": "undistracted, free from distraction or anxiety",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
+    "lxx:curated:απεχθησ": {
+      "id": "lxx:curated:απεχθησ",
+      "lemma": "ἀπεχθής",
+      "pos": "adjective",
+      "primary": "hostile, hateful, malicious",
+      "senses": [
+        "hostile",
+        "hateful",
+        "malicious"
+      ],
+      "definition": "hated, hateful, hostile, malicious",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -257463,6 +257491,19 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
+    "lxx:curated:βαινοσ": {
+      "id": "lxx:curated:βαινοσ",
+      "lemma": "βάϊνος",
+      "pos": "adjective",
+      "primary": "of palm, palm-branch",
+      "senses": [
+        "of palm",
+        "palm-branch"
+      ],
+      "definition": "made of palm branches; as substantive, a palm branch (1 Macc 13:37)",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
     "lxx:curated:βαλαντιον": {
       "id": "lxx:curated:βαλαντιον",
       "lemma": "βαλάντιον",
@@ -258376,6 +258417,20 @@
         "to appear"
       ],
       "definition": "to show through, shine through, appear",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
+    "lxx:curated:διαφορον": {
+      "id": "lxx:curated:διαφορον",
+      "lemma": "διάφορον",
+      "pos": "noun",
+      "primary": "money, funds, riches",
+      "senses": [
+        "money",
+        "funds",
+        "riches"
+      ],
+      "definition": "difference; in the plural, money, funds, riches (2 Macc 3:6)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -264376,6 +264431,20 @@
         "to falsify"
       ],
       "definition": "to adulterate, corrupt, treat as spurious",
+      "source": "Curated LXX Koine Gloss (Public Domain)",
+      "strong": ""
+    },
+    "lxx:curated:νομαδεσ": {
+      "id": "lxx:curated:νομαδεσ",
+      "lemma": "νομάς",
+      "pos": "adjective",
+      "primary": "nomadic, pastoral",
+      "senses": [
+        "nomadic",
+        "pastoral",
+        "roaming about for pasture"
+      ],
+      "definition": "nomadic, pastoral, roaming about for pasture; of the nomad Arabs (2 Macc 12:11)",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -280810,6 +280879,18 @@
       "source": "Curated LXX Proper Name (Public Domain)",
       "strong": ""
     },
+    "lxx:proper:αντιοχοσ": {
+      "id": "lxx:proper:αντιοχοσ",
+      "lemma": "Ἀντίοχος",
+      "pos": "proper noun",
+      "primary": "Antiochus",
+      "senses": [
+        "Antiochus"
+      ],
+      "definition": "Antiochus, name of Seleucid kings (1-2 Maccabees)",
+      "source": "Curated LXX Proper Name (Public Domain)",
+      "strong": ""
+    },
     "lxx:proper:ανω": {
       "id": "lxx:proper:ανω",
       "lemma": "Ἀνώ",
@@ -280939,6 +281020,18 @@
         "Apollophanes"
       ],
       "definition": "Apollophanes, a Seleucid commander slain at Gazara (2 Macc 10:37)",
+      "source": "Curated LXX Proper Name (Public Domain)",
+      "strong": ""
+    },
+    "lxx:proper:απολλωνιοσ": {
+      "id": "lxx:proper:απολλωνιοσ",
+      "lemma": "Ἀπολλώνιος",
+      "pos": "proper noun",
+      "primary": "Apollonius",
+      "senses": [
+        "Apollonius"
+      ],
+      "definition": "Apollonius, name of Seleucid officials (1-2 Maccabees)",
       "source": "Curated LXX Proper Name (Public Domain)",
       "strong": ""
     },
@@ -328291,18 +328384,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G0490"
     },
-    "tbesg:G0491": {
-      "id": "tbesg:G0491",
-      "lemma": "Ἀντιοχεύς",
-      "pos": "proper noun",
-      "primary": "Antiochian",
-      "senses": [
-        "Antiochian"
-      ],
-      "definition": "Ἀντιοχεύς, -έως, ὁ a citizen of Antioch, an Antiochian: Act.6:5.† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G0491"
-    },
     "tbesg:G0492": {
       "id": "tbesg:G0492",
       "lemma": "ἀντιπαρέρχομαι",
@@ -329327,18 +329408,6 @@
       "definition": "ἀπ-όλλυμι and ἀπολλύω [in LXX for אָבַד, etc. (38 words in all)]. __1. Act., __1 to destroy utterly, destroy, kill : Mk 124, 922, al.; τ. ψνχήν, Mat.10:28 , al.; __2 to lose utterly : Mat.10:42 , al.; metaphorically, of failing to save, Jhn.6:39 18:9 . __2. Mid., __1 to perish ; __(a) of things : Mat.5:29 , Jhn.6:12 , Heb.1:11 (LXX, al.; __(b) of persons : Mat.8:26 , al. Metaphorical, of loss of eternal life, Jhn.3:15-16 10:28 17:12 , Rom.2:12 , 1Co.8:11 15:18 , 2Pe.3:9 . In οἱ ἀπολλὺμενοι, the perishing, contrasted in 1Co.1:18 , al., with οἱ σωζόμενοι, the \"perfective\" force of the verb, WH. \" implies the completion of the process of destruction,\" is illustrated (see M, Pr. , 114 f.; M, Th. , ii, 2:10); __2 to be lost : Luk.15:4 21:18 . Metaphorical, on the basis of the relation between shepherd and flock, of spiritual destitution and alienation from God: Mat.10:6 15:24 , Luk.19:10 (MM, see word; DCG , i, 191 f., ii, 76, 554; Cremer, 451) (AS)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G0622"
-    },
-    "tbesg:G0624": {
-      "id": "tbesg:G0624",
-      "lemma": "Ἀπολλωνία",
-      "pos": "proper noun",
-      "primary": "Apollonia",
-      "senses": [
-        "Apollonia"
-      ],
-      "definition": "Ἀπολλωνία, -ας, ἡ Apollonia, a city of Macedonia: Act.17:1.† (AS)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G0624"
     },
     "tbesg:G0626": {
       "id": "tbesg:G0626",
@@ -341232,18 +341301,6 @@
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G2004"
     },
-    "tbesg:G20044": {
-      "id": "tbesg:G20044",
-      "lemma": "ἄκριτος",
-      "pos": "noun",
-      "primary": "undiscriminating",
-      "senses": [
-        "undiscriminating"
-      ],
-      "definition": "1. undistinguishable, unarranged, disorderly , (Homer); τύμβος ἄκριτος one common undistinguished grave, (Iliad by Homer) 2. continual, unceasing , ἄχεα (Iliad by Homer); neuter as adverb, πενθήμεναι ἄκριτον αἰεί (Odyssey by Homer):—; ὄρος ἄκρ. a continuous mountain-range, [variant datesAnthology Palantina, (Babrius Fabularum Scriptor) 3. undecided, doubtful , νείκεα, ἄεθλος (Iliad by Homer); ἀκρίτων ὄντων while the issue was doubtful , (Thucydides):—;adverb ἀκρίτως, without decisive issue , (Iliad by Homer) 4. unjudged, untried , of persons and things, ἄκριτόν τινα κτείνειν to put to death without trial , Lat. indicta causa, (Herdotus Historicus), etc. 5. active not giving a judgment , (Herdotus Historicus): without judgment, ill-judged, rash , (Euripides) (ML)",
-      "source": "STEPBible TBESG (CC BY 4.0)",
-      "strong": "G20044"
-    },
     "tbesg:G20045": {
       "id": "tbesg:G20045",
       "lemma": "ἀκρωτηριάζω",
@@ -345865,11 +345922,14 @@
       "id": "tbesg:G21165",
       "lemma": "συλλύω",
       "pos": "verb",
-      "primary": "to rest under the same roof.",
+      "primary": "to appease, reconcile",
       "senses": [
-        "to rest under the same roof."
+        "to appease, reconcile",
+        "to help to solve a difficulty or end a quarrel",
+        "to help in loosing",
+        "to rest under the same roof"
       ],
-      "definition": "1. to help in loosing , (Euripides):—; to help to solve a difficulty or end a quarrel , (Sophocles Tragicus) 2. to rest under the same roof , (Aeschulus Tragicus); compare καταλύω. (ML)",
+      "definition": "1. to help to solve a difficulty or end a quarrel, to appease, reconcile (Sophocles Tragicus); to help in loosing, (Euripides) 2. to rest under the same roof, (Aeschulus Tragicus); compare καταλύω. (ML)",
       "source": "STEPBible TBESG (CC BY 4.0)",
       "strong": "G21165"
     },
@@ -413298,6 +413358,12 @@
       "lemma": "ἐπιστολή",
       "pos": "noun",
       "glossId": "tbesg:G1992"
+    },
+    "2Macc.12.11:18": {
+      "surface": "Νομάδες",
+      "lemma": "νομάς",
+      "pos": "adjective",
+      "glossId": "lxx:curated:νομαδεσ"
     },
     "2Macc.15.2:22": {
       "surface": "ἐθορῶντος",
