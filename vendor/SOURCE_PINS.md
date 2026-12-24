@@ -81,5 +81,33 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/lam.json` | `e31d4ea2937a471df1e468f24740e8d9667022b927e278e7f04b1f19eae6cc6a` | Lamentations 1–5 English companion (153 verses) |
 | `vendor/grcbrent/bar.json` | `3e96766ecd671abd41b41e0cf1011b0139466ee0d1302d77d0ac156fab9df361` | Baruch 1–6 Greek text (213 verses: ch. 1–5 `BAR` [140 v] + ch. 6 Letter of Jeremiah `LJE` [73 v] merged per Catholic/Vulgate canon) |
 | `vendor/englxxup/bar.json` | `e5cbe3f9eae784caced7a1d90f91105234337fdbc92c60021c3e4b65a1f8d89a` | Baruch 1–6 English companion (213 verses, matching `BAR` + `LJE` ch. 6 merge; 100% Greek↔English parity) |
-| `vendor/lexicon/lexicon.json` | `86b01e507f8c541ed73fd69d40d49198315c4aea11cf25e791dd518e36d14d68` | Full curated 30-book Gen–Bar lexicon (43,688 token analyses, 400 verse overrides, 11,854 shipped glosses) |
+| `vendor/grcbrent/ezek.json` | `ea05f32e76fcde44667734d5d8027a3d03d20af0adc28c74fdb4c2b202ac10fa` | Ezekiel 1–48 Greek text (1,265 verses, 29,334 tokens) |
+| `vendor/englxxup/ezek.json` | `2d72fe2902d7617f127f4c80e43a9a28c79283ed476cb3a91bde0fc1e1d99596` | Ezekiel 1–48 English companion (1,265 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/dan.json` | `b9c313236ca1a4f520af99880243bd6d9fb037611606e0323c15061a6305a18e` | Daniel 1–14 Greek text (526 integer verses, 12,333 tokens; all 14 Catholic chapters: `DAG` Theodotion ch. 1–12 incl. Prayer of Azariah & Song of the Three in ch. 3 with 2 lettered sub-verses `3:72a–b` merged into `Dan.3.72`, `SUS` Susanna ch. 13 [64 v], `BEL` Bel & the Dragon ch. 14 [42 v]) |
+| `vendor/englxxup/dan.json` | `70bd1c909fa7de9d9235c11e3242a5807fb32b9fc38710c2bab47e73133fbb2b` | Daniel 1–14 English companion (526 integer verses, matching `DAG` + `SUS` + `BEL` 14-chapter Catholic order & `3:72a–b` merge; 100% Greek↔English parity) |
+| `vendor/grcbrent/hos.json` | `22cc09b7fd96b3b27a1b8fb376ca205997e65ee960c841b164180e3b2c0fad71` | Hosea 1–14 Greek text (197 verses, 3,922 tokens) |
+| `vendor/englxxup/hos.json` | `1c2aa394293f7e390a13132d084937ffddc712eed4d16890bae7a807a8b9e154` | Hosea 1–14 English companion (197 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/joel.json` | `57abe4b56e902551ff6972516d10365c32be29ce1ffd95b7c570f2d298d898bf` | Joel 1–4 (LXX/Catholic numbering) Greek text (73 verses, 1,578 tokens) |
+| `vendor/englxxup/joel.json` | `bef5b27551ccf975a1814a600471d4ab5c2b329e960d76a2ae1ef31fa9cbdc99` | Joel 1–4 (LXX/Catholic numbering) English companion (73 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/amos.json` | `1276533b841ae97575c989c0743f805794c2907a8c6cc08d87ce2f56c2df1f80` | Amos 1–9 Greek text (146 verses, 3,195 tokens) |
+| `vendor/englxxup/amos.json` | `4a6c2acd50a255cb3309f4af97180fe01c53a1fa669ed99f8811826f3f91eb25` | Amos 1–9 English companion (146 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/obad.json` | `aa2d80591e453c3a9d705136495b48c32dab64009979e32db074f7fab8e4078f` | Obadiah 1 Greek text (21 verses, 460 tokens) |
+| `vendor/englxxup/obad.json` | `38b0246d526606b7b9382aa8c3b5e7b81ff47e85dc86c30622c55a3693569cf1` | Obadiah 1 English companion (21 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/jonah.json` | `d9b6ea63cc2a274a0a337b2d81e29820a7b8ab8458472e084b822b7da4daebcc` | Jonah 1–4 Greek text (48 verses, 1,083 tokens) |
+| `vendor/englxxup/jonah.json` | `34e81e41fea1ca312926ece7f56a0f26cf6f51cafaadc0c3b6a90615167f7fa5` | Jonah 1–4 English companion (48 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/mic.json` | `4ba50233a3981d69922e0f008db656c7bd009956cc7aa565ce773febd7294cdf` | Micah 1–7 Greek text (105 verses, 2,339 tokens) |
+| `vendor/englxxup/mic.json` | `8b0491bc963bffc079965c9868a61bae25c907ab5044ad4e56ba2b5d3959f98c` | Micah 1–7 English companion (105 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/nah.json` | `99f9eff491d167a6c461056f1a1349aef3bf9187f8457f2aaae789d75f2b68b2` | Nahum 1–3 Greek text (47 verses, 931 tokens) |
+| `vendor/englxxup/nah.json` | `68dc65c1c6dcf36f6fe410c8e2746b68864201dc47ed36c5423c75fc3aee201f` | Nahum 1–3 English companion (47 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/hab.json` | `79bce95ba0cc9ab163990cf706b3c17968a2cadd0019c1e3e46289e58308def3` | Habakkuk 1–3 Greek text (56 verses, 1,087 tokens) |
+| `vendor/englxxup/hab.json` | `142d7853c619a0ce96b0e74c7b3c130c67b13c9458ff49bbc32aee301a1628a5` | Habakkuk 1–3 English companion (56 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/zeph.json` | `bf9de1c516fbe505c72ff86fd36d20f89ec6a8e549bc6594c1f88d185486a878` | Zephaniah 1–3 Greek text (53 verses, 1,225 tokens) |
+| `vendor/englxxup/zeph.json` | `16dd8cbab62965438c726731dd9b667617accaf2440c1df3d42818b0eaf475c4` | Zephaniah 1–3 English companion (53 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/hag.json` | `7f02cec3fd73d25c015f9175b59b6e457cfe3be546cdd1f4f0d09752a9e48e02` | Haggai 1–2 Greek text (38 verses, 947 tokens) |
+| `vendor/englxxup/hag.json` | `f8006c43aae0c9f96e88785f120bc762aa6a5554e2589499d1ac747c7971c505` | Haggai 1–2 English companion (38 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/zech.json` | `76261d386f0966809a6b4748ef5917cdb06ba6a6ca2a3d71adf2a222eec588c8` | Zechariah 1–14 Greek text (211 verses, 4,942 tokens) |
+| `vendor/englxxup/zech.json` | `03c9ee117ff8e1102f1d1d2b7cf79e0d31ba1526d8545f4c8b0d6df0f9117e37` | Zechariah 1–14 English companion (211 verses; 100% Greek↔English parity) |
+| `vendor/grcbrent/mal.json` | `80b8223747f59abf574d00d03d2e62379897e54b8b39a94e2d808e76814c4d92` | Malachi 1–3 (LXX 3-chapter division; Mal 3:19–24 = Vulgate/Douay-Rheims Mal 4:1–6) Greek text (55 verses, 1,409 tokens) |
+| `vendor/englxxup/mal.json` | `0de860f117778526c29a893636ae7446c83ed550fbfc80a82f66fffce33eab62` | Malachi 1–3 (LXX 3-chapter division; Mal 3:19–24 = Vulgate/Douay-Rheims Mal 4:1–6) English companion (55 verses; 100% Greek↔English parity) |
+| `vendor/lexicon/lexicon.json` | `a1744c95b08bbd89d69389c54d1d8883738bc547bf64564d4bd2af8a12781eb4` | Full curated 44-book Gen–Mal lexicon (47,243 token analyses, 448 verse overrides, 12,297 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |

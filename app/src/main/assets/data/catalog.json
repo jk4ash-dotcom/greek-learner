@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.11-poc",
-  "scope": "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Major Prophets Part 1 (Isa-Bar): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) (LXX grcbrent + englxxup)",
+  "version": "0.1.14-poc",
+  "scope": "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Full Major Prophets (Isa-Dan) + Full Minor Prophets (Hos-Mal): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) + Ezekiel + Daniel (all 14 Catholic chapters: Theodotion ch. 1-12 incl. Prayer of Azariah & Song of the Three in ch. 3, Susanna ch. 13, Bel & the Dragon ch. 14) + Hosea + Joel + Amos + Obadiah + Jonah + Micah + Nahum + Habakkuk + Zephaniah + Haggai + Zechariah + Malachi (LXX grcbrent + englxxup)",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -303,15 +303,155 @@
       "verses": 213,
       "asset": "books/Bar.json",
       "assetGz": "books/Bar.json.gz"
+    },
+    {
+      "osis": "Ezek",
+      "title": "Ezekiel",
+      "division": "Prophetic Books",
+      "order": 31,
+      "chapters": 48,
+      "verses": 1265,
+      "asset": "books/Ezek.json",
+      "assetGz": "books/Ezek.json.gz"
+    },
+    {
+      "osis": "Dan",
+      "title": "Daniel",
+      "division": "Prophetic Books",
+      "order": 32,
+      "chapters": 14,
+      "verses": 526,
+      "asset": "books/Dan.json",
+      "assetGz": "books/Dan.json.gz"
+    },
+    {
+      "osis": "Hos",
+      "title": "Hosea",
+      "division": "Prophetic Books",
+      "order": 33,
+      "chapters": 14,
+      "verses": 197,
+      "asset": "books/Hos.json",
+      "assetGz": "books/Hos.json.gz"
+    },
+    {
+      "osis": "Joel",
+      "title": "Joel",
+      "division": "Prophetic Books",
+      "order": 34,
+      "chapters": 4,
+      "verses": 73,
+      "asset": "books/Joel.json",
+      "assetGz": "books/Joel.json.gz"
+    },
+    {
+      "osis": "Amos",
+      "title": "Amos",
+      "division": "Prophetic Books",
+      "order": 35,
+      "chapters": 9,
+      "verses": 146,
+      "asset": "books/Amos.json",
+      "assetGz": "books/Amos.json.gz"
+    },
+    {
+      "osis": "Obad",
+      "title": "Obadiah",
+      "division": "Prophetic Books",
+      "order": 36,
+      "chapters": 1,
+      "verses": 21,
+      "asset": "books/Obad.json",
+      "assetGz": "books/Obad.json.gz"
+    },
+    {
+      "osis": "Jonah",
+      "title": "Jonah",
+      "division": "Prophetic Books",
+      "order": 37,
+      "chapters": 4,
+      "verses": 48,
+      "asset": "books/Jonah.json",
+      "assetGz": "books/Jonah.json.gz"
+    },
+    {
+      "osis": "Mic",
+      "title": "Micah",
+      "division": "Prophetic Books",
+      "order": 38,
+      "chapters": 7,
+      "verses": 105,
+      "asset": "books/Mic.json",
+      "assetGz": "books/Mic.json.gz"
+    },
+    {
+      "osis": "Nah",
+      "title": "Nahum",
+      "division": "Prophetic Books",
+      "order": 39,
+      "chapters": 3,
+      "verses": 47,
+      "asset": "books/Nah.json",
+      "assetGz": "books/Nah.json.gz"
+    },
+    {
+      "osis": "Hab",
+      "title": "Habakkuk",
+      "division": "Prophetic Books",
+      "order": 40,
+      "chapters": 3,
+      "verses": 56,
+      "asset": "books/Hab.json",
+      "assetGz": "books/Hab.json.gz"
+    },
+    {
+      "osis": "Zeph",
+      "title": "Zephaniah",
+      "division": "Prophetic Books",
+      "order": 41,
+      "chapters": 3,
+      "verses": 53,
+      "asset": "books/Zeph.json",
+      "assetGz": "books/Zeph.json.gz"
+    },
+    {
+      "osis": "Hag",
+      "title": "Haggai",
+      "division": "Prophetic Books",
+      "order": 42,
+      "chapters": 2,
+      "verses": 38,
+      "asset": "books/Hag.json",
+      "assetGz": "books/Hag.json.gz"
+    },
+    {
+      "osis": "Zech",
+      "title": "Zechariah",
+      "division": "Prophetic Books",
+      "order": 43,
+      "chapters": 14,
+      "verses": 211,
+      "asset": "books/Zech.json",
+      "assetGz": "books/Zech.json.gz"
+    },
+    {
+      "osis": "Mal",
+      "title": "Malachi",
+      "division": "Prophetic Books",
+      "order": 44,
+      "chapters": 3,
+      "verses": 55,
+      "asset": "books/Mal.json",
+      "assetGz": "books/Mal.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 30,
-    "verses": 22806,
-    "tokens": 459940,
-    "glosses": 11854,
+    "books": 44,
+    "verses": 25647,
+    "tokens": 524725,
+    "glosses": 12297,
     "glossStubs": 0
   }
 }

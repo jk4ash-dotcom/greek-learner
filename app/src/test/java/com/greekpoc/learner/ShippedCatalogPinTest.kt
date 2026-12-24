@@ -29,8 +29,8 @@ class ShippedCatalogPinTest {
     @Test
     fun buildConfigMatchesScaffoldPin() {
         assertEquals("com.greekpoc.learner", BuildConfig.APPLICATION_ID)
-        assertEquals(12, BuildConfig.VERSION_CODE)
-        assertEquals("0.1.11-poc", BuildConfig.VERSION_NAME)
+        assertEquals(15, BuildConfig.VERSION_CODE)
+        assertEquals("0.1.14-poc", BuildConfig.VERSION_NAME)
     }
 
     @Test
@@ -69,6 +69,20 @@ class ShippedCatalogPinTest {
         assertEquals("Jeremiah", BookTitles.title("Jer"))
         assertEquals("Lamentations", BookTitles.title("Lam"))
         assertEquals("Baruch", BookTitles.title("Bar"))
+        assertEquals("Ezekiel", BookTitles.title("Ezek"))
+        assertEquals("Daniel", BookTitles.title("Dan"))
+        assertEquals("Hosea", BookTitles.title("Hos"))
+        assertEquals("Joel", BookTitles.title("Joel"))
+        assertEquals("Amos", BookTitles.title("Amos"))
+        assertEquals("Obadiah", BookTitles.title("Obad"))
+        assertEquals("Jonah", BookTitles.title("Jonah"))
+        assertEquals("Micah", BookTitles.title("Mic"))
+        assertEquals("Nahum", BookTitles.title("Nah"))
+        assertEquals("Habakkuk", BookTitles.title("Hab"))
+        assertEquals("Zephaniah", BookTitles.title("Zeph"))
+        assertEquals("Haggai", BookTitles.title("Hag"))
+        assertEquals("Zechariah", BookTitles.title("Zech"))
+        assertEquals("Malachi", BookTitles.title("Mal"))
         assertEquals("2 Maccabees", BookTitles.title("2Macc"))
         assertEquals("Matthew", BookTitles.title("Matt"))
         assertEquals("Revelation", BookTitles.title("Rev"))
@@ -77,10 +91,10 @@ class ShippedCatalogPinTest {
     @Test
     fun shippedCatalogAndPentateuchBooksHaveZeroStubs() = runBlocking {
         val repo = openShippedRepo()
-        assertEquals("0.1.11-poc", repo.metaVersion)
-        assertEquals(30, repo.catalog.totals.books)
-        assertEquals(22806, repo.catalog.totals.verses)
-        assertEquals(459940, repo.catalog.totals.tokens)
+        assertEquals("0.1.14-poc", repo.metaVersion)
+        assertEquals(44, repo.catalog.totals.books)
+        assertEquals(25647, repo.catalog.totals.verses)
+        assertEquals(524725, repo.catalog.totals.tokens)
         assertEquals(0, repo.catalog.totals.glossStubs)
 
         val expected = listOf(
@@ -113,7 +127,21 @@ class ShippedCatalogPinTest {
             Triple("Isa", 66, 1289),
             Triple("Jer", 52, 1296),
             Triple("Lam", 5, 153),
-            Triple("Bar", 6, 213)
+            Triple("Bar", 6, 213),
+            Triple("Ezek", 48, 1265),
+            Triple("Dan", 14, 526),
+            Triple("Hos", 14, 197),
+            Triple("Joel", 4, 73),
+            Triple("Amos", 9, 146),
+            Triple("Obad", 1, 21),
+            Triple("Jonah", 4, 48),
+            Triple("Mic", 7, 105),
+            Triple("Nah", 3, 47),
+            Triple("Hab", 3, 56),
+            Triple("Zeph", 3, 53),
+            Triple("Hag", 2, 38),
+            Triple("Zech", 14, 211),
+            Triple("Mal", 3, 55)
         )
         val glosses = repo.ensureGlosses()
         assertEquals(repo.catalog.totals.glosses, glosses.size)
@@ -134,6 +162,6 @@ class ShippedCatalogPinTest {
                 }
             }
         }
-        assertEquals(459940, tokens)
+        assertEquals(524725, tokens)
     }
 }

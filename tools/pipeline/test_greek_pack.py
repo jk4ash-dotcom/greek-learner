@@ -81,6 +81,7 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("Βορρᾶς", "noun"),
         ("Ναζίρ", "noun"),
         ("βαδίζω", "verb"),
+        ("βοάω", "verb"),
         ("βαμά", "noun"),
         ("βουνός", "noun"),
         ("γράμμα", "noun"),
@@ -119,6 +120,18 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("πάσχα", "noun"),
         ("πένθος", "noun"),
         ("παρεμβολή", "noun"),
+        ("ἀετός", "noun"),
+        ("ζάω", "verb"),
+        ("καταισχύνω", "verb"),
+        ("ἐμπίμπλημι", "verb"),
+        ("λέων", "noun"),
+        ("γῆ", "noun"),
+        ("οἶκος", "noun"),
+        ("συνάγω", "verb"),
+        ("μανή", "noun"),
+        ("θεκέλ", "noun"),
+        ("ἕως", "preposition"),
+        ("δράκων", "noun"),
         ("πειρασμός", "noun"),
         ("περιαιρέω", "verb"),
         ("πηγή", "noun"),
@@ -271,6 +284,14 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ('ἀκούω', 'verb'),
         ('ὅτε', 'conjunction'),
         ('γράφω', 'verb'),
+        ('ᾠδή', 'noun'),
+        ('ἐγώ', 'pronoun'),
+        ('κατακάρπως', 'adverb'),
+        ('ἐπιτιμάω', 'verb'),
+        ('ἀνατολή', 'noun'),
+        ('κρίμα', 'noun'),
+        ('κάλλος', 'noun'),
+        ('σχοίνισμα', 'noun'),
     }
 )
 EXPECTED_BOOKS = [
@@ -304,6 +325,20 @@ EXPECTED_BOOKS = [
     ("Jer", "jer.json", 52, 1296, 28840),
     ("Lam", "lam.json", 5, 153, 2497),
     ("Bar", "bar.json", 6, 213, 3895),
+    ("Ezek", "ezek.json", 48, 1265, 29334),
+    ("Dan", "dan.json", 14, 526, 12333),
+    ("Hos", "hos.json", 14, 197, 3922),
+    ("Joel", "joel.json", 4, 73, 1578),
+    ("Amos", "amos.json", 9, 146, 3195),
+    ("Obad", "obad.json", 1, 21, 460),
+    ("Jonah", "jonah.json", 4, 48, 1083),
+    ("Mic", "mic.json", 7, 105, 2339),
+    ("Nah", "nah.json", 3, 47, 931),
+    ("Hab", "hab.json", 3, 56, 1087),
+    ("Zeph", "zeph.json", 3, 53, 1225),
+    ("Hag", "hag.json", 2, 38, 947),
+    ("Zech", "zech.json", 14, 211, 4942),
+    ("Mal", "mal.json", 3, 55, 1409),
 ]
 
 
@@ -346,10 +381,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.11-poc")
-        self.assertEqual(catalog["totals"]["books"], 30)
-        self.assertEqual(catalog["totals"]["verses"], 22806)
-        self.assertEqual(catalog["totals"]["tokens"], 459940)
+        self.assertEqual(catalog["version"], "0.1.14-poc")
+        self.assertEqual(catalog["totals"]["books"], 44)
+        self.assertEqual(catalog["totals"]["verses"], 25647)
+        self.assertEqual(catalog["totals"]["tokens"], 524725)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -379,6 +414,24 @@ class GreekPackPipelineTest(unittest.TestCase):
                 bar6_1 = [v for v in pack["verses"] if v["id"] == "Bar.6.1"]
                 self.assertEqual(len(bar6_1), 1, "Baruch must include ch. 6 (Letter of Jeremiah) per Catholic canon")
                 self.assertIn("ἐπιστολῆς", bar6_1[0]["greek"])
+            if osis == "Dan":
+                self.assertEqual(exp_ch, 14)
+                dan3_25 = [v for v in pack["verses"] if v["id"] == "Dan.3.25"]
+                dan3_52 = [v for v in pack["verses"] if v["id"] == "Dan.3.52"]
+                dan3_72 = [v for v in pack["verses"] if v["id"] == "Dan.3.72"]
+                dan13_1 = [v for v in pack["verses"] if v["id"] == "Dan.13.1"]
+                dan14_1 = [v for v in pack["verses"] if v["id"] == "Dan.14.1"]
+                self.assertEqual(len(dan3_25), 1, "Daniel ch. 3 must include Prayer of Azariah")
+                self.assertIn("Ἀζαρίας", dan3_25[0]["greek"])
+                self.assertEqual(len(dan3_52), 1, "Daniel ch. 3 must include Song of the Three")
+                self.assertIn("Εὐλογητὸς", dan3_52[0]["greek"])
+                self.assertEqual(len(dan3_72), 1, "Daniel 3:72 must include merged 3:72a-b")
+                self.assertIn("ψύχος", dan3_72[0]["greek"])
+                self.assertIn("πάχναι", dan3_72[0]["greek"])
+                self.assertEqual(len(dan13_1), 1, "Daniel must include ch. 13 (Susanna) per Catholic canon")
+                self.assertIn("Ἰωακείμ", dan13_1[0]["greek"])
+                self.assertEqual(len(dan14_1), 1, "Daniel must include ch. 14 (Bel and the Dragon) per Catholic canon")
+                self.assertIn("Ἀστυάγης", dan14_1[0]["greek"])
             if osis == "Ps":
                 self.assertEqual(exp_ch, 150)
                 self.assertEqual(max(int(r["chapter"]) for r in grc_src), 150)
@@ -422,7 +475,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 459940)
+        self.assertEqual(total_tokens, 524725)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -997,6 +1050,64 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('Bar', 'Bar.6.70', 0, 'Ὥσοερ', 'ὥσπερ', 'conjunction', 'just as'),
             ('Bar', 'Bar.6.55', 15, 'ἱερεῖν', 'ἱερεύς', 'noun', 'priest'),
             ('Bar', 'Bar.6.73', 1, 'οὖ', 'οὖν', 'conjunction', 'therefore'),
+            ('Ezek', 'Ezek.4.7', 13, 'στερεώσεις', 'στερεόω', 'verb', 'to strengthen'),
+            ('Ezek', 'Ezek.16.51', 18, 'ἐδικαίωσας', 'δικαιόω', 'verb', 'to justify'),
+            ('Ezek', 'Ezek.16.52', 20, 'ἐδικαίωσας', 'δικαιόω', 'verb', 'to justify'),
+            ('Ezek', 'Ezek.17.16', 11, 'βασιλεύσας', 'βασιλεύω', 'verb', 'to reign'),
+            ('Ezek', 'Ezek.23.29', 4, 'ἑν', 'ἐν', 'preposition', 'in'),
+            ('Ezek', 'Ezek.23.29', 5, 'μίσει', 'μῖσος', 'noun', 'hatred'),
+            ('Ezek', 'Ezek.26.21', 5, 'ὑπάρξεις', 'ὑπάρχω', 'verb', 'be already'),
+            ('Ezek', 'Ezek.27.9', 2, 'Βιβλίων', 'Βύβλος', 'proper noun', 'byblos'),
+            ('Ezek', 'Ezek.28.19', 15, 'ὑπάρξεις', 'ὑπάρχω', 'verb', 'be already'),
+            ('Ezek', 'Ezek.31.15', 28, 'Λίβανος', 'Λίβανος', 'proper noun', 'lebanon'),
+            ('Ezek', 'Ezek.32.15', 11, 'πληρώσει', 'πλήρωσις', 'noun', 'a filling'),
+            ('Ezek', 'Ezek.44.13', 30, 'πλανήσει', 'πλάνησις', 'noun', 'a delusion'),
+            ('Ezek', 'Ezek.48.11', 17, 'πλανήσει', 'πλάνησις', 'noun', 'a delusion'),
+            ('Dan', 'Dan.1.4', 10, 'ὄψει', 'ὄψις', 'noun', 'appearance'),
+            ('Dan', 'Dan.5.2', 6, 'γεύσει', 'γεῦσις', 'noun', 'tasting'),
+            ('Dan', 'Dan.7.15', 6, 'ἕξει', 'ἕξις', 'noun', 'habit/practice'),
+            ('Dan', 'Dan.7.24', 22, 'ταπεινώσει', 'ταπεινόω', 'verb', 'to humble'),
+            ('Dan', 'Dan.9.26', 34, 'τάξει', 'τάσσω', 'verb', 'to appoint'),
+            ('Dan', 'Dan.10.3', 19, 'πληρώσεως', 'πλήρωσις', 'noun', 'a filling'),
+            ('Dan', 'Dan.11.13', 27, 'ὑπάρξει', 'ὕπαρξις', 'noun', 'property'),
+            ('Dan', 'Dan.11.17', 1, 'τάξει', 'τάσσω', 'verb', 'to appoint'),
+            ('Dan', 'Dan.11.18', 12, 'καταπαύσει', 'καταπαύω', 'verb', 'to keep from'),
+            ('Dan', 'Dan.11.28', 7, 'ὑπάρξει', 'ὕπαρξις', 'noun', 'property'),
+            ('Dan', 'Dan.14.11', 19, 'κεράσας', 'κεράννυμι', 'verb', 'to mix'),
+            ('Hos', 'Hos.1.1', 8, 'Βεηρεὶ', 'Βεηρεί', 'proper noun', 'beeri'),
+            ('Hos', 'Hos.3.4', 18, 'θυσιαστηρ', 'θυσιαστήριον', 'noun', 'altar'),
+            ('Hos', 'Hos.3.4', 19, 'ίου', 'θυσιαστήριον', 'noun', 'altar'),
+            ('Hos', 'Hos.4.15', 17, 'Ὦν', 'Ὤν', 'proper noun', 'on'),
+            ('Hos', 'Hos.5.1', 24, 'Σκοπιᾷ', 'Σκοπιά', 'proper noun', 'scopia'),
+            ('Hos', 'Hos.8.13', 17, 'ἐκδικήσει', 'ἐκδικέω', 'verb', 'avenge'),
+            ('Hos', 'Hos.9.6', 10, 'Μέμφις', 'Μέμφις', 'proper noun', 'memphis'),
+            ('Hos', 'Hos.9.9', 9, 'ἐκδικήσει', 'ἐκδικέω', 'verb', 'avenge'),
+            ('Hos', 'Hos.10.1', 1, 'εὐκηματοῦσα', 'εὐκληματέω', 'verb', 'vine'),
+            ('Hos', 'Hos.10.14', 14, 'ἄρχεν', 'ἄρχων', 'noun', 'ruler'),
+            ('Hos', 'Hos.14.6', 15, 'Λίβανος', 'Λίβανος', 'proper noun', 'lebanon'),
+            ('Joel', 'Joel.1.16', 5, 'ἐξωλθρεύθη', 'ἐξολεθρεύω', 'verb', 'destroy'),
+            ('Joel', 'Joel.2.7', 1, 'μαχηταὶ', 'μαχητής', 'noun', 'warrior'),
+            ('Amos', 'Amos.2.4', 14, 'ἀποστραφήσουμαι', 'ἀποστρέφω', 'verb', 'turn'),
+            ('Amos', 'Amos.4.9', 3, 'πυρώσει', 'πύρωσις', 'noun', 'burn'),
+            ('Amos', 'Amos.6.3', 10, 'ψευδῶν', 'ψευδής', 'adjective', 'false'),
+            ('Amos', 'Amos.6.6', 8, 'μῦρα', 'μύρον', 'noun', 'ointment'),
+            ('Amos', 'Amos.6.11', 16, 'ῥάγμασιν', 'ῥάγμα', 'noun', 'rent'),
+            ('Amos', 'Amos.8.3', 20, 'σιωπήν', 'σιωπή', 'noun', 'silence'),
+            ('Amos', 'Amos.8.5', 4, 'μὴν', 'μήν', 'noun', 'month'),
+            ('Amos', 'Amos.8.10', 10, 'ᾠδὰς', 'ᾠδή', 'noun', 'song'),
+            ('Amos', 'Amos.9.7', 25, 'Σύρους', 'Σύρος', 'proper noun', 'syrian'),
+            ('Obad', 'Obad.1.1', 1, 'Ὀβδίου', 'Ὀβδίας', 'proper noun', 'obadiah'),
+            ('Obad', 'Obad.1.12', 2, 'ἐπίδῃς', 'ἐφοράω', 'verb', 'inspect'),
+            ('Obad', 'Obad.1.20', 24, 'ναγέβ', 'ναγέβ', 'noun', 'negev'),
+            ('Jonah', 'Jonah.1.1', 5, 'Ἰωνᾶν', 'Ἰωνᾶς', 'proper noun', 'jonah'),
+            ('Jonah', 'Jonah.1.5', 32, 'κοίλην', 'κοῖλος', 'adjective', 'hollow'),
+            ('Jonah', 'Jonah.2.1', 7, 'Ἰωνᾶν', 'Ἰωνᾶς', 'proper noun', 'jonah'),
+            ('Mic', 'Mic.1.1', 8, 'Μωρασθεὶ', 'Μωρασθεί', 'proper noun', 'moresheth'),
+            ('Mic', 'Mic.4.10', 15, 'κατασκηνώσεις', 'κατασκηνόω', 'verb', 'dwell'),
+            ('Mic', 'Mic.6.15', 7, 'πιέσεις', 'πιέζω', 'verb', 'press'),
+            ('Mic', 'Mic.7.2', 21, 'ἐκθλιβῇ', 'ἐκθλιβή', 'noun', 'affliction'),
+            ('Mic', 'Mic.7.10', 10, 'ροῦ', 'ποῦ', 'adverb', 'where'),
+            ('Mic', 'Mic.7.19', 4, 'καταδύσει', 'καταδύω', 'verb', 'sink'),
             ('Isa', 'Isa.1.14', 17, 'ἀνήσω', 'ἀνίημι', 'verb', 'let go'),
             ('Isa', 'Isa.2.9', 9, 'ἀνήσω', 'ἀνίημι', 'verb', 'let go'),
             ('Isa', 'Isa.5.6', 1, 'ἀνήσω', 'ἀνίημι', 'verb', 'let go'),
@@ -1045,6 +1156,44 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('Isa', 'Isa.10.17', 5, 'Ἰσρὴλ', 'Ἰσραήλ', 'proper noun', 'israel'),
             ('Isa', 'Isa.9.16', 20, 'πάντε', 'πᾶς', 'adjective', 'all'),
             ('Isa', 'Isa.59.5', 15, 'οὔριον', 'οὔριος', 'adjective', 'addled egg'),
+            ('Ezek', 'Ezek.10.2', 22, 'δράκας', 'δράξ', 'noun', 'handful'),
+            ('Ezek', 'Ezek.13.19', 8, 'δρακὸς', 'δράξ', 'noun', 'handful'),
+            ('Lev', 'Lev.2.2', 14, 'δράκα', 'δράξ', 'noun', 'handful'),
+            ('Lev', 'Lev.5.12', 14, 'δράκα', 'δράξ', 'noun', 'handful'),
+            ('Eccl', 'Eccl.4.6', 2, 'δρακὸς', 'δράξ', 'noun', 'handful'),
+            ('Dan', 'Dan.6.12', 11, 'δεόμενον', 'δέομαι', 'verb', 'pray'),
+            ('Job', 'Job.8.5', 6, 'δεόμενος', 'δέομαι', 'verb', 'pray'),
+            ('Sir', 'Sir.4.5', 1, 'δεομένου', 'δέομαι', 'verb', 'pray'),
+            ('Wis', 'Wis.16.25', 15, 'δεομένων', 'δέομαι', 'verb', 'pray'),
+            ('Hos', 'Hos.12.5', 8, 'ἐδεήθησάν', 'δέομαι', 'verb', 'pray'),
+            ('Amos', 'Amos.2.9', 2, 'ἐξῇρα', 'ἐξαίρω', 'verb', 'expel'),
+            # Minor Prophets Batch 2 (Nah-Mal, 0.1.14-poc): bidirectional -sis/future, OCR, root fixes
+            ("Nah", "Nah.1.1", 4, "Ναοὺμ", "Ναούμ", "proper noun", "nahum"),
+            ("Nah", "Nah.1.9", 9, "ἐκδικήσει", "ἐκδικέω", "verb", "avenge"),
+            ("Nah", "Nah.2.1", 29, "παλαίωσιν", "παλαίωσις", "noun", "decay"),
+            ("Nah", "Nah.3.11", 8, "ζητήσεις", "ζητέω", "verb", "seek"),
+            ("Hab", "Hab.1.8", 3, "παρδάλεις", "πάρδαλις", "noun", "leopard"),
+            ("Hab", "Hab.1.12", 17, "τέταχας", "τάσσω", "verb", "appoint"),
+            ("Hab", "Hab.3.1", 1, "ἈΜΒΑΚΟΥΜ", "Ἀμβακούμ", "proper noun", "habakkuk"),
+            ("Hab", "Hab.3.2", 12, "ἐξέστην", "ἐξίστημι", "verb", "amaze"),
+            ("Hab", "Hab.3.19", 6, "τάξει", "τάσσω", "verb", "appoint"),
+            ("Zeph", "Zeph.1.2", 0, "Ἐκλείψει", "ἔκλειψις", "noun", "end"),
+            ("Zeph", "Zeph.3.5", 27, "ἀπαιτήσει", "ἀπαίτησις", "noun", "exaction"),
+            ("Zeph", "Zeph.3.8", 19, "εἰσδέκασθαι", "εἰσδέχομαι", "verb", "receive"),
+            ("Zeph", "Zeph.3.17", 19, "ἀγαπήσει", "ἀγάπησις", "noun", "affection"),
+            ("Zeph", "Zeph.3.17", 26, "τέρψει", "τέρψις", "noun", "delight"),
+            ("Hag", "Hag.1.1", 10, "μηνὶ", "μήν", "noun", "month"),
+            ("Hag", "Hag.1.1", 15, "μηνὸς", "μήν", "noun", "month"),
+            ("Hag", "Hag.2.7", 13, "πλήσω", "πίμπλημι", "verb", "fill"),
+            ("Zech", "Zech.1.7", 10, "μὴν", "μήν", "noun", "month"),
+            ("Zech", "Zech.2.12", 23, "κόρης", "κόρη", "noun", "pupil"),
+            ("Zech", "Zech.3.2", 10, "διάβολε", "διάβολος", "adjective", "devil"),
+            ("Zech", "Zech.11.1", 2, "Λίβανος", "Λίβανος", "proper noun", "lebanon"),
+            ("Zech", "Zech.14.10", 8, "Γαβὲ", "Γαβέ", "proper noun", "geba"),
+            ("Zech", "Zech.10.3", 26, "τάξει", "τάσσω", "verb", "appoint"),
+            ("Zech", "Zech.12.4", 17, "παραφρονήσει", "παραφρόνησις", "noun", "madness"),
+            ("Zech", "Zech.13.6", 15, "ἐπλήγην", "πλήσσω", "verb", "strike"),
+            ("Mal", "Mal.1.9", 9, "δεήθητε", "δέομαι", "verb", "pray"),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]

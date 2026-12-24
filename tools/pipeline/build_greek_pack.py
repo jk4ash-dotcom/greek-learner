@@ -11,8 +11,8 @@ from collections import defaultdict
 from pathlib import Path
 
 PACK_NAME = "Greek Learner (POC)"
-PACK_VERSION = "0.1.11-poc"
-PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Major Prophets Part 1 (Isa-Bar): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) (LXX grcbrent + englxxup)"
+PACK_VERSION = "0.1.14-poc"
+PACK_SCOPE = "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir) + Full Major Prophets (Isa-Dan) + Full Minor Prophets (Hos-Mal): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach + Isaiah + Jeremiah + Lamentations + Baruch (incl. Letter of Jeremiah as ch. 6) + Ezekiel + Daniel (all 14 Catholic chapters: Theodotion ch. 1-12 incl. Prayer of Azariah & Song of the Three in ch. 3, Susanna ch. 13, Bel & the Dragon ch. 14) + Hosea + Joel + Amos + Obadiah + Jonah + Micah + Nahum + Habakkuk + Zephaniah + Haggai + Zechariah + Malachi (LXX grcbrent + englxxup)"
 GREEK_TOKEN_RE = re.compile(r"[\u0370-\u03FF\u1F00-\u1FFF]+(?:\u02BC|\u2019|')?")
 INVISIBLE_FORMAT_RE = re.compile(r"[\u00ad\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 HTML_BLOCK_TAG_RE = re.compile(r"</?(?:br|lb|date|author)\b[^>]*>", re.IGNORECASE)
@@ -20,7 +20,7 @@ HTML_TAG_RE = re.compile(r"<[^>]+>")
 WHITESPACE_RE = re.compile(r"\s+")
 SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:)])")
 SPACE_AFTER_OPEN_RE = re.compile(r"([(\[])\s+")
-SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({("Gen.46.31:27", "χαναὰν"), ("2Kgs.25.10:9", "χαλδαίων"), ("1Chr.21.1:13", "ἰσραήλ"), ("1Chr.21.2:4", "δαυὶδ"), ("Neh.12.17:9", "βαλγὰς"), ("Jer.52.7:42", "ἄραβα")})
+SOURCE_LOWERCASE_PROPER_OVERRIDES = frozenset({("Gen.46.31:27", "χαναὰν"), ("2Kgs.25.10:9", "χαλδαίων"), ("1Chr.21.1:13", "ἰσραήλ"), ("1Chr.21.2:4", "δαυὶδ"), ("Neh.12.17:9", "βαλγὰς"), ("Ezek.21.2:7", "θαιμὰν"), ("Ezek.48.28:23", "βαριμὼθ"), ("Dan.14.39:2", "δανιὴλ"), ("Jer.52.7:42", "ἄραβα")})
 ALLOWED_POS = frozenset(
     {
         "noun",
@@ -68,6 +68,20 @@ BOOKS = [
     ("Jer", "Jeremiah", "Prophetic Books", 28, "jer.json"),
     ("Lam", "Lamentations", "Prophetic Books", 29, "lam.json"),
     ("Bar", "Baruch", "Prophetic Books", 30, "bar.json"),
+    ("Ezek", "Ezekiel", "Prophetic Books", 31, "ezek.json"),
+    ("Dan", "Daniel", "Prophetic Books", 32, "dan.json"),
+    ("Hos", "Hosea", "Prophetic Books", 33, "hos.json"),
+    ("Joel", "Joel", "Prophetic Books", 34, "joel.json"),
+    ("Amos", "Amos", "Prophetic Books", 35, "amos.json"),
+    ("Obad", "Obadiah", "Prophetic Books", 36, "obad.json"),
+    ("Jonah", "Jonah", "Prophetic Books", 37, "jonah.json"),
+    ("Mic", "Micah", "Prophetic Books", 38, "mic.json"),
+    ("Nah", "Nahum", "Prophetic Books", 39, "nah.json"),
+    ("Hab", "Habakkuk", "Prophetic Books", 40, "hab.json"),
+    ("Zeph", "Zephaniah", "Prophetic Books", 41, "zeph.json"),
+    ("Hag", "Haggai", "Prophetic Books", 42, "hag.json"),
+    ("Zech", "Zechariah", "Prophetic Books", 43, "zech.json"),
+    ("Mal", "Malachi", "Prophetic Books", 44, "mal.json"),
 ]
 
 
