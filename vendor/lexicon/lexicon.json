@@ -3588,11 +3588,6 @@
       "pos": "proper noun",
       "glossId": "lxx:proper:δαυιδ"
     },
-    "Δαὶδ": {
-      "lemma": "Δαίδ",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:δαιδ"
-    },
     "Δείνα": {
       "lemma": "Δεῖνα",
       "pos": "proper noun",
@@ -5377,16 +5372,6 @@
       "lemma": "θηριάλωτος",
       "pos": "adjective",
       "glossId": "tbesg:G7670"
-    },
-    "Θθεόν": {
-      "lemma": "Θθεόν",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:θθεον"
-    },
-    "Θθεός": {
-      "lemma": "Θθεός",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:θθεοσ"
     },
     "Θιριὰ": {
       "lemma": "Θιριά",
@@ -112748,11 +112733,6 @@
       "pos": "proper noun",
       "glossId": "lxx:proper:ιεζραηλιτη"
     },
-    "Ἰεζραλ": {
-      "lemma": "Ἰεζραλ",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:ιεζραλ"
-    },
     "Ἰεζραὲλ": {
       "lemma": "Ἰεζραέλ",
       "pos": "proper noun",
@@ -113692,11 +113672,6 @@
       "lemma": "Ἰσεριήλ",
       "pos": "proper noun",
       "glossId": "lxx:proper:ισεριηλ"
-    },
-    "Ἰσζράελ": {
-      "lemma": "Ἰσζράελ",
-      "pos": "proper noun",
-      "glossId": "lxx:proper:ισζραελ"
     },
     "Ἰσιὰ": {
       "lemma": "Ἰσιά",
@@ -140195,18 +140170,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:proper:δαιδ": {
-      "id": "lxx:proper:δαιδ",
-      "lemma": "Δαίδ",
-      "pos": "proper noun",
-      "primary": "Daid",
-      "senses": [
-        "Daid"
-      ],
-      "definition": "Daid (biblical proper name in 1-2 Chronicles)",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
     "lxx:proper:δαιδαν": {
       "id": "lxx:proper:δαιδαν",
       "lemma": "Δαιδάν",
@@ -145417,30 +145380,6 @@
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
-    "lxx:proper:θθεον": {
-      "id": "lxx:proper:θθεον",
-      "lemma": "Θθεόν",
-      "pos": "proper noun",
-      "primary": "Ththeon",
-      "senses": [
-        "Ththeon"
-      ],
-      "definition": "Ththeon (biblical proper name in 1-2 Chronicles)",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
-    "lxx:proper:θθεοσ": {
-      "id": "lxx:proper:θθεοσ",
-      "lemma": "Θθεός",
-      "pos": "proper noun",
-      "primary": "Ththeos",
-      "senses": [
-        "Ththeos"
-      ],
-      "definition": "Ththeos (biblical proper name in 1-2 Chronicles)",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
     "lxx:proper:θιρασ": {
       "id": "lxx:proper:θιρασ",
       "lemma": "Θίρας",
@@ -147178,18 +147117,6 @@
         "Izrahiah"
       ],
       "definition": "Izrahiah (biblical proper name in 1-2 Chronicles)",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
-    "lxx:proper:ιεζραλ": {
-      "id": "lxx:proper:ιεζραλ",
-      "lemma": "Ἰεζραλ",
-      "pos": "proper noun",
-      "primary": "Iezral",
-      "senses": [
-        "Iezral"
-      ],
-      "definition": "Iezral",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -149110,18 +149037,6 @@
         "Jesharelah"
       ],
       "definition": "Jesharelah (biblical proper name in 1-2 Chronicles)",
-      "source": "Curated LXX Koine Gloss (Public Domain)",
-      "strong": ""
-    },
-    "lxx:proper:ισζραελ": {
-      "id": "lxx:proper:ισζραελ",
-      "lemma": "Ἰσζράελ",
-      "pos": "proper noun",
-      "primary": "Iszrael",
-      "senses": [
-        "Iszrael"
-      ],
-      "definition": "Iszrael",
       "source": "Curated LXX Koine Gloss (Public Domain)",
       "strong": ""
     },
@@ -219245,6 +219160,24 @@
       "pos": "verb",
       "glossId": "tbesg:G1842"
     },
+    "1Chr.21.17:2": {
+      "surface": "Δαὶδ",
+      "lemma": "Δαυίδ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:δαυιδ"
+    },
+    "1Chr.21.17:28": {
+      "surface": "Θθεός",
+      "lemma": "θεός",
+      "pos": "noun",
+      "glossId": "tbesg:G2316"
+    },
+    "1Chr.21.17:5": {
+      "surface": "Θθεόν",
+      "lemma": "θεός",
+      "pos": "noun",
+      "glossId": "tbesg:G2316"
+    },
     "1Chr.21.1:13": {
       "surface": "ἰσραήλ",
       "lemma": "Ἰσραήλ",
@@ -219256,6 +219189,18 @@
       "lemma": "θυσία",
       "pos": "noun",
       "glossId": "tbesg:G2378"
+    },
+    "1Chr.21.29:18": {
+      "surface": "Βαμὰ",
+      "lemma": "βαμά",
+      "pos": "noun",
+      "glossId": "lxx:curated:βαμα"
+    },
+    "1Chr.21.2:16": {
+      "surface": "ἀρὸ",
+      "lemma": "ἀπό",
+      "pos": "preposition",
+      "glossId": "tbesg:G0575"
     },
     "1Chr.21.2:4": {
       "surface": "δαυὶδ",
@@ -219677,11 +219622,29 @@
       "pos": "verb",
       "glossId": "tbesg:G3004"
     },
+    "2Kgs.9.10:9": {
+      "surface": "Ἰσζράελ",
+      "lemma": "Ἰεζραέλ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ιεζραελ"
+    },
+    "2Kgs.9.15:7": {
+      "surface": "Ἰσζράελ",
+      "lemma": "Ἰεζραέλ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ιεζραελ"
+    },
     "2Kgs.9.34:17": {
       "surface": "θυλάτηρ",
       "lemma": "θυγάτηρ",
       "pos": "noun",
       "glossId": "tbesg:G2364"
+    },
+    "2Kgs.9.37:14": {
+      "surface": "Ἰεζραλ",
+      "lemma": "Ἰεζραέλ",
+      "pos": "proper noun",
+      "glossId": "lxx:proper:ιεζραελ"
     },
     "2Kgs.9.4:3": {
       "surface": "προδάριον",

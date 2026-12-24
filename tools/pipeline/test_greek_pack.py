@@ -81,6 +81,7 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("Βορρᾶς", "noun"),
         ("Ναζίρ", "noun"),
         ("βαδίζω", "verb"),
+        ("βαμά", "noun"),
         ("βουνός", "noun"),
         ("γράμμα", "noun"),
         ("δεσπότης", "noun"),
@@ -552,6 +553,15 @@ class GreekPackPipelineTest(unittest.TestCase):
             ("2Sam", "2Sam.22.49", 11, "ὑψώσεις", "ὑψόω", "verb", "lift up"),
             ("2Sam", "2Sam.23.33", 3, "Ἀμνὰν", "Ἀμνάν", "proper noun", "ahiam"),
             ("2Sam", "2Sam.23.37", 3, "Ἁδροὶ", "Ἁδροΐ", "proper noun", "hiddai"),
+            ("2Kgs", "2Kgs.9.10", 9, "Ἰσζράελ", "Ἰεζραέλ", "proper noun", "iezrael"),
+            ("2Kgs", "2Kgs.9.15", 7, "Ἰσζράελ", "Ἰεζραέλ", "proper noun", "iezrael"),
+            ("2Kgs", "2Kgs.9.37", 14, "Ἰεζραλ", "Ἰεζραέλ", "proper noun", "iezrael"),
+            ("1Chr", "1Chr.21.2", 16, "ἀρὸ", "ἀπό", "preposition", "from"),
+            ("1Chr", "1Chr.21.17", 2, "Δαὶδ", "Δαυίδ", "proper noun", "david"),
+            ("1Chr", "1Chr.21.17", 5, "Θθεόν", "θεός", "noun", "god"),
+            ("1Chr", "1Chr.21.17", 28, "Θθεός", "θεός", "noun", "god"),
+            ("1Chr", "1Chr.21.29", 18, "Βαμὰ", "βαμά", "noun", "high place"),
+            ("1Sam", "1Sam.9.19", 14, "Βαμὰ", "Βαμά", "proper noun", "bama"),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]

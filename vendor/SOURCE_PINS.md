@@ -48,5 +48,5 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/1chr.json` | `e7a5bcfe6b805ab864e6999cce2afa65c018b47d71c9e322623971889ade9bad` | 1 Chronicles 1–29 English companion |
 | `vendor/grcbrent/2chr.json` | `903d1ad9efa0ee05408ccdd51ab8c16a290eec4c3fc60aa5ca63dcdee20adaaa` | 2 Chronicles 1–36 Greek text (12 Brenton lettered sub-verses merged: 35:19a–d, 36:2a–c, 36:4a, 36:5a–d) |
 | `vendor/englxxup/2chr.json` | `c4164f3a88c9e7ecdd883d3471b3e06d67ec98bc4df07d3d9951a93df5695262` | 2 Chronicles 1–36 English companion (matching sub-verse merge) |
-| `vendor/lexicon/lexicon.json` | `f45a6b5f907370415c02b6a45c078254aa3e71359f24a42ef1f4d4ecbe24cd50` | Full curated 14-book Gen–2Chr lexicon (24,313 token analyses, 116 verse overrides, 8,039 shipped glosses) |
+| `vendor/lexicon/lexicon.json` | `c8cb30ce0cbb28522c87947aa88195e510f2dc4ece34648acec561b7cb47433a` | Full curated 14-book Gen–2Chr lexicon (24,308 token analyses, 124 verse overrides, 8,034 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |
