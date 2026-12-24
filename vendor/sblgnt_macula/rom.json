@@ -1073,10 +1073,10 @@
       },
       {
         "surface": "δεόμενος",
-        "lemma": "δέω",
+        "lemma": "δέομαι",
         "pos": "verb",
         "morph": "V-PNP-NSM",
-        "glossId": "tbesg:G1210"
+        "glossId": "tbesg:G1189"
       },
       {
         "surface": "εἴ",
@@ -26265,10 +26265,10 @@
       },
       {
         "surface": "δεῖ",
-        "lemma": "δέω",
+        "lemma": "δεῖ",
         "pos": "verb",
         "morph": "V-PAI-3S",
-        "glossId": "tbesg:G1210"
+        "glossId": "tbesg:G1163"
       },
       {
         "surface": "οὐκ",
@@ -39258,10 +39258,10 @@
       },
       {
         "surface": "δεῖ",
-        "lemma": "δέω",
+        "lemma": "δεῖ",
         "pos": "verb",
         "morph": "V-PAI-3S",
-        "glossId": "tbesg:G1210"
+        "glossId": "tbesg:G1163"
       },
       {
         "surface": "φρονεῖν",

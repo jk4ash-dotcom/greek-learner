@@ -79,35 +79,6 @@ ALLOWED_PROPER_VERB_ENDING_LEMMAS = frozenset({"Ἰασόν", "Μαρισά", "�
 ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
     {
         ("νομάς", "adjective"),
-        ("Λυκαονιστί", "adverb"),
-        ("Νέα", "adjective"),
-        ("Τρεῖς", "adjective"),
-        ("γλεῦκος", "noun"),
-        ("δίδωμι", "verb"),
-        ("εἰς", "preposition"),
-        ("εἰσέρχομαι", "verb"),
-        ("εὐθύς", "adjective"),
-        ("θάλασσα", "noun"),
-        ("καλός", "adjective"),
-        ("καλῶς", "adverb"),
-        ("λιμήν", "noun"),
-        ("ναί", "particle"),
-        ("οὔτε", "conjunction"),
-        ("πύλη", "noun"),
-        ("στοά", "noun"),
-        ("χωρίον", "noun"),
-        ("ἀμήν", "noun"),
-        ("ἀναβαίνω", "verb"),
-        ("ἄρχων", "noun"),
-        ("ἐνευλογέω", "verb"),
-        ("ἐνοικέω", "verb"),
-        ("ἐπικατάρατος", "adjective"),
-        ("ἐρυθρός", "adjective"),
-        ("ἐσθίω", "verb"),
-        ("ἕνεκα", "preposition"),
-        ("Ἰουδαϊκῶς", "adverb"),
-        ("ὄντως", "adverb"),
-        ("ὡραῖος", "adjective"),
         ("Αἰγύπτιος", "adjective"),
         ("Βορρᾶς", "noun"),
         ("Ναζίρ", "noun"),
@@ -392,6 +363,45 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ('ὑπάγω', 'verb'),
         ('ὕψιστος', 'adjective'),
         ('Ῥωμαϊστί', 'adverb'),
+    }
+)
+ALLOWED_MID_VERSE_CAP_NON_PROPER_TOKENS = frozenset(
+    {
+        "Acts.1.19:19",
+        "Acts.2.13:5",
+        "Acts.3.2:21",
+        "Acts.3.10:13",
+        "Acts.3.10:14",
+        "Acts.5.12:20",
+        "Acts.7.36:12",
+        "Acts.7.36:13",
+        "Acts.9.11:12",
+        "Acts.11.3:2",
+        "Acts.13.34:14",
+        "Acts.14.11:11",
+        "Acts.16.11:11",
+        "Acts.23.5:13",
+        "Acts.25.8:4",
+        "Acts.27.8:9",
+        "Acts.27.8:10",
+        "Acts.28.15:15",
+        "Acts.28.25:12",
+        "Rom.8.36:3",
+        "Rom.9.17:7",
+        "1Cor.14.16:13",
+        "1Cor.14.25:17",
+        "1Cor.15.32:14",
+        "2Cor.1.17:19",
+        "2Cor.1.18:13",
+        "2Cor.1.19:21",
+        "2Cor.1.19:25",
+        "2Cor.1.20:7",
+        "2Cor.1.20:13",
+        "2Cor.6.16:18",
+        "Gal.2.14:23",
+        "Gal.3.8:16",
+        "Gal.3.10:12",
+        "Eph.4.9:2",
     }
 )
 EXPECTED_BOOKS = [
@@ -1600,6 +1610,44 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('Acts', 'Acts.16.9', 8, 'Μακεδών', 'Μακεδών', 'proper noun', 'macedonian'),
             ('2Cor', '2Cor.9.4', 6, 'Μακεδόνες', 'Μακεδών', 'proper noun', 'macedonian'),
             ('Acts', 'Acts.12.20', 3, 'Τυρίοις', 'Τύριος', 'proper noun', 'tyrian'),
+            ('Acts', 'Acts.1.21', 0, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.3.21', 1, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.4.12', 22, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.5.29', 8, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.8.24', 5, 'Δεήθητε', 'δέομαι', 'verb', 'pray'),
+            ('Acts', 'Acts.9.6', 13, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.9.16', 5, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.10.2', 16, 'δεόμενος', 'δέομαι', 'verb', 'pray'),
+            ('Acts', 'Acts.14.22', 14, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.15.5', 12, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.16.30', 8, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.19.21', 25, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.19.36', 4, 'δέον', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.20.35', 6, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.23.11', 20, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.25.10', 12, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.25.24', 30, 'δεῖν', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.26.9', 11, 'δεῖν', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.27.24', 6, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Acts', 'Acts.27.26', 4, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Rom', 'Rom.1.10', 5, 'δεόμενος', 'δέομαι', 'verb', 'pray'),
+            ('Rom', 'Rom.8.26', 14, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Rom', 'Rom.12.3', 17, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('1Cor', '1Cor.8.2', 8, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('1Cor', '1Cor.11.19', 0, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('1Cor', '1Cor.15.25', 0, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('1Cor', '1Cor.15.53', 0, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('2Cor', '2Cor.5.10', 5, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('2Cor', '2Cor.5.20', 10, 'δεόμεθα', 'δέομαι', 'verb', 'pray'),
+            ('2Cor', '2Cor.11.30', 2, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('2Cor', '2Cor.12.1', 1, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Eph', 'Eph.6.20', 10, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Col', 'Col.4.4', 4, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Col', 'Col.4.6', 10, 'δεῖ', 'δεῖ', 'verb', 'necessary'),
+            ('Gal', 'Gal.4.3', 8, 'στοιχεῖα', 'στοιχεῖον', 'noun', 'principle'),
+            ('2Cor', '2Cor.9.10', 19, 'γενήματα', 'γένημα', 'noun', 'produce'),
+            ('Acts', 'Acts.27.12', 18, 'Φοίνικα', 'Φοῖνιξ', 'proper noun', 'phoenix'),
+            ('Acts', 'Acts.20.28', 21, 'περιεποιήσατο', 'περιποιέομαι', 'verb', 'acquire'),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]
@@ -1688,13 +1736,62 @@ class GreekPackPipelineTest(unittest.TestCase):
                     between = greek_text[matches[idx - 1].end() : match.start()]
                     if "." in between or ";" in between or "·" in between:
                         continue
-                    if (word["lemma"], word["pos"]) not in ALLOWED_MID_VERSE_CAP_NON_PROPER:
+                    if (
+                        (word["lemma"], word["pos"]) not in ALLOWED_MID_VERSE_CAP_NON_PROPER
+                        and f"{vid}:{idx}" not in ALLOWED_MID_VERSE_CAP_NON_PROPER_TOKENS
+                    ):
                         unexpected.append(f"{vid}:{idx} {word['grc']} -> {word['lemma']} ({word['pos']})")
         self.assertEqual(
             unexpected,
             [],
             f"Unexpected mid-verse capitalized non-proper tokens ({len(unexpected)}): {unexpected[:20]}",
         )
+
+    def test_nt_dei_deomai_not_lemmatized_as_deo(self):
+        books = {osis: load_book_verses(osis) for osis, *_ in BOOKS}
+        dei_surfaces = {"δει", "δειν", "δεον"}
+        deomai_surfaces = {
+            "δεομαι",
+            "δεομεθα",
+            "δεονται",
+            "δεομενος",
+            "δεομενη",
+            "δεομενον",
+            "δεομενοι",
+            "δεομενας",
+            "δεομενου",
+            "δεομενω",
+            "δεομενων",
+            "δεομενοις",
+            "δεηθητε",
+            "δεηθητι",
+            "δεηθηναι",
+            "δεηθεις",
+            "δεηθεντες",
+            "δεηθεντων",
+            "εδεομην",
+            "εδεετο",
+            "εδειτο",
+            "εδεοντο",
+            "εδεηθη",
+            "εδεηθην",
+            "εδεηθημεν",
+            "εδεηθησαν",
+        }
+        checked = 0
+        bad = []
+        for osis, verses in books.items():
+            if osis not in NT_BOOKS or osis in {"Matt", "Mark", "Luke", "John"}:
+                continue
+            for vid, verse in verses.items():
+                for idx, word in enumerate(verse["words"]):
+                    key = strip_diacritics(word["grc"])
+                    if key in dei_surfaces or key in deomai_surfaces:
+                        checked += 1
+                        if word["lemma"] == "δέω":
+                            bad.append(f"{vid}:{idx} {word['grc']} -> {word['lemma']}")
+        self.assertGreater(checked, 0)
+        self.assertEqual(bad, [], f"δεῖ/δέομαι forms lemmatized as δέω ({len(bad)}): {bad}")
 
     def test_proper_noun_verb_ending_guard(self):
         books = {osis: load_book_verses(osis) for osis, *_ in BOOKS}
