@@ -63,5 +63,15 @@ Licensing policy: **Allowed ONLY PD, CC0 1.0, CC BY 4.0, MIT, ISC.** Zero SA, ze
 | `vendor/englxxup/job.json` | `a90be559fbd34468d924c1921a2851e96ec1c8f30f59d3618e40977512653ba6` | Job 1–42 English companion (matching 14 sub-verse merge) |
 | `vendor/grcbrent/ps.json` | `6075a3660c6855f9b3ad451ea61753fa91af2b5ce6f9f85262dcf3f3012a88f5` | Psalms 1–150 Greek text (2,527 integer verses; 1 sub-verse `144:13a` merged onto `144:13`; LXX/Vulgate numbering; **Catholic 150-Psalm canon strictly enforced — Psalm 151 excluded**) |
 | `vendor/englxxup/ps.json` | `24cc731303233c007a9508192b9174f040e2ac462bfa489676a389169c884986` | Psalms 1–150 English companion (matching `144:13a` merge; full Psalm superscriptions as pinned from `englxxup`; the earlier claim that 38 superscriptions were restored from truncated USFX text is withdrawn, and no restoration script is part of this repository; **Psalm 151 excluded**) |
-| `vendor/lexicon/lexicon.json` | `5a90da4a7d7465af9003addf2360e50a0374c72416d6cb4ce5c87f6e3964489a` | Full curated 21-book Gen–Ps lexicon (32,809 token analyses, 200 verse overrides, 9,942 shipped glosses) |
+| `vendor/grcbrent/prov.json` | `74025bf2e477887310936c1fe35c2596945223ece4f39194199fcff1eba12bd4` | Proverbs Greek text (30 LXX chapters [1–29, 31], 875 integer verses; 62 Brenton lettered sub-verses merged including MT ch 30 placement in `24:22a–t`) |
+| `vendor/englxxup/prov.json` | `a9bc2d52892357ad9434688b8de553be41ca1a842e2aeea90e84e47be51ca92d` | Proverbs English companion (matching 30 LXX chapters and 62 sub-verse merge) |
+| `vendor/grcbrent/eccl.json` | `3a7fc37df053c2ffdd51fa98f36d4a45bba2b907815e18df156655eb7fc384b7` | Ecclesiastes 1–12 Greek text (222 verses) |
+| `vendor/englxxup/eccl.json` | `15230d35a45eb89dfb11567882c928232fa8f70cfff05ebd41ce31db7ba343d5` | Ecclesiastes 1–12 English companion (222 verses) |
+| `vendor/grcbrent/song.json` | `54ff80cf6c116753375de68c2e8c02c7d9650c7025c973069ba41e1208b5b053` | Song of Songs 1–8 Greek text (117 verses) |
+| `vendor/englxxup/song.json` | `bd59b1ecae9a890dd0e64fefb27ff460be70a8daa0efe43b477bc0cc7dc4fc2b` | Song of Songs 1–8 English companion (117 verses) |
+| `vendor/grcbrent/wis.json` | `5165df69a88553661a6a7278e503776ae164ab888909bae503f4ebc6bf8be238` | Wisdom of Solomon 1–19 Greek text (436 verses) |
+| `vendor/englxxup/wis.json` | `c049d6c7e3ca4a12a1b9ec67773e68d5047a2f9b81241db4d54e861fbd14ef02` | Wisdom of Solomon 1–19 English companion (436 verses) |
+| `vendor/grcbrent/sir.json` | `fc6fb3ee20932b852476d299c37950370b9f317517789672750831c01c6ff59a` | Sirach 1–51 Greek text (1,358 integer verses; 10 Brenton lettered sub-verses merged: Sirach Prologue `1:1` + `1:1a–1:1g` with opening verse `1:1h` merged into `Sir.1.1`, plus `30:13a–b` merged into `Sir.30.13`) |
+| `vendor/englxxup/sir.json` | `6c938c5c39c5af79227c6667482aba4db018fef7b21e3fb5509f9c353be9aaa6` | Sirach 1–51 English companion (matching Sirach Prologue `1:1a–h` and `30:13a–b` merge; 100% Greek↔English parity) |
+| `vendor/lexicon/lexicon.json` | `221f17dda2c2e97858a861895204627cb6f0a2a38a40e074e021833be8e4fa5f` | Full curated 26-book Gen–Sir lexicon (39,280 token analyses, 277 verse overrides, 11,237 shipped glosses) |
 | `vendor/verse_map_mt_lxx_vulgate.json` | `e70551b60e7da6bb15415df6ede011f51e25ccf557803e215ad621f8c4fa503a` | 3-way MT ↔ LXX ↔ Vulgate verse map (225 entries, 25 books) |

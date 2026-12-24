@@ -1,7 +1,7 @@
 {
   "name": "Greek Learner (POC)",
-  "version": "0.1.9-poc",
-  "scope": "Pentateuch + Historical Books (Josh-Esth) + Wisdom Books (Job-Ps): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 (LXX grcbrent + englxxup)",
+  "version": "0.1.10-poc",
+  "scope": "Pentateuch + Historical Books (Josh-Esth) + Full Wisdom Books (Job-Sir): Gen-Deut + Josh-Ruth + 1-2 Samuel + 1-2 Kings + 1-2 Chronicles + Ezra-Esther + Job + Psalms 1-150 + Proverbs + Ecclesiastes + Song of Songs + Wisdom + Sirach (LXX grcbrent + englxxup)",
   "navOrder": "Catholic 73-book canon (46 OT + 27 NT)",
   "books": [
     {
@@ -213,15 +213,65 @@
       "verses": 2527,
       "asset": "books/Ps.json",
       "assetGz": "books/Ps.json.gz"
+    },
+    {
+      "osis": "Prov",
+      "title": "Proverbs",
+      "division": "Wisdom Books",
+      "order": 22,
+      "chapters": 30,
+      "verses": 875,
+      "asset": "books/Prov.json",
+      "assetGz": "books/Prov.json.gz"
+    },
+    {
+      "osis": "Eccl",
+      "title": "Ecclesiastes",
+      "division": "Wisdom Books",
+      "order": 23,
+      "chapters": 12,
+      "verses": 222,
+      "asset": "books/Eccl.json",
+      "assetGz": "books/Eccl.json.gz"
+    },
+    {
+      "osis": "Song",
+      "title": "Song of Songs",
+      "division": "Wisdom Books",
+      "order": 24,
+      "chapters": 8,
+      "verses": 117,
+      "asset": "books/Song.json",
+      "assetGz": "books/Song.json.gz"
+    },
+    {
+      "osis": "Wis",
+      "title": "Wisdom",
+      "division": "Wisdom Books",
+      "order": 25,
+      "chapters": 19,
+      "verses": 436,
+      "asset": "books/Wis.json",
+      "assetGz": "books/Wis.json.gz"
+    },
+    {
+      "osis": "Sir",
+      "title": "Sirach",
+      "division": "Wisdom Books",
+      "order": 26,
+      "chapters": 51,
+      "verses": 1358,
+      "asset": "books/Sir.json",
+      "assetGz": "books/Sir.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 21,
-    "verses": 16847,
-    "tokens": 354452,
-    "glosses": 9942,
+    "books": 26,
+    "verses": 19855,
+    "tokens": 397644,
+    "glosses": 11237,
     "glossStubs": 0
   }
 }

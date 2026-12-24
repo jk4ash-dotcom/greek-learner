@@ -192,6 +192,22 @@ ALLOWED_MID_VERSE_CAP_NON_PROPER = frozenset(
         ("προστίθημι", "verb"),
         ("στενός", "adjective"),
         ("χάρις", "noun"),
+        ("μηδέ", "particle"),
+        ("ἵνα", "conjunction"),
+        ("ἐκκλησιαστής", "noun"),
+        ("πίστις", "noun"),
+        ("πατήρ", "noun"),
+        ("εὐεργέτης", "noun"),
+        ("ἅγιος", "adjective"),
+        ("ψυχή", "noun"),
+        ("παραβολή", "noun"),
+        ("στόμα", "noun"),
+        ("σοφία", "noun"),
+        ("τέκνον", "noun"),
+        ("ὑγίεια", "noun"),
+        ("δοῦλος", "noun"),
+        ("ἡγέομαι", "verb"),
+        ("ὕμνος", "noun"),
     }
 )
 EXPECTED_BOOKS = [
@@ -216,6 +232,11 @@ EXPECTED_BOOKS = [
     ("Esth", "esth.json", 10, 164, 5807),
     ("Job", "job.json", 42, 1068, 13538),
     ("Ps", "ps.json", 150, 2527, 34654),
+    ("Prov", "prov.json", 30, 875, 11098),
+    ("Eccl", "eccl.json", 12, 222, 4531),
+    ("Song", "song.json", 8, 117, 2013),
+    ("Wis", "wis.json", 19, 436, 6926),
+    ("Sir", "sir.json", 51, 1358, 18624),
 ]
 
 
@@ -258,10 +279,10 @@ class GreekPackPipelineTest(unittest.TestCase):
 
     def test_catalog_and_pentateuch_books_full_parity_zero_stubs(self):
         catalog = json.loads((ASSETS_DATA / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["version"], "0.1.9-poc")
-        self.assertEqual(catalog["totals"]["books"], 21)
-        self.assertEqual(catalog["totals"]["verses"], 16847)
-        self.assertEqual(catalog["totals"]["tokens"], 354452)
+        self.assertEqual(catalog["version"], "0.1.10-poc")
+        self.assertEqual(catalog["totals"]["books"], 26)
+        self.assertEqual(catalog["totals"]["verses"], 19855)
+        self.assertEqual(catalog["totals"]["tokens"], 397644)
         self.assertEqual(catalog["totals"]["glossStubs"], 0)
 
         glosses = json.loads(gzip.decompress((ASSETS_DATA / "glosses.json.gz").read_bytes()).decode("utf-8"))
@@ -279,7 +300,13 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(len(pack["verses"]), exp_vs)
             self.assertEqual(len(pack["chapters"]), exp_ch)
-            self.assertEqual([c["chapter"] for c in pack["chapters"]], list(range(1, exp_ch + 1)))
+            if osis == "Prov":
+                self.assertEqual([c["chapter"] for c in pack["chapters"]], list(range(1, 30)) + [31])
+            else:
+                self.assertEqual([c["chapter"] for c in pack["chapters"]], list(range(1, exp_ch + 1)))
+            if osis == "Sir":
+                self.assertIn("ΠΟΛΛΩΝ", pack["verses"][0]["greek"])
+                self.assertIn("ΠΑΣΑ σοφία", pack["verses"][0]["greek"])
             if osis == "Ps":
                 self.assertEqual(exp_ch, 150)
                 self.assertEqual(max(int(r["chapter"]) for r in grc_src), 150)
@@ -323,7 +350,7 @@ class GreekPackPipelineTest(unittest.TestCase):
 
             self.assertEqual(book_tokens, exp_tok)
 
-        self.assertEqual(total_tokens, 354452)
+        self.assertEqual(total_tokens, 397644)
         self.assertEqual(len(glosses), catalog["totals"]["glosses"])
         self.assertEqual(set(glosses.keys()), used_gloss_ids, "Unused glosses found in shipped glosses.json.gz")
 
@@ -704,6 +731,8 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('Job', 'Job.39.22', 0, 'Συναντῶν', 'συναντάω', 'verb', 'meet'),
             ('Ps', 'Ps.43.8', 0, 'Ἔσωσας', 'σῴζω', 'verb', 'save'),
             ('Ps', 'Ps.29.4', 7, 'ἔσωσάς', 'σῴζω', 'verb', 'save'),
+            ('Sir', 'Sir.51.12', 0, 'Ἔσωσας', 'σῴζω', 'verb', 'save'),
+            ('Sir', 'Sir.28.10', 25, 'στερέωσιν', 'στερέωσις', 'noun', 'firmness'),
             ('Ps', 'Ps.114.3', 2, 'ὠδῖνες', 'ὠδίν', 'noun', 'labor'),
             ('Exo', 'Exo.15.14', 4, 'ὠδῖνες', 'ὠδίν', 'noun', 'labor'),
             ('1Sam', '1Sam.4.19', 36, 'ὠδῖνες', 'ὠδίν', 'noun', 'labor'),
@@ -713,6 +742,82 @@ class GreekPackPipelineTest(unittest.TestCase):
             ('Ps', 'Ps.118.92', 14, 'ταπεινώσει', 'ταπείνωσις', 'noun', 'lowliness'),
             ('Ps', 'Ps.135.23', 3, 'ταπεινώσει', 'ταπείνωσις', 'noun', 'lowliness'),
             ('Gen', 'Gen.36.23', 10, 'Σωφὰρ', 'Σωφάρ', 'proper noun', 'shepho'),
+            ('Eccl', 'Eccl.10.19', 14, 'ταπεινώσει', 'ταπεινόω', 'verb', 'to humble'),
+            ('Eccl', 'Eccl.10.4', 13, 'καταπαύσει', 'καταπαύω', 'verb', 'to keep from'),
+            ('Eccl', 'Eccl.11.8', 0, 'Ὅτ', 'ὅτι', 'conjunction', 'that'),
+            ('Eccl', 'Eccl.2.4', 1, 'ποίημἀ', 'ποίημα', 'noun', 'workmanship'),
+            ('Eccl', 'Eccl.9.11', 40, 'συνατήσεται', 'συναντάω', 'verb', 'to meet'),
+            ('Prov', 'Prov.1.24', 1, 'ἐκάλουνμ', 'καλέω', 'verb', 'to call'),
+            ('Prov', 'Prov.11.24', 7, 'εἰσὶδέ', 'εἰμί', 'verb', 'be'),
+            ('Prov', 'Prov.11.30', 4, 'δένδρὅν', 'δένδρον', 'noun', 'tree'),
+            ('Prov', 'Prov.12.3', 1, 'κατορθώσει', 'κατορθόω', 'verb', 'to set upright'),
+            ('Prov', 'Prov.14.6', 0, 'Ζητήσεις', 'ζητέω', 'verb', 'to seek'),
+            ('Prov', 'Prov.2.4', 8, 'θησευροὺς', 'θησαυρός', 'noun', 'treasure'),
+            ('Prov', 'Prov.2.9', 6, 'κατορθώσεις', 'κατορθόω', 'verb', 'to set upright'),
+            ('Prov', 'Prov.25.23', 1, 'Βορέας', 'Βορρᾶς', 'noun', 'north'),
+            ('Prov', 'Prov.25.5', 6, 'κατορθώσει', 'κατορθόω', 'verb', 'to set upright'),
+            ('Prov', 'Prov.26.1', 12, 'ἄφρουι', 'ἄφρων', 'adjective', 'foolish'),
+            ('Prov', 'Prov.27.14', 3, 'θίλον', 'φίλος', 'adjective', 'friendly/friend'),
+            ('Prov', 'Prov.29.16', 3, 'πολλαὶγίνονται', 'πολύς', 'adjective', 'much'),
+            ('Prov', 'Prov.3.1', 1, 'ἐμῶννομίμων', 'νόμιμος', 'adjective', 'ordinance'),
+            ('Prov', 'Prov.31.21', 17, 'εἰαί', 'εἰμί', 'verb', 'be'),
+            ('Prov', 'Prov.6.21', 8, 'ἐλκλοίωσαι', 'ἐγκλοιόω', 'verb', 'to bind with a cord'),
+            ('Prov', 'Prov.6.31', 12, 'ἑσυτόν', 'ἑαυτοῦ', 'pronoun', 'themself'),
+            ('Prov', 'Prov.7.2', 4, 'βιώσεις', 'βιόω', 'verb', 'to live'),
+            ('Sir', 'Sir.1.30', 22, 'καταβελεῖ', 'καταβάλλω', 'verb', 'to lay/throw down'),
+            ('Sir', 'Sir.11.28', 8, 'αὐτῶυ', 'αὐτός', 'pronoun', 'he'),
+            ('Sir', 'Sir.11.34', 8, 'ἀπαλλοτριώσει', 'ἀπαλλοτριόω', 'verb', 'to alienate'),
+            ('Sir', 'Sir.12.18', 12, 'ἀλλοιώσει', 'ἀλλοιόω', 'verb', 'to change'),
+            ('Sir', 'Sir.12.18', 2, 'κεφαλὴναὐτοῦ', 'κεφαλή', 'noun', 'head'),
+            ('Sir', 'Sir.12.3', 4, 'ἐνελεχίζοντι', 'ἐνδελεχίζω', 'verb', 'to continue continually'),
+            ('Sir', 'Sir.13.6', 4, 'ἀποπλανήσει', 'ἀποπλανάω', 'verb', 'to mislead'),
+            ('Sir', 'Sir.18.31', 1, 'χορηγήσεῃς', 'χορηγέω', 'verb', 'to provide'),
+            ('Sir', 'Sir.2.15', 11, 'συντηπήσουσι', 'συντηρέω', 'verb', 'to preserve'),
+            ('Sir', 'Sir.2.17', 9, 'παπεινώσουσι', 'ταπεινόω', 'verb', 'to humble'),
+            ('Sir', 'Sir.22.5', 9, 'ἀμιμασθήσεται', 'ἀτιμάζω', 'verb', 'to dishonor'),
+            ('Sir', 'Sir.24.25', 3, 'Φεισὼν', 'Φισῶν', 'proper noun', 'phison'),
+            ('Sir', 'Sir.24.27', 6, 'Γηὼν', 'Γεῶν', 'proper noun', 'gihon (second river of eden)'),
+            ('Sir', 'Sir.25.25', 6, 'πωνηρᾷ', 'πονηρός', 'adjective', 'evil'),
+            ('Sir', 'Sir.29.5', 12, 'ταπεινώσει', 'ταπεινόω', 'verb', 'to humble'),
+            ('Sir', 'Sir.29.5', 18, 'παρελκύσει', 'παρέλκω', 'verb', 'to prolong'),
+            ('Sir', 'Sir.30.13', 6, 'ἐναὐτῷ', 'ἐν', 'preposition', 'in'),
+            ('Sir', 'Sir.30.40', 24, 'ζητήσεις', 'ζητέω', 'verb', 'to seek'),
+            ('Sir', 'Sir.31.19', 8, 'ἐγ', 'ἐν', 'preposition', 'in'),
+            ('Sir', 'Sir.31.24', 9, 'δεστότης', 'δεσπότης', 'noun', 'master'),
+            ('Sir', 'Sir.31.3', 6, 'πρωσώπου', 'πρόσωπον', 'noun', 'face'),
+            ('Sir', 'Sir.34.21', 6, 'μεσοπωρῶν', 'μεσοπορέω', 'verb', 'to walk midway'),
+            ('Sir', 'Sir.34.24', 11, 'ἐκριβής', 'ἀκριβής', 'noun', 'exact'),
+            ('Sir', 'Sir.34.29', 6, 'ὀρεθισμῷ', 'ἐρεθισμός', 'noun', 'aggravation'),
+            ('Sir', 'Sir.38.21', 12, 'κακώσεις', 'κακόω', 'verb', 'to harm'),
+            ('Sir', 'Sir.39.18', 10, 'ἐλαττώσει', 'ἐλαττόω', 'verb', 'to make less'),
+            ('Sir', 'Sir.40.25', 7, 'ἀπφότερα', 'ἀμφότεροι', 'adjective', 'both'),
+            ('Sir', 'Sir.45.1', 12, 'ἐγαπημένον', 'ἀγαπάω', 'verb', 'to love'),
+            ('Sir', 'Sir.48.5', 4, 'θυνάτου', 'θάνατος', 'noun', 'death'),
+            ('Sir', 'Sir.5.3', 10, 'ἐκδικήσει', 'ἐκδικέω', 'verb', 'to avenge'),
+            ('Sir', 'Sir.5.6', 22, 'καταπαύσει', 'καταπαύω', 'verb', 'to keep from'),
+            ('Song', 'Song.1.13', 6, 'ἀυαμέσου', 'ἀνάμεσον', 'preposition', 'in the midst of'),
+            ('Song', 'Song.1.9', 4, 'ἅρμασε', 'ἅρμα', 'noun', 'chariot'),
+            ('Song', 'Song.4.3', 3, 'κόκκικον', 'κόκκινος', 'adjective', 'scarlet'),
+            ('Song', 'Song.4.5', 7, 'δορκάδος', 'δορκάς', 'noun', 'gazelle'),
+            ('Song', 'Song.4.8', 17, 'Ἑρμὼν', 'Ἐρμών', 'proper noun', 'hermon'),
+            ('Song', 'Song.5.15', 11, 'Λίβανος', 'Λίβανος', 'proper noun', 'lebanon (mountain range)'),
+            ('Song', 'Song.5.3', 5, 'ἐνδύοσμαι', 'ἐνδύω', 'verb', 'to put on'),
+            ('Song', 'Song.7.13', 11, 'ἤνθησν', 'ἀνθέω', 'verb', 'blossom'),
+            ('Song', 'Song.7.1', 7, 'ὀφόμεθα', 'ὁράω', 'verb', 'to see'),
+            ('Song', 'Song.7.4', 7, 'δορκάδος', 'δορκάς', 'noun', 'gazelle'),
+            ('Wis', 'Wis.1.16', 10, 'ἡγησάμεμοι', 'ἡγέομαι', 'verb', 'to govern'),
+            ('Wis', 'Wis.11.10', 5, 'νουθεντῶν', 'νουθετέω', 'verb', 'to admonish'),
+            ('Wis', 'Wis.13.11', 16, 'τεχνησέμενος', 'τεχνάομαι', 'verb', 'to craft'),
+            ('Wis', 'Wis.13.11', 4, 'ὑλοτῦμος', 'ὑλοτόμος', 'noun', 'woodcutter'),
+            ('Wis', 'Wis.14.11', 23, 'ποσὶνἀφρόνων', 'πούς', 'noun', 'foot'),
+            ('Wis', 'Wis.15.10', 10, 'πηδοῦ', 'πηλός', 'noun', 'clay'),
+            ('Wis', 'Wis.15.12', 10, 'πανεγυρισμὸν', 'πανηγυρισμός', 'noun', 'festive gathering'),
+            ('Wis', 'Wis.16.1', 9, 'κνωδάλον', 'κνώδαλον', 'noun', 'wild beast'),
+            ('Wis', 'Wis.16.24', 21, 'πεποιθότων', 'πείθω', 'verb', 'to persuade'),
+            ('Wis', 'Wis.18.8', 0, 'Ὧς', 'ὡς', 'adverb', 'as'),
+            ('Wis', 'Wis.2.23', 14, 'ἀτόν', 'αὐτός', 'pronoun', 'he'),
+            ('Wis', 'Wis.5.10', 2, 'δειρχομενη', 'διέρχομαι', 'verb', 'to pass through'),
+            ('Wis', 'Wis.5.23', 10, 'ἐρημώσει', 'ἐρημόω', 'verb', 'to lay waste'),
         ]
         for osis, vid, idx, exp_grc, exp_lemma, exp_pos, exp_prim_sub in verse_token_pins:
             word = books[osis][vid]["words"][idx]
